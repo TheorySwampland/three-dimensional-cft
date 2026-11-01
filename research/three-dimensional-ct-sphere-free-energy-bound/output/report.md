@@ -1,6 +1,6 @@
 # Stress tensor and sphere free energy bound
 
-Research status, 2026-11-01: **active and unresolved**. Three exploration batches have produced analytic bounds for several theory classes, positive leading scalar large-rank gaps, restrictions on generalized gauging, and precise obstructions to proposed universal proofs. Neither a universal proof nor an admissible counterexample has been obtained. The new derivations below await independent review; no claim of literature novelty is made.
+Research status, 2026-11-01: **active and unresolved**. Four exploration batches have produced analytic bounds for several theory classes, positive leading scalar large-rank gaps, restrictions on generalized gauging, a finite twist-sewing inequality, and exact obstructions to proposed universal proofs. Neither a universal proof nor an admissible counterexample has been obtained. The new derivations below await independent review; no claim of literature novelty is made.
 
 ## Target
 
@@ -70,6 +70,10 @@ The third batch also excludes an entire noninvertible construction: every connec
 
 An intrinsic braided candidate remains outside that argument: the proposed critical \(SU(10)_2\) theory with a symmetric-tensor scalar and an exceptional \(E_6\) condensation of dimension \(3+\sqrt3\). It could lower \(F\) by \(\log(3+\sqrt3)\) at fixed \(C_T\), but the required physical observables, fixed-point data, and full admissibility are missing. This is a concrete research candidate, not a counterexample. See [the generalized-gauging note](../work/generalized-global-structure.md).
 
+The fourth batch identifies the corresponding spin TQFT at the gapped endpoint, with exactly \(F=\log(3+\sqrt3)\), but does not establish its decoupling at criticality. A concrete adjoint Wilson-line endpoint sector must disappear for that factorization. The usual quartic scalar potential also leaves a Goldstone mode in the proposed Higgs phase; obtaining the asserted pure-TQFT endpoint needs additional potential data whose critical relevance is unknown. Compatible fermionization reduces the exceptional quotient's gap to \(D(R)+\log2\) for a residual spin theory \(R\), whose observables remain unknown. A tempting \(U(1)_{-5}\) scalar dual matches pointed data but fails the stated negative-mass phase test. The [intrinsic-condensation note](../work/intrinsic-condensation.md) therefore lowers this candidate's priority until its physical branch and endpoint sector are specified.
+
+The apparent noncompact \(\mathbb R\) Chern–Simons normalization loophole is also excluded in its proposed decoupled form. Its empty solid-torus state is a delta distribution, incompatible with the finite identity gluing required by \(\mathcal H(S^2)=\mathbb C\). Normalized Hilbert-space states restore \(|Z(S^3)|\leq1\) even when \(\mathcal H(T^2)\) is infinite dimensional. See [the explicit construction](../work/alternative-mechanism.md).
+
 ## Holographic completion
 
 A formal four-dimensional Euler term changes \(F\) without changing the graviton stress coefficient and appears to permit violations. The third batch isolates a boundary consistency constraint: if the thermal \(S^2\) ensemble is exhausted by the usual thermal-AdS and Schwarzschild–AdS saddles, too large an Euler coefficient produces a finite jump in the leading \(\log Z\) when the black-hole branch appears. A finite pointwise large-central-charge limit of canonical \(\log\operatorname{Tr}e^{-\beta H}\) must instead be convex and continuous.
@@ -103,6 +107,24 @@ Thus even complete local twist-weight data \(h_n\) leave \(F\) as an integration
 
 These are CFT-specific restrictions on prospective proof methods. Defect RG preserves permutation monodromy, and generic unitary line defects need not satisfy a positive entropy-to-displacement bound. The focused remaining target is an inequality for the finite normalization of **unnormalized canonical twist fusion**, rather than another normalized response inequality. See [the replica-defect derivation](../work/replica-defect.md).
 
+## Finite twist sewing
+
+The fourth batch constructs a topology-changing four-puncture Gram matrix whose perimeter factors cancel by positive diagonal congruence. Its von Neumann limit has an independent strong-subadditivity proof and retains the sphere constant:
+
+\[
+F(C)\leq2F+\frac12\bigl(I_{\mathrm{disjoint}}+I_{\mathrm{nested}}\bigr).
+\]
+
+The two diagonal channels have complementary cross ratios, so their interactions cannot both be discarded by a separation limit. Approaching a round circle also forces a degenerating sewing geometry. Thus the inequality is a concrete starting point, but the stress-controlled shape excess cannot yet be isolated from the two mutual-information terms.
+
+The general shortcut of analytically continuing all integer-replica Gram inequalities is ruled out exactly. For six punctures in the admissible toric-code TQFT, the five-pairing matrix has
+
+\[
+\det G(d)=d^5(d^2-1)^4(d^2-2),\qquad d=2^{n-1}.
+\]
+
+It is positive at every physical integer replica number but has negative determinant for \(1<n<3/2\). The continuation is fixed by the theory's flat Rényi spectrum. Tensoring enough such factors into a nontrivial CFT extends the obstruction to \(C_T>0\), while increasing its sphere-bound gap. This is a counterexample to an auxiliary positivity assumption, not to the target. The [twist-fusion note](../work/twist-fusion.md) gives both the surviving inequality and the exact obstruction; [the symbolic program](../work/twist-gram.py) constructs the matrix.
+
 ## Less supersymmetric gauge search
 
 The center quotient of \(\mathcal N=2\), \(SU(2)_2\) with one adjoint chiral initially looked favorable: its elementary R charge is below \(1/2\), and gauging lowers \(F\). Orthogonal duality identifies the full quotient with the two-chiral theory \(W=Mq^2\), which is already covered by the analytic Wess–Zumino bound. Other tested adjoint and chiral \(U(1)\) theories have positive numerical gaps; those checks are explicitly uncertified and do not establish an all-family theorem.
@@ -134,16 +156,25 @@ F-k_sC_T=\frac{0.134152620453\ldots}{N}+O(N^{-2}).
 
 The [sextic derivation](../work/sextic-vector.md) extracts a perturbative diagram coefficient without identifying the infrared and ultraviolet fixed-point branches. Its [index-counting argument](../work/sextic-counting.md) excludes higher powers of the coupling from the same leading stress term. The sphere term follows from a vanishing conformally renormalized marginal two-point integral. This conclusion is conditional on the physical conformal expansion; no nonperturbative existence proof or finite-\(N\) error threshold is claimed.
 
+For the ordinary critical vector model, the known next sphere term is \(4/(9\pi^2N)\). The matched next gap still requires the normalized stress coefficient \(c_2/N^2\):
+
+\[
+D_{O(N)}=0.013509132869274\ldots
++\frac{4/(9\pi^2)-F_sc_2}{N}+O(N^{-2}).
+\]
+
+No primary determination of that singlet stress coefficient was located; the known next-order non-singlet and current results do not supply it. A sphere-only correction cannot be used as a gap correction or as a controlled Ising estimate. The [next-order record](../work/alternative-mechanism.md) gives the exact coefficient threshold and source distinction.
+
 ## Continuation
 
 The central obstacle is a universal relation between an absolute sphere functional and its local stress response. Neither positivity of the latter nor the ordinary F theorem supplies that relation.
 
 The next useful calculations are:
 
-1. Derive a finite-amplitude sewing or fusion inequality for canonical permutation twists. It must retain the coefficient \(a'(1)=F\), which local twist response and replica relative entropy discard.
-2. Determine whether the intrinsic \(PSU(2)_{-10}\) condensation candidate is an actual admissible conformal branch, and whether spin/global decomposition reduces it to a harmless topological construction, before attempting an expensive sphere calculation.
-3. Use the general \(\mathcal N=2\) insertion only for a candidate with a new reason to approach the bound, such as nontrivial unscreened lines and coupled R mixing. The smallest tested adjoint quotient is now explained by a covered duality; further unconstrained scans of the same limits have low information gain.
-4. For nonsupersymmetric scalar candidates close to saturation, control a finite-rank calculation or a higher-order remainder on an actual conformal branch. The leading critical, mixed, and sextic vector corrections favor the bound. For an Euler-shift proposal, supply the additional leading thermal phases needed for a consistent canonical trace.
+1. Control the correlated shape and mutual-information terms in the surviving four-puncture SSA inequality. General real-replica Gram positivity is now explicitly excluded, so it must not be added as an axiom to close that gap.
+2. Obtain the next singlet stress coefficient \(c_2\), or a different controlled finite-rank observable pair, for a nonsupersymmetric scalar candidate near saturation. The sphere correction alone is insufficient, and a finite-order result still needs remainder control for a specified rank.
+3. Revisit the intrinsic \(PSU(2)_{-10}\) construction only with new physical input: its conformal potential, the one-adjoint-puncture spectrum, or a duality identifying the residual spin theory. Category matching alone has not supplied those data.
+4. Use the general \(\mathcal N=2\) insertion for a candidate with a new reason to approach the bound, rather than an unconstrained scan of the same safe limits. For an Euler-shift proposal, supply the additional leading thermal phases required for a consistent canonical trace.
 
 The research goal remains active. Settling a subclass or documenting an obstruction is substantive progress, but does not complete the universal quantifier in the target.
 
@@ -160,6 +191,7 @@ uv run research/three-dimensional-ct-sphere-free-energy-bound/work/s-fold.py
 uv run research/three-dimensional-ct-sphere-free-energy-bound/work/n2-squashing.py
 uv run research/three-dimensional-ct-sphere-free-energy-bound/work/less-supersymmetric-gauge.py --level 2
 uv run research/three-dimensional-ct-sphere-free-energy-bound/work/chiral-abelian.py --compare-degree 56
+uv run research/three-dimensional-ct-sphere-free-energy-bound/work/twist-gram.py
 ```
 
-All eight programs were executed successfully during their respective batches. The subclass theorems follow from analytic derivations; the additional finite-rank \(\mathcal N=2\) values are numerical search results. The scalar large-rank results and universal proof routes retain the explicit qualifications described above.
+All nine programs were executed successfully during their respective batches. The subclass theorems and Gram obstruction follow from analytic derivations; the additional finite-rank \(\mathcal N=2\) values are numerical search results. The scalar large-rank results and universal proof routes retain the explicit qualifications described above.
