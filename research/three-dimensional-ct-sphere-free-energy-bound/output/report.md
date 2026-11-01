@@ -1,6 +1,6 @@
 # Stress tensor and sphere free energy bound
 
-Research status, 2026-11-01: **paused at Owner's request and unresolved**. Five exploration batches have produced analytic bounds for several theory classes, positive leading scalar large-rank gaps, restrictions on generalized gauging, a finite twist-sewing inequality, and partial calculations at the remaining obstacles. Neither a universal proof nor an admissible counterexample has been obtained. The new derivations below await independent review; no claim of literature novelty is made.
+Research status, 2026-11-01: **active and unresolved**. Six exploration batches have produced analytic bounds for several theory classes, positive leading scalar large-rank gaps, restrictions on generalized gauging, and finite twist-sewing results. The sixth batch proves a common stronger bound for good fundamental SQCD with classical gauge groups and rules out the proposed sharp endcap bridge using the actual free scalar vacuum. The next stress-coefficient calculation continues. Neither a universal proof nor an admissible counterexample has been obtained. The new derivations below await independent review; no claim of literature novelty is made.
 
 ## Target
 
@@ -46,6 +46,31 @@ For the standard \(\mathcal N=4\), \(U(1)^r\) Yang–Mills family with \(n\) hyp
 The proof uses the positive localization measure to obtain \(F\geq n\log2\). A dilation identity bounds the stress insertion in rank \(r\); Fourier transformation gives the complementary rank \(n-r\) bound. Both the hyperbolic-secant determinant and its stress insertion are Fourier invariant, so the argument equates the stress responses directly. The integer lattice factor is retained: a nonprimitive charge embedding shifts \(F\) upward by \(\log d\), with \(d\) the greatest common divisor of its maximal minors.
 
 This proves a uniform gap of at least \(0.0792506413\ldots n\) in this localization framework. The [Abelian derivation](../work/abelian-localization.md) states the infrared and global-normalization assumptions and provides the complete Fourier and lattice argument. The [companion calculation](../work/abelian-localization.py) illustrates it for several charge vectors.
+
+## Classical gauge family
+
+The sixth batch extends the positive localization method to good \(\mathcal N=4\) fundamental SQCD. With \(M\) full defining-representation hypermultiplets, no Chern–Simons or BF coupling, zero masses and FI parameters, and the full group normalization specified in the corresponding notes, the analytic result is
+
+\[
+\boxed{
+F\geq\frac{4\pi^4\log2}{3(\pi^2+2)}C_T
+=7.58450852329\ldots\,C_T>k_sC_T.
+}
+\]
+
+The covered ranges are:
+
+| Gauge group | Flavor range |
+| --- | --- |
+| \(U(N)\) | \(M\geq2N\) |
+| \(SU(N)\), \(N\geq2\) | \(M\geq2N-1\) |
+| \(SO(2n)\) | \(M\geq2n-1\) |
+| \(SO(2n+1)\) | \(M\geq2n\) |
+| \(USp(2n)\) | \(M\geq2n+1\) |
+
+A dilation identity cancels the unbounded root terms in the stress insertion. Selberg integrals and gamma inequalities then control the absolute sphere normalization. The \(SU(N)\) endpoint and symplectic family additionally require a hyperbolic-tangent moment; their weaker raw sphere bounds cannot be replaced by a free-matter count. The derivations are in [the unitary note](../work/nonabelian-localization.md), [the special unitary note](../work/special-unitary-localization.md), and [the orthogonal and symplectic note](../work/classical-gauge-localization.md).
+
+This does not prove the same statement for all good quivers. The exact \(T[SU(4)]\) sphere value already violates the intermediate estimate \(F\geq n_{\rm hyp}\log2\), while remaining consistent with the target. A general quiver argument needs to control the integrated stress response more accurately.
 
 ## Diagonal S-fold family
 
@@ -131,7 +156,18 @@ The fifth batch evaluates the correlated thin-geometry limit. The strip divergen
 e_{\mathrm{cap}}=b_{\mathrm{cap}}-\tfrac12 b_{\mathrm{ann}}\leq F.
 \]
 
-Every order of the displacement expansion contributes at order one to this finite cap term, so it cannot be truncated to the \(C_T\) Hessian. A conformal map exchanges the two geometric degenerations; neither avoids this issue. The [asymptotic derivation](../work/fusion-asymptotic.md) includes an exact EMI-model cap calculation and an actual classical-Einstein annulus subtraction. The EMI model is explicitly not an admissible CFT. A new bound \(e_{\mathrm{cap}}\geq k_sC_T\) would suffice, but has not been established.
+Every order of the displacement expansion contributes at order one to this finite cap term, so it cannot be truncated to the \(C_T\) Hessian. A conformal map exchanges the two geometric degenerations; neither avoids this issue. The [asymptotic derivation](../work/fusion-asymptotic.md) includes an exact EMI-model cap calculation and an actual classical-Einstein annulus subtraction. The EMI model is explicitly not an admissible CFT.
+
+The sixth batch rules out the previously proposed bridge \(e_{\mathrm{cap}}\geq k_sC_T\). In the actual free scalar vacuum, local channels in two fixed scaled cap neighborhoods extract an entangled finite-dimensional marginal. Faithfulness of squashed entanglement then bounds the full conditional mutual information below by a constant \(\gamma_s>0\), independently of the conditioning region and thinness. Consequently
+
+\[
+\limsup e_s\leq F_s-\frac{\gamma_s}{2}
+<F_s=k_sC_{T,s}.
+\]
+
+The conclusion does not assume that the cap limit exists. It refutes the auxiliary bridge, while the scalar still saturates the original sphere bound. Compactness and the conformal exchange extend the positive scalar slack throughout this four-puncture family.
+
+The [free-scalar cap note](../work/free-scalar-cap.md) also shows why many separated contacts cannot dilute the slack: a chain-rule argument gives an extensive lower bound without assuming independent vacuum outputs. Ordinary weak deformations of one round disk cancel the \(F\) term in each SSA cell. Crowded, conformally degenerating, and null constructions remain outside the resulting obstruction.
 
 ## Less supersymmetric gauge search
 
@@ -187,12 +223,14 @@ The central obstacle is a universal relation between an absolute sphere function
 
 The next useful calculations are:
 
-1. Establish a finite-cap inequality, or a different estimate on the full four-puncture geometry, that links its finite shape data to \(C_T\). General real-replica Gram positivity is excluded, and the thin limit does not suppress higher displacement correlators.
+1. Seek a new geometry or normalization-sensitive principle that can saturate on the free scalar. The sharp cap bridge and optimization within the semicircle family are excluded. Weak round-disk SSA cells cancel \(F\), while separated nondegenerate topology changes have positive scalar slack. Null or more singular sewing constructions require additional control.
 2. Complete the next singlet stress calculation: either determine the bootstrap mixing moments or evaluate the remaining metric-response masters with matched regulator and counterterms. The isolated master contribution is not the full \(c_2\). A finite-order result would still need remainder control for a specified rank.
 3. Revisit the intrinsic \(PSU(2)_{-10}\) construction only with new physical input: its conformal potential, the one-adjoint-puncture spectrum, or a duality identifying the residual spin theory. Category matching alone has not supplied those data.
-4. Use the general \(\mathcal N=2\) insertion for a candidate with a new reason to approach the bound, rather than an unconstrained scan of the same safe limits. For an Euler-shift proposal, supply the additional leading thermal phases required for a consistent canonical trace.
+4. For a genuinely new gauge-theory candidate, use the general \(\mathcal N=2\) insertion or develop a stress-sensitive quiver kernel. The good classical fundamental \(\mathcal N=4\) SQCD families above are now analytically excluded as counterexample sources. For an Euler-shift proposal, supply the additional leading thermal phases required for a consistent canonical trace.
 
-The research goal is paused, not complete. On resumption, read `ENTRY.md` in full and continue from the explicit gaps above. Settling a subclass or documenting an obstruction does not complete the universal quantifier in the target.
+The research goal is active and not complete. On interruption and resumption, read `ENTRY.md` in full and continue from the explicit gaps above. Settling a subclass or documenting an obstruction does not complete the universal quantifier in the target.
+
+The newer [Kusuki–Tang thermal-entropy proposal, arXiv:2610.37449v1, equation (14)](https://arxiv.org/html/2610.37449v1), posted after the input's assessment date, still treats the target as an independent conjecture. Its thermal upper bound does not provide the missing sphere-to-stress implication.
 
 ## Reproduction
 
@@ -210,6 +248,9 @@ uv run research/three-dimensional-ct-sphere-free-energy-bound/work/chiral-abelia
 uv run research/three-dimensional-ct-sphere-free-energy-bound/work/twist-gram.py
 uv run research/three-dimensional-ct-sphere-free-energy-bound/work/fusion-asymptotic.py
 uv run --with sympy research/three-dimensional-ct-sphere-free-energy-bound/work/stress-next-order.py
+uv run research/three-dimensional-ct-sphere-free-energy-bound/work/nonabelian-localization.py
+uv run research/three-dimensional-ct-sphere-free-energy-bound/work/classical-gauge-localization.py
+uv run --with mpmath research/three-dimensional-ct-sphere-free-energy-bound/work/special-unitary-localization.py
 ```
 
-All eleven programs were executed successfully during their respective batches. The subclass theorems and Gram obstruction follow from analytic derivations; the additional finite-rank \(\mathcal N=2\) values are numerical search results. The last program reproduces algebraic constants, not the unresolved stress-response integrals. The scalar large-rank results and universal proof routes retain the explicit qualifications described above.
+The programs above were executed successfully during their respective batches. The subclass theorems, Gram obstruction, and cap obstruction follow from analytic derivations; the additional finite-rank \(\mathcal N=2\) values are numerical search results. The next-stress program reproduces algebraic constants, not the unresolved stress-response integrals. The scalar large-rank results and universal proof routes retain the explicit qualifications described above.

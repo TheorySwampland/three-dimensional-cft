@@ -2,6 +2,8 @@
 
 Status: fifth exploration batch. The four-puncture SSA inequality has a controlled thin-geometry interpretation, but its finite limit contains an endcap observable rather than an isolated stress two-point coefficient. An exact EMI calculation is given below, together with an actual classical-Einstein check of the annulus subtraction. The universal sphere bound remains unresolved; the derivations await independent review.
 
+Sixth-batch continuation: [free-scalar-cap.md](free-scalar-cap.md) subsequently rules out the proposed sharp inequality \(e_{\rm cap}\geq k_sC_T\) in the actual free scalar. The cap observable and the asymptotic reduction below remain useful, but that suggested bridge is no longer an open proof step.
+
 ## Geometry and subtraction
 
 Keep the geometry and the matched full-theory entropy convention of [twist-fusion.md](twist-fusion.md). Let
