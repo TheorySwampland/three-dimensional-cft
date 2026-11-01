@@ -1,6 +1,6 @@
 # Stress tensor and sphere free energy bound
 
-Research status, 2026-11-01: **active and unresolved**. Four exploration batches have produced analytic bounds for several theory classes, positive leading scalar large-rank gaps, restrictions on generalized gauging, a finite twist-sewing inequality, and exact obstructions to proposed universal proofs. Neither a universal proof nor an admissible counterexample has been obtained. The new derivations below await independent review; no claim of literature novelty is made.
+Research status, 2026-11-01: **paused at Owner's request and unresolved**. Five exploration batches have produced analytic bounds for several theory classes, positive leading scalar large-rank gaps, restrictions on generalized gauging, a finite twist-sewing inequality, and partial calculations at the remaining obstacles. Neither a universal proof nor an admissible counterexample has been obtained. The new derivations below await independent review; no claim of literature novelty is made.
 
 ## Target
 
@@ -125,6 +125,14 @@ The general shortcut of analytically continuing all integer-replica Gram inequal
 
 It is positive at every physical integer replica number but has negative determinant for \(1<n<3/2\). The continuation is fixed by the theory's flat Rényi spectrum. Tensoring enough such factors into a nontrivial CFT extends the obstruction to \(C_T>0\), while increasing its sphere-bound gap. This is a counterexample to an auxiliary positivity assumption, not to the target. The [twist-fusion note](../work/twist-fusion.md) gives both the surviving inequality and the exact obstruction; [the symbolic program](../work/twist-gram.py) constructs the matrix.
 
+The fifth batch evaluates the correlated thin-geometry limit. The strip divergences cancel, leaving
+
+\[
+e_{\mathrm{cap}}=b_{\mathrm{cap}}-\tfrac12 b_{\mathrm{ann}}\leq F.
+\]
+
+Every order of the displacement expansion contributes at order one to this finite cap term, so it cannot be truncated to the \(C_T\) Hessian. A conformal map exchanges the two geometric degenerations; neither avoids this issue. The [asymptotic derivation](../work/fusion-asymptotic.md) includes an exact EMI-model cap calculation and an actual classical-Einstein annulus subtraction. The EMI model is explicitly not an admissible CFT. A new bound \(e_{\mathrm{cap}}\geq k_sC_T\) would suffice, but has not been established.
+
 ## Less supersymmetric gauge search
 
 The center quotient of \(\mathcal N=2\), \(SU(2)_2\) with one adjoint chiral initially looked favorable: its elementary R charge is below \(1/2\), and gauging lowers \(F\). Orthogonal duality identifies the full quotient with the two-chiral theory \(W=Mq^2\), which is already covered by the analytic Wess–Zumino bound. Other tested adjoint and chiral \(U(1)\) theories have positive numerical gaps; those checks are explicitly uncertified and do not establish an all-family theorem.
@@ -165,18 +173,26 @@ D_{O(N)}=0.013509132869274\ldots
 
 No primary determination of that singlet stress coefficient was located; the known next-order non-singlet and current results do not supply it. A sphere-only correction cannot be used as a gap correction or as a controlled Ising estimate. The [next-order record](../work/alternative-mechanism.md) gives the exact coefficient threshold and source distinction.
 
+The fifth batch fixes the next stress-OPE normalization,
+
+\[
+c_2=\frac{1024}{81\pi^4}-b_2,
+\]
+
+and identifies an explicit nonzero higher-twist contribution to the required order-\(N^{-3}\) crossed double discontinuity. The [bootstrap calculation](../work/stress-bootstrap.md) shows why retaining only leading-twist data misses it: unresolved mixing second moments remain necessary. The [auxiliary-field calculation](../work/stress-next-order.md) supplies a two-loop master functional and a partial shadow-kernel reduction. Its remaining metric-response and regulator terms prevent interpreting the isolated contribution as the full \(c_2\) or a sign bound.
+
 ## Continuation
 
 The central obstacle is a universal relation between an absolute sphere functional and its local stress response. Neither positivity of the latter nor the ordinary F theorem supplies that relation.
 
 The next useful calculations are:
 
-1. Control the correlated shape and mutual-information terms in the surviving four-puncture SSA inequality. General real-replica Gram positivity is now explicitly excluded, so it must not be added as an axiom to close that gap.
-2. Obtain the next singlet stress coefficient \(c_2\), or a different controlled finite-rank observable pair, for a nonsupersymmetric scalar candidate near saturation. The sphere correction alone is insufficient, and a finite-order result still needs remainder control for a specified rank.
+1. Establish a finite-cap inequality, or a different estimate on the full four-puncture geometry, that links its finite shape data to \(C_T\). General real-replica Gram positivity is excluded, and the thin limit does not suppress higher displacement correlators.
+2. Complete the next singlet stress calculation: either determine the bootstrap mixing moments or evaluate the remaining metric-response masters with matched regulator and counterterms. The isolated master contribution is not the full \(c_2\). A finite-order result would still need remainder control for a specified rank.
 3. Revisit the intrinsic \(PSU(2)_{-10}\) construction only with new physical input: its conformal potential, the one-adjoint-puncture spectrum, or a duality identifying the residual spin theory. Category matching alone has not supplied those data.
 4. Use the general \(\mathcal N=2\) insertion for a candidate with a new reason to approach the bound, rather than an unconstrained scan of the same safe limits. For an Euler-shift proposal, supply the additional leading thermal phases required for a consistent canonical trace.
 
-The research goal remains active. Settling a subclass or documenting an obstruction is substantive progress, but does not complete the universal quantifier in the target.
+The research goal is paused, not complete. On resumption, read `ENTRY.md` in full and continue from the explicit gaps above. Settling a subclass or documenting an obstruction does not complete the universal quantifier in the target.
 
 ## Reproduction
 
@@ -192,6 +208,8 @@ uv run research/three-dimensional-ct-sphere-free-energy-bound/work/n2-squashing.
 uv run research/three-dimensional-ct-sphere-free-energy-bound/work/less-supersymmetric-gauge.py --level 2
 uv run research/three-dimensional-ct-sphere-free-energy-bound/work/chiral-abelian.py --compare-degree 56
 uv run research/three-dimensional-ct-sphere-free-energy-bound/work/twist-gram.py
+uv run research/three-dimensional-ct-sphere-free-energy-bound/work/fusion-asymptotic.py
+uv run --with sympy research/three-dimensional-ct-sphere-free-energy-bound/work/stress-next-order.py
 ```
 
-All nine programs were executed successfully during their respective batches. The subclass theorems and Gram obstruction follow from analytic derivations; the additional finite-rank \(\mathcal N=2\) values are numerical search results. The scalar large-rank results and universal proof routes retain the explicit qualifications described above.
+All eleven programs were executed successfully during their respective batches. The subclass theorems and Gram obstruction follow from analytic derivations; the additional finite-rank \(\mathcal N=2\) values are numerical search results. The last program reproduces algebraic constants, not the unresolved stress-response integrals. The scalar large-rank results and universal proof routes retain the explicit qualifications described above.
