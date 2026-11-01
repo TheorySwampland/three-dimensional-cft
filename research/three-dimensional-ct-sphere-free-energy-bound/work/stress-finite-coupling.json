@@ -1,0 +1,39 @@
+{
+  "data": [
+    {
+      "M_over_p": "1.0",
+      "prism_after_mass_term": "-0.0658088471102820134652301",
+      "tetrahedron_log_subtracted_bracket": "0.746814836721196220514707",
+      "pillow_log_subtracted_bracket": "0.467401100272339654708623"
+    },
+    {
+      "M_over_p": "10.0",
+      "prism_after_mass_term": "-0.0960097177083691951928985",
+      "tetrahedron_log_subtracted_bracket": "0.118919742673835663194172",
+      "pillow_log_subtracted_bracket": "0.232302973138033955839547"
+    },
+    {
+      "M_over_p": "100.0",
+      "prism_after_mass_term": "-0.100761644080580050822923",
+      "tetrahedron_log_subtracted_bracket": "0.0133439702387102136854198",
+      "pillow_log_subtracted_bracket": "0.222414442596502261907114"
+    },
+    {
+      "M_over_p": "1000.0",
+      "prism_after_mass_term": "-0.101264927847997125832831",
+      "tetrahedron_log_subtracted_bracket": "0.00136207756261265066201613",
+      "pillow_log_subtracted_bracket": "0.222225065326348277328746"
+    },
+    {
+      "M_over_p": "10000.0",
+      "prism_after_mass_term": "-0.101315555025406639986394",
+      "tetrahedron_log_subtracted_bracket": "0.00013662195769218383660264",
+      "pillow_log_subtracted_bracket": "0.22222225986358397736117"
+    }
+  ],
+  "limits": {
+    "prism": "-0.101321183642337771443879",
+    "tetrahedron_bracket": "0",
+    "pillow_bracket": "0.222222222222222222222222"
+  }
+}

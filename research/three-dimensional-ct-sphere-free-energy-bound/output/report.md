@@ -1,6 +1,6 @@
 # Stress tensor and sphere free energy bound
 
-Research status, 2026-11-01: **active and unresolved**. Six exploration batches have produced analytic bounds for several theory classes, positive leading scalar large-rank gaps, restrictions on generalized gauging, and finite twist-sewing results. The sixth batch proves a common stronger bound for good fundamental SQCD with classical gauge groups and rules out the proposed sharp endcap bridge using the actual free scalar vacuum. The next stress-coefficient calculation continues. Neither a universal proof nor an admissible counterexample has been obtained. The new derivations below await independent review; no claim of literature novelty is made.
+Research status, 2026-11-01: **active and unresolved**. Seven exploration batches have produced analytic bounds for several theory classes, positive leading scalar large-rank gaps, restrictions on generalized gauging, and finite sewing results. The recent batches prove a common stronger bound for good fundamental SQCD with classical gauge groups, rule out the proposed sharp endcap bridge using the actual free scalar vacuum, and evaluate additional finite stress subintegrals. The full next stress coefficient and the universal bound remain unresolved. Neither a universal proof nor an admissible counterexample has been obtained. The new derivations below await independent review; no claim of literature novelty is made.
 
 ## Target
 
@@ -99,6 +99,8 @@ The fourth batch identifies the corresponding spin TQFT at the gapped endpoint, 
 
 The apparent noncompact \(\mathbb R\) Chern–Simons normalization loophole is also excluded in its proposed decoupled form. Its empty solid-torus state is a delta distribution, incompatible with the finite identity gluing required by \(\mathcal H(S^2)=\mathbb C\). Normalized Hilbert-space states restore \(|Z(S^3)|\leq1\) even when \(\mathcal H(T^2)\) is infinite dimensional. See [the explicit construction](../work/alternative-mechanism.md).
 
+The abstract invertible-bulk construction has a separate resolution. A real four-dimensional Euler TFT is genuinely invertible and reflection-positive; rejecting it merely because its amplitudes are not phases would be incorrect. Its unitary three-dimensional anomaly truncation is nevertheless trivial. The bulk-ball factor therefore cancels when one extracts the intrinsic standalone boundary amplitude, and cannot shift the target \(F\). The [Euler-anomaly note](../work/euler-anomaly.md) distinguishes this from normalizing the CFT hemisphere state and gives the fully extended source.
+
 ## Holographic completion
 
 A formal four-dimensional Euler term changes \(F\) without changing the graviton stress coefficient and appears to permit violations. The third batch isolates a boundary consistency constraint: if the thermal \(S^2\) ensemble is exhausted by the usual thermal-AdS and Schwarzschild–AdS saddles, too large an Euler coefficient produces a finite jump in the leading \(\log Z\) when the black-hole branch appears. A finite pointwise large-central-charge limit of canonical \(\log\operatorname{Tr}e^{-\beta H}\) must instead be convex and continuous.
@@ -118,6 +120,17 @@ This identifies the missing information as an integrated low-temperature respons
 An explicit family of positive finite spectra has a unique ground state, ordinary Rényi positivity, the normalized slope, a collider-compatible local curvature, and even the proposed high-temperature envelope, while its entropy-to-heat-capacity ratio tends to zero. These are **not CFT counterexamples**. They prove that those thermodynamic inputs alone cannot force the desired intercept bound. The construction, free-fermion and classical-Einstein checks, and the obstruction to a naive critical-vector replica saddle are in [the entropic note](../work/entropic-route.md).
 
 The obstruction survives adding a nonzero conformal high-temperature power law. A positive mixture with a free-scalar thermal sector can retain eighty percent of the scalar high-temperature growth, the normalized slope and Einstein-like curvature, and the scalar upper envelope, while its intercept approaches eighty percent of the scalar value. The missing condition is therefore more than the high-temperature scaling exponent; the constructed mixture is still not a local conformal theory.
+
+## Metric sewing
+
+The seventh batch examines genus-one metric sewing. A torus cut of the round sphere cannot become totally geodesic by a Weyl transformation. Its reflected double develops
+
+\[
+F[g_\epsilon]=-\frac{\pi C_T}{12}
+\int_\Sigma\widehat K^2\log(L/\epsilon)+O(1).
+\]
+
+The Willmore theorem gives \(\int_\Sigma\widehat K^2\geq4\pi^2\) for every embedded torus, with the Clifford torus minimizing it. Thus optimizing the cut cannot remove this stress-controlled divergence. A finite overlap inequality requires an additional matched prescription and finite-remainder estimate. See [the Heegaard-seam derivation](../work/heegaard-seam.md), including the actual free-scalar check.
 
 ## Replica normalization
 
@@ -169,6 +182,8 @@ The conclusion does not assume that the cap limit exists. It refutes the auxilia
 
 The [free-scalar cap note](../work/free-scalar-cap.md) also shows why many separated contacts cannot dilute the slack: a chain-rule argument gives an extensive lower bound without assuming independent vacuum outputs. Ordinary weak deformations of one round disk cancel the \(F\) term in each SSA cell. Crowded, conformally degenerating, and null constructions remain outside the resulting obstruction.
 
+The null alternative is constrained differently. Regular positive cuts on one cone are Markov, but both the absolute \(F\) term and its universal null-shape Hessian cancel. Letting the radius vanish at one angle collapses the bulk domain onto the cone; it does not create several ordinarily normalized disks. The [null-Markov note](../work/null-markov.md) gives this geometric estimate, a multiple-cone test, and a targeted OPE obstruction: the resummed two-copy mutual-information sector has a volume collision divergence requiring higher-copy cancellations, while its isolated stress contribution loses the overall \(C_T\) normalization. No positive sum rule for the desired finite constant follows from that sector alone.
+
 ## Less supersymmetric gauge search
 
 The center quotient of \(\mathcal N=2\), \(SU(2)_2\) with one adjoint chiral initially looked favorable: its elementary R charge is below \(1/2\), and gauging lowers \(F\). Orthogonal duality identifies the full quotient with the two-chiral theory \(W=Mq^2\), which is already covered by the analytic Wess–Zumino bound. Other tested adjoint and chiral \(U(1)\) theories have positive numerical gaps; those checks are explicitly uncertified and do not establish an all-family theorem.
@@ -217,6 +232,23 @@ c_2=\frac{1024}{81\pi^4}-b_2,
 
 and identifies an explicit nonzero higher-twist contribution to the required order-\(N^{-3}\) crossed double discontinuity. The [bootstrap calculation](../work/stress-bootstrap.md) shows why retaining only leading-twist data misses it: unresolved mixing second moments remain necessary. The [auxiliary-field calculation](../work/stress-next-order.md) supplies a two-loop master functional and a partial shadow-kernel reduction. Its remaining metric-response and regulator terms prevent interpreting the isolated contribution as the full \(c_2\) or a sign bound.
 
+The seventh batch evaluates the previously unresolved first-variation sewing as an explicitly convergent positive momentum integral. Its stress contribution is strictly negative, with the numerical estimate \(c_{2,R}\approx-0.0049\); the sign is analytic, while the numerical magnitude has no certified tail enclosure. The [prism continuation](../work/stress-prism-continuation.md) gives evaluated tensor subvertices, the integral, and corrected high-precision sample records.
+
+The [self-energy reduction](../work/stress-selfenergy.md) also obtains the finite prism kernel \(-1/(\pi^2|p|)\) and the tetrahedron pole. The [finite-coupling calculation](../work/stress-finite-coupling.md) reproduces the nonlocal limits through ordinary convergent integrals in the original local scalar completion, retaining the explicit mass subtraction. These fix additional ingredients of a common prescription. They do not determine the full off-round metric response: the pillow, tetrahedron, seagull, and counterterm contributions must still be combined before assigning a physical \(c_2\) or a bound on it.
+
+The [pillow reduction](../work/stress-pillow-norm.md) isolates a finite positive contribution, numerically \(+0.0141607656663\), and expresses its remaining term as a specified spectral-power derivative of an auxiliary determinant. The [metric prescription and dependency map](../work/stress-metric-prescription.md) now supplies explicit finite-coupling, covariant-regulator vertices, including the second metric seagull. It identifies exactly which remaining terms obstruct an upper bound on \(c_2\); positivity or negativity of the isolated norms does not determine them.
+
+## Collider-weighted comparison
+
+A sharper candidate organizes a different local test:
+
+\[
+F\geq F_{\rm ref}:=n_sF_s+n_MF_M
+=\left[\frac{4\pi^2\log2}{3}-\frac{\zeta(3)}2t_4\right]C_T.
+\]
+
+Here \(n_s,n_M\geq0\) are the parity-even scalar and Majorana weights in \(\langle TTT\rangle\). This would imply the target and saturate on all finite free-field products, but it is not established. The [focused comparison](../work/collider-free-reference.md) shows that Gross–Neveu passes its leading large-rank test without requiring the unknown tensor-structure split. For critical \(O(N)\), writing \(t_4=4-a/N+\cdots\), the decisive leading condition is \(a\leq2.36625154759\ldots\). Computing that coefficient is an independent local test of this stronger proposal; failure would not refute the original bound.
+
 ## Continuation
 
 The central obstacle is a universal relation between an absolute sphere functional and its local stress response. Neither positivity of the latter nor the ordinary F theorem supplies that relation.
@@ -224,9 +256,10 @@ The central obstacle is a universal relation between an absolute sphere function
 The next useful calculations are:
 
 1. Seek a new geometry or normalization-sensitive principle that can saturate on the free scalar. The sharp cap bridge and optimization within the semicircle family are excluded. Weak round-disk SSA cells cancel \(F\), while separated nondegenerate topology changes have positive scalar slack. Null or more singular sewing constructions require additional control.
-2. Complete the next singlet stress calculation: either determine the bootstrap mixing moments or evaluate the remaining metric-response masters with matched regulator and counterterms. The isolated master contribution is not the full \(c_2\). A finite-order result would still need remainder control for a specified rank.
+2. Complete the next singlet stress calculation: either determine the bootstrap mixing moments or evaluate the remaining metric-response masters with matched regulator and counterterms. The convergent quadratic sewing and common finite-coupling self-energies are now available. They are not the full \(c_2\). A finite-order result would still need remainder control for a specified rank.
 3. Revisit the intrinsic \(PSU(2)_{-10}\) construction only with new physical input: its conformal potential, the one-adjoint-puncture spectrum, or a duality identifying the residual spin theory. Category matching alone has not supplied those data.
 4. For a genuinely new gauge-theory candidate, use the general \(\mathcal N=2\) insertion or develop a stress-sensitive quiver kernel. The good classical fundamental \(\mathcal N=4\) SQCD families above are now analytically excluded as counterexample sources. For an Euler-shift proposal, supply the additional leading thermal phases required for a consistent canonical trace.
+5. Determine the leading collider departure of the critical scalar vector theory to test the stronger free-reference inequality. The inclusive energy-flux channel that vanishes in the free scalar is a possible finite-integral route, distinct from the full next-order \(TT\) calculation.
 
 The research goal is active and not complete. On interruption and resumption, read `ENTRY.md` in full and continue from the explicit gaps above. Settling a subclass or documenting an obstruction does not complete the universal quantifier in the target.
 
@@ -251,6 +284,8 @@ uv run --with sympy research/three-dimensional-ct-sphere-free-energy-bound/work/
 uv run research/three-dimensional-ct-sphere-free-energy-bound/work/nonabelian-localization.py
 uv run research/three-dimensional-ct-sphere-free-energy-bound/work/classical-gauge-localization.py
 uv run --with mpmath research/three-dimensional-ct-sphere-free-energy-bound/work/special-unitary-localization.py
+uv run --with mpmath research/three-dimensional-ct-sphere-free-energy-bound/work/stress-selfenergy.py
+uv run --with mpmath research/three-dimensional-ct-sphere-free-energy-bound/work/stress-finite-coupling.py
 ```
 
-The programs above were executed successfully during their respective batches. The subclass theorems, Gram obstruction, and cap obstruction follow from analytic derivations; the additional finite-rank \(\mathcal N=2\) values are numerical search results. The next-stress program reproduces algebraic constants, not the unresolved stress-response integrals. The scalar large-rank results and universal proof routes retain the explicit qualifications described above.
+The programs above were executed successfully during their respective batches. The longer prism and pillow quadrature commands and raw records are linked from their individual notes. The subclass theorems, Gram obstruction, and cap obstruction follow from analytic derivations; the additional finite-rank \(\mathcal N=2\) values are numerical search results. The next-stress program reproduces algebraic constants, while the new programs evaluate the specified subintegrals. None computes the full \(c_2\) or a finite-rank remainder. The scalar large-rank results and universal proof routes retain the explicit qualifications described above.

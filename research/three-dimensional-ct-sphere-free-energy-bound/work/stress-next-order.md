@@ -2,6 +2,8 @@
 
 Status, 2026-11-01: partial analytic reduction, not a determination of the coefficient or a bound on it. This batch stopped at Owner's quota instruction. No finite-rank counterexample follows. The new result is an explicitly normalized two-loop auxiliary-field functional and an algebraic reduction of its prism term containing a computable sextic contribution. Its remaining term and regulator matching are unresolved. A parallel bootstrap calculation identifies a concrete missing higher-twist contribution in [stress-bootstrap.md](stress-bootstrap.md).
 
+After Owner resumed the task, the [prism continuation](stress-prism-continuation.md) reduced the remaining first-variation sewing to an explicit convergent momentum integral, with negative contribution approximately \(-0.0049\), and evaluated a finite auxiliary self-energy. The full prism matching and the complete \(c_2\) remain unresolved; the continuation records the current distinction between the finite term and the conditional full-prism sign.
+
 ## Target and normalization
 
 Write
