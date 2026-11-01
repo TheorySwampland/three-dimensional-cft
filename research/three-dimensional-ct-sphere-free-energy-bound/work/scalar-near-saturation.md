@@ -1,6 +1,6 @@
 # Scalar theory near saturation
 
-Status: exploratory calculation, 2026-11-01. No counterexample is established. The numerical Ising comparison is evidence only; the coupled-vector extension below is conditional on the stated large-rank saddle and needs further scrutiny before use as a general result.
+Status: exploratory calculation, 2026-11-01. No counterexample is established. The numerical Ising comparison is evidence only. The coupled-vector argument below records the original sphere-saddle gap; the later [flat-space derivation](mixed-vector.md) obtains the rank-counted physical stress coefficient under explicit critical-branch assumptions, without assuming that the bare sphere tadpole vanishes.
 
 ## Normalization
 
@@ -80,8 +80,8 @@ D=r d_0+O(N_{\min}^{-1}).
 
 This would rule out a new leading-order violation obtained merely by mixing identical scalar double-trace channels. For \(r>0\) its limiting gap is strictly positive. The diagonal case reduces to a product of critical vector theories and already follows from additivity.
 
-**Unresolved step for a general mixing matrix.** One must ensure that the conformal saddle, auxiliary tadpole subtraction, and stress-tensor improvement do not add a mixing-dependent order-one quadratic metric term. The round-sphere determinant alone does not establish this. In particular, the auxiliary saddle can move at second order in a metric deformation; its contribution must be treated consistently with the one-loop tadpole. The free theory has \(\langle O_iT\rangle=0\), which removes a first-order saddle shift, but that is not by itself a complete proof of the order-one Hessian statement. Finite-rank existence, stability, and lifting of large-rank fixed manifolds are additional conditions. Until these are settled, only the conditional rank-counting formula is claimed.
+**Sphere-saddle gap.** One must ensure that the conformal saddle, auxiliary tadpole subtraction, and stress-tensor improvement do not add a mixing-dependent order-one quadratic metric term. The round-sphere determinant alone does not establish this. In particular, the auxiliary saddle can move at second order in a metric deformation; its contribution must be treated consistently with the one-loop tadpole. The free theory has \(\langle O_iT\rangle=0\), which removes a first-order saddle shift, but that is not by itself a complete proof of the order-one Hessian statement. The subsequent [mixed-vector calculation](mixed-vector.md) resolves the physical \(C_T\) question through flat-space transverse-traceless correlators and critical tadpole subtraction. It also demonstrates why the bare sphere shortcut is unsafe. Finite-rank existence, stability, lifting of large-rank fixed manifolds, and higher corrections remain conditions on its application.
 
 ## Next calculation
 
-The nearest useful scalar tests are the finite-rank Ising free energy with controlled extrapolation, the coupled-vector Hessian term just isolated, and ultraviolet sextic vector fixed points. A free-energy expansion or an entropy estimate alone is insufficient: the comparison requires both observables in the same admissible theory and a sign that survives the remainder.
+The nearest useful scalar tests are the finite-rank Ising free energy with controlled extrapolation and higher corrections on actual interacting branches. The [mixed-vector](mixed-vector.md) and [sextic-vector](sextic-vector.md) continuations now obtain positive leading large-rank gaps under their stated physical assumptions. A finite-order expansion alone is insufficient for a specified finite rank: the comparison requires both observables in the same admissible theory and a sign that survives the remainder.

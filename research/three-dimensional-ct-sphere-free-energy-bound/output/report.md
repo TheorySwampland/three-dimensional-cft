@@ -1,6 +1,6 @@
 # Stress tensor and sphere free energy bound
 
-Research status, 2026-11-01: **active and unresolved**. The full entry and authoritative problem statement have been read. The first exploration batch produced analytic results for restricted theory classes, a global-gauging search mechanism, and a precise obstruction to one proposed proof strategy. It produced neither a universal proof nor an admissible counterexample. The new derivations below await independent review; no claim of literature novelty is made.
+Research status, 2026-11-01: **active and unresolved**. Two exploration batches have produced analytic bounds for several theory classes, positive leading gaps on scalar large-rank branches, a global-gauging search mechanism, and a precise obstruction to one proposed proof strategy. Neither a universal proof nor an admissible counterexample has been obtained. The new derivations below await independent review; no claim of literature novelty is made.
 
 ## Target
 
@@ -33,6 +33,25 @@ F_k=-\log\left[\sqrt{\frac2k}\sin\frac\pi{4k}\right],
 \]
 
 These imply the target for \(k\geq3\). An exact Mordell integral supplies \(C_{T,2}=3/\pi^2-3(1+\sqrt2)/\pi^3\), proving the remaining level. Parity supplies negative levels. The argument also covers two specified low-level quotient theories through published dualities; it does not cover all Class R theories. See [the computable-family derivation](../work/computable-family.md) and [its calculation](../work/rank-zero.py).
+
+## Abelian gauge family
+
+For the standard \(\mathcal N=4\), \(U(1)^r\) Yang–Mills family with \(n\) hypermultiplets, an arbitrary full-rank integer charge matrix, and no Chern–Simons or BF coupling, the second batch gives
+
+\[
+\boxed{F\geq\frac{4\pi^4\log2}{3(\pi^2+2)}C_T
+=7.58450852329\ldots\,C_T>k_sC_T\quad(C_T>0).}
+\]
+
+The proof uses the positive localization measure to obtain \(F\geq n\log2\). A dilation identity bounds the stress insertion in rank \(r\); Fourier transformation gives the complementary rank \(n-r\) bound. Both the hyperbolic-secant determinant and its stress insertion are Fourier invariant, so the argument equates the stress responses directly. The integer lattice factor is retained: a nonprimitive charge embedding shifts \(F\) upward by \(\log d\), with \(d\) the greatest common divisor of its maximal minors.
+
+This proves a uniform gap of at least \(0.0792506413\ldots n\) in this localization framework. The [Abelian derivation](../work/abelian-localization.md) states the infrared and global-normalization assumptions and provides the complete Fourier and lattice argument. The [companion calculation](../work/abelian-localization.py) illustrates it for several charge vectors.
+
+## Diagonal S-fold family
+
+The diagonal \(T[SU(2)]\) S-fold theory and its specified \(\text{``PSU(2)''}\) global quotient satisfy the target for every integer \(|k|\geq3\), within the source's SCFT and localization framework. The calculation retains the anomaly-canceling topological factor at odd levels. It reduces the axial Hessian to a one-dimensional Fresnel integral, rotates to a positive-weight representation, and proves a uniform insertion bound giving \(C_T<21/\pi^4\).
+
+For \(|k|\geq5\), the full quotient free energy obeys \(F>\log8>2>k_sC_T\); the earlier exact and duality results cover levels three and four. Thus this continuation is an all-level analytic result, rather than a scan of examples. See [the derivation](../work/global-form-continuation.md) and [the calculation](../work/s-fold.py).
 
 ## Global structure
 
@@ -69,7 +88,20 @@ D_{O(N)}=0.013509132869274\ldots+O(N^{-1}),
 
 so its controlled large-rank limit favors the bound. It cannot establish the sign at a specified small rank without a remainder estimate. For Ising, the approximate required value \(F\gtrsim0.0604\) lies below the published fuzzy-sphere estimate \(0.0612(5)\), but the latter is not a rigorous enclosure of all extrapolation errors.
 
-A possible extension to mixed scalar double-trace channels has a simple rank-counting sphere determinant. Its stress response still requires control of the moving conformal saddle and the auxiliary tadpole; it is recorded as a conditional calculation, not a proved general result. See [the scalar note](../work/scalar-near-saturation.md).
+For \(r\) mixed critical scalar double-trace channels, the second batch derives the same leading gap multiplied by \(r\), under explicit conformal-branch and large-rank assumptions. The physical separated-point stress calculation counts both connected diagram classes and removes the critical flat-space tadpole. A bare sphere tadpole is demonstrably nonzero, so the original shortcut is unsafe. See [the mixed-vector derivation](../work/mixed-vector.md), which resolves the stress calculation identified in [the earlier scalar note](../work/scalar-near-saturation.md), while retaining the finite-rank existence and remainder qualifications.
+
+The sextic Pisarski ultraviolet branch also moves toward positive gap at leading large \(N\):
+
+\[
+C_T=NC_{T,s}-\frac{96}{5\pi^6N}+O(N^{-2}),\qquad
+F=NF_s+O(N^{-2}),
+\]
+
+\[
+F-k_sC_T=\frac{0.134152620453\ldots}{N}+O(N^{-2}).
+\]
+
+The [sextic derivation](../work/sextic-vector.md) extracts a perturbative diagram coefficient without identifying the infrared and ultraviolet fixed-point branches. Its [index-counting argument](../work/sextic-counting.md) excludes higher powers of the coupling from the same leading stress term. The sphere term follows from a vanishing conformally renormalized marginal two-point integral. This conclusion is conditional on the physical conformal expansion; no nonperturbative existence proof or finite-\(N\) error threshold is claimed.
 
 ## Continuation
 
@@ -77,19 +109,22 @@ The central obstacle is a universal relation between an absolute sphere function
 
 The next useful calculations are:
 
-1. Determine the stress-coefficient correction at the ultraviolet sextic vector fixed point with a controlled large-rank expansion. Its possible flow to free scalars gives an F-theorem handle, but does not determine the needed \(C_T\) inequality.
-2. Continue global-form tests in genuinely interacting gauge theories, retaining the complete one-form-gauging normalization and verifying the unique vacuum. A positive result before gauging alone is insufficient.
-3. Resolve the auxiliary-saddle term in the mixed-vector stress response, or obtain a physical low-temperature replica inequality that survives phase transitions and global-sector matching.
+1. Seek a CFT-specific global inequality that controls the low-temperature replica response or absolute sphere functional. The finite-spectrum obstruction shows why ordinary thermodynamic positivity is insufficient.
+2. Move gauge-theory searches beyond the proved Abelian Yang–Mills, Wess–Zumino, and diagonal S-fold families, especially to non-Abelian or less supersymmetric theories. Retain the full global form; a positive result before one-form gauging alone is insufficient.
+3. For nonsupersymmetric scalar candidates close to saturation, control a finite-rank calculation or a higher-order remainder on an actual conformal branch. The leading critical, mixed, and sextic vector corrections now favor the bound, so repeating those limits would not add evidence about the remaining gap.
 
 The research goal remains active. Settling a subclass or documenting an obstruction is substantive progress, but does not complete the universal quantifier in the target.
 
 ## Reproduction
 
-From the repository root, the two numerical illustrations are executable with:
+From the repository root, the numerical illustrations are executable with:
 
 ```sh
 uv run research/three-dimensional-ct-sphere-free-energy-bound/work/wess-zumino.py
 uv run research/three-dimensional-ct-sphere-free-energy-bound/work/rank-zero.py
+uv run research/three-dimensional-ct-sphere-free-energy-bound/work/abelian-localization.py
+uv run research/three-dimensional-ct-sphere-free-energy-bound/work/sextic-vector.py
+uv run research/three-dimensional-ct-sphere-free-energy-bound/work/s-fold.py
 ```
 
-Both were executed successfully during this batch. The signs in the two subclass results follow from their analytic derivations, rather than a numerical scan. The scalar mixing extension and universal thermal inequality retain the explicit gaps described above.
+All five programs were executed successfully during their respective batches. The subclass signs follow from analytic derivations, rather than numerical scans. The scalar large-rank results and the proposed universal thermal route retain the explicit qualifications described above.
