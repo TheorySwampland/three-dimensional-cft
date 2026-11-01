@@ -1,6 +1,6 @@
 # Stress tensor and sphere free energy bound
 
-Research status, 2026-11-01: **active and unresolved**. Two exploration batches have produced analytic bounds for several theory classes, positive leading gaps on scalar large-rank branches, a global-gauging search mechanism, and a precise obstruction to one proposed proof strategy. Neither a universal proof nor an admissible counterexample has been obtained. The new derivations below await independent review; no claim of literature novelty is made.
+Research status, 2026-11-01: **active and unresolved**. Three exploration batches have produced analytic bounds for several theory classes, positive leading scalar large-rank gaps, restrictions on generalized gauging, and precise obstructions to proposed universal proofs. Neither a universal proof nor an admissible counterexample has been obtained. The new derivations below await independent review; no claim of literature novelty is made.
 
 ## Target
 
@@ -66,6 +66,16 @@ F(\mathcal T/A)=F(\mathcal T)-\log|A|,
 
 Thus the universal conjecture would require \(D(\mathcal T)\geq\log|A|\) whenever the quotient is also admissible. This is a concrete counterexample search criterion. A trivially acting one-form symmetry does not work: its gauging creates additional dimension-zero vacua. The proof, finite-gauge measure, anomaly-cancellation accounting, and Class R candidate are recorded in [the global-structure note](../work/global-structure.md).
 
+The third batch also excludes an entire noninvertible construction: every connected commutative separable algebra in the quantum \(\operatorname{Rep}(G)\) lines of a finite orbifold \(\mathcal T/G\) is \(\operatorname{Fun}(G/H)\). Condensing it gives the full subgroup orbifold \(\mathcal T/H\), by an equivalence of bundle groupoids compatible with sewing. Its gap is \(D(\mathcal T)+\log|H|\), so it cannot create a violation from an original theory satisfying the bound.
+
+An intrinsic braided candidate remains outside that argument: the proposed critical \(SU(10)_2\) theory with a symmetric-tensor scalar and an exceptional \(E_6\) condensation of dimension \(3+\sqrt3\). It could lower \(F\) by \(\log(3+\sqrt3)\) at fixed \(C_T\), but the required physical observables, fixed-point data, and full admissibility are missing. This is a concrete research candidate, not a counterexample. See [the generalized-gauging note](../work/generalized-global-structure.md).
+
+## Holographic completion
+
+A formal four-dimensional Euler term changes \(F\) without changing the graviton stress coefficient and appears to permit violations. The third batch isolates a boundary consistency constraint: if the thermal \(S^2\) ensemble is exhausted by the usual thermal-AdS and Schwarzschild–AdS saddles, too large an Euler coefficient produces a finite jump in the leading \(\log Z\) when the black-hole branch appears. A finite pointwise large-central-charge limit of canonical \(\log\operatorname{Tr}e^{-\beta H}\) must instead be convex and continuous.
+
+Under that explicit saddle hypothesis, the allowed coefficient implies \(F/C_T\geq4\pi^4/27>k_s\). Additional leading phases could evade the hypothesis, so this is a conditional completion obstruction, not a theorem about all holographic CFTs. The [same note](../work/generalized-global-structure.md) gives the exact normalization, a separate compact-hyperbolic entropy test, and the limitations of an unrestricted entropy-surface argument.
+
 ## Proof obstruction
 
 When the hyperbolic thermal prescription is matched to the full sphere observable, define \(\Psi(1)=6F/(\pi^4C_T)\) and normalize \(\Psi'(1)=1\). The conjecture is equivalent to
@@ -77,6 +87,27 @@ When the hyperbolic thermal prescription is matched to the full sphere observabl
 This identifies the missing information as an integrated low-temperature response, including residual entropy and any phase transition. A recently proposed high-temperature scalar envelope does not provide that information.
 
 An explicit family of positive finite spectra has a unique ground state, ordinary Rényi positivity, the normalized slope, a collider-compatible local curvature, and even the proposed high-temperature envelope, while its entropy-to-heat-capacity ratio tends to zero. These are **not CFT counterexamples**. They prove that those thermodynamic inputs alone cannot force the desired intercept bound. The construction, free-fermion and classical-Einstein checks, and the obstruction to a naive critical-vector replica saddle are in [the entropic note](../work/entropic-route.md).
+
+The obstruction survives adding a nonzero conformal high-temperature power law. A positive mixture with a free-scalar thermal sector can retain eighty percent of the scalar high-temperature growth, the normalized slope and Einstein-like curvature, and the scalar upper envelope, while its intercept approaches eighty percent of the scalar value. The missing condition is therefore more than the high-temperature scaling exponent; the constructed mixture is still not a local conformal theory.
+
+## Replica normalization
+
+For the canonically sewn circular twist amplitude \(a(n)=\log\langle\tau_n(S^1)\rangle_{\mathrm{univ}}\), the third batch derives
+
+\[
+a(n)=(n-1)F-4\pi\int_1^n\frac{h_q}{q}\,dq,
+\qquad a''(1)=-\frac{\pi^4}{6}C_T.
+\]
+
+Thus even complete local twist-weight data \(h_n\) leave \(F\) as an integration constant. Relative entropies between replica-weighted states cancel that constant exactly. Their universal quadratic term is negative, so positivity of the full regulated relative entropy cannot be imposed on the constant term alone. Analytic continuation below replica number one also gives a negative displacement coefficient; it is not a two-sided unitary line-defect family.
+
+These are CFT-specific restrictions on prospective proof methods. Defect RG preserves permutation monodromy, and generic unitary line defects need not satisfy a positive entropy-to-displacement bound. The focused remaining target is an inequality for the finite normalization of **unnormalized canonical twist fusion**, rather than another normalized response inequality. See [the replica-defect derivation](../work/replica-defect.md).
+
+## Less supersymmetric gauge search
+
+The center quotient of \(\mathcal N=2\), \(SU(2)_2\) with one adjoint chiral initially looked favorable: its elementary R charge is below \(1/2\), and gauging lowers \(F\). Orthogonal duality identifies the full quotient with the two-chiral theory \(W=Mq^2\), which is already covered by the analytic Wess–Zumino bound. Other tested adjoint and chiral \(U(1)\) theories have positive numerical gaps; those checks are explicitly uncertified and do not establish an all-family theorem.
+
+The calculation produced an elementary squashing insertion for a general \(\mathcal N=2\) chiral, valid by meromorphic continuation on justified complex Coulomb contours. Topological R mixing and its imaginary-FI Hessian are retained in the chiral-Abelian examples. This provides a reusable tool for a more targeted finite-rank search. See [the gauge search](../work/less-supersymmetric-gauge.md), [the squashing derivation](../work/n2-squashing.md), and [the chiral-Abelian result](../work/chiral-abelian.md).
 
 ## Scalar precision
 
@@ -109,9 +140,10 @@ The central obstacle is a universal relation between an absolute sphere function
 
 The next useful calculations are:
 
-1. Seek a CFT-specific global inequality that controls the low-temperature replica response or absolute sphere functional. The finite-spectrum obstruction shows why ordinary thermodynamic positivity is insufficient.
-2. Move gauge-theory searches beyond the proved Abelian Yang–Mills, Wess–Zumino, and diagonal S-fold families, especially to non-Abelian or less supersymmetric theories. Retain the full global form; a positive result before one-form gauging alone is insufficient.
-3. For nonsupersymmetric scalar candidates close to saturation, control a finite-rank calculation or a higher-order remainder on an actual conformal branch. The leading critical, mixed, and sextic vector corrections now favor the bound, so repeating those limits would not add evidence about the remaining gap.
+1. Derive a finite-amplitude sewing or fusion inequality for canonical permutation twists. It must retain the coefficient \(a'(1)=F\), which local twist response and replica relative entropy discard.
+2. Determine whether the intrinsic \(PSU(2)_{-10}\) condensation candidate is an actual admissible conformal branch, and whether spin/global decomposition reduces it to a harmless topological construction, before attempting an expensive sphere calculation.
+3. Use the general \(\mathcal N=2\) insertion only for a candidate with a new reason to approach the bound, such as nontrivial unscreened lines and coupled R mixing. The smallest tested adjoint quotient is now explained by a covered duality; further unconstrained scans of the same limits have low information gain.
+4. For nonsupersymmetric scalar candidates close to saturation, control a finite-rank calculation or a higher-order remainder on an actual conformal branch. The leading critical, mixed, and sextic vector corrections favor the bound. For an Euler-shift proposal, supply the additional leading thermal phases needed for a consistent canonical trace.
 
 The research goal remains active. Settling a subclass or documenting an obstruction is substantive progress, but does not complete the universal quantifier in the target.
 
@@ -125,6 +157,9 @@ uv run research/three-dimensional-ct-sphere-free-energy-bound/work/rank-zero.py
 uv run research/three-dimensional-ct-sphere-free-energy-bound/work/abelian-localization.py
 uv run research/three-dimensional-ct-sphere-free-energy-bound/work/sextic-vector.py
 uv run research/three-dimensional-ct-sphere-free-energy-bound/work/s-fold.py
+uv run research/three-dimensional-ct-sphere-free-energy-bound/work/n2-squashing.py
+uv run research/three-dimensional-ct-sphere-free-energy-bound/work/less-supersymmetric-gauge.py --level 2
+uv run research/three-dimensional-ct-sphere-free-energy-bound/work/chiral-abelian.py --compare-degree 56
 ```
 
-All five programs were executed successfully during their respective batches. The subclass signs follow from analytic derivations, rather than numerical scans. The scalar large-rank results and the proposed universal thermal route retain the explicit qualifications described above.
+All eight programs were executed successfully during their respective batches. The subclass theorems follow from analytic derivations; the additional finite-rank \(\mathcal N=2\) values are numerical search results. The scalar large-rank results and universal proof routes retain the explicit qualifications described above.

@@ -169,6 +169,41 @@ For $t\geq1$, $y$ decreases from its initial value $y_0>L$. The function $y\tanh
 
 The final inequality follows directly from monotonicity of $\tanh$ in the scalar spectral integral. Hence positivity, zero residual entropy, the normalized slope, an allowed local curvature, and the full high-temperature envelope can all coexist with $\widehat\Psi(1)\to0$. The construction addresses the logical insufficiency of these thermodynamic inputs; these finite quantum systems are not local three-dimensional CFTs, and $S,C$ are not the renormalized quantities $F,C_T$.
 
+## Nonzero high-temperature growth
+
+The finite-spectrum obstruction does not rely on allowing the high-temperature coefficient to vanish. This refinement is an independent thermodynamic construction, not a CFT counterexample.
+
+Let \(\Psi_g\) be the normalized finite-spectrum entropy above and set
+
+\[
+\Psi_{\mathrm{mix}}(x)=\alpha\Psi_s(x)+(1-\alpha)\Psi_g(x),
+\qquad 0<\alpha<1.
+\]
+
+Positive linear combinations arise by taking independent thermal sectors and normalizing by their total heat capacity at \(T_0\); arbitrary fixed weights can be approached by choosing multiplicities. The scalar contribution can be regulated before this construction. Both terms have zero residual entropy, unit derivative at one, and obey the scalar high-temperature derivative envelope, so the mixture has all three properties. It has genuine nonzero conformal power-law growth:
+
+\[
+\Psi_{\mathrm{mix}}(x)\sim\alpha A_s x^2\quad(x\to\infty),
+\]
+
+where \(\Psi_s(x)\sim A_sx^2\), because the finite-spectrum entropy approaches a constant. Yet
+
+\[
+\Psi_{\mathrm{mix}}(1)\longrightarrow\alpha\Psi_s(1)<\Psi_s(1)
+\quad(g\to\infty).
+\]
+
+The same Einstein-like local curvature can also be retained. Differentiating the scalar integral above gives
+
+\[
+\Psi_s''(1)=1+\frac8{\pi^4}\int_0^\infty\frac{z^4}{\sinh^2z}\,dz
+=\frac{19}{15},
+\]
+
+using \(\int_0^\infty z^4\operatorname{csch}^2z\,dz=3\zeta(4)\). Choose \(\alpha=4/5\) and tune the finite spectrum to \(\kappa_3/C=101/60\). Then \(\Psi_g''(1)=-79/60\) and \(\Psi_{\mathrm{mix}}''(1)=3/4\). The high-temperature envelope still holds: along the toy family its instantaneous cubic ratio is \(y\tanh[(y-\log g)/2]\), which for increasing temperature is at most \(\max(101/60,0)<15/4\). Thus \(\Psi_g'(x)\leq x^{3/4}\leq x\leq\Psi_s'(x)\) for \(x\geq1\), exactly as in the earlier argument.
+
+This example has eighty percent of the scalar high-temperature growth, the prescribed local slope and curvature, positive heat capacity, and zero residual entropy, while its limiting intercept is twenty percent below the scalar value. Adding the conformal high-temperature power law to those thermodynamic hypotheses therefore does not prove the target. The artificial finite-level sector is not a local three-dimensional conformal sector; locality and the canonically normalized replica construction remain missing.
+
 ## Obstruction in the critical vector model
 
 A natural next step was to test the low-temperature criterion in the critical $O(N)$ model at leading $N$. The standard homogeneous, unbroken saddle obeys
