@@ -1,0 +1,13 @@
+[
+  {
+    "mesh": 128,
+    "mass_lattice": 0.1,
+    "mass_times_mesh": 12.8,
+    "subtraction_radius": 0.75,
+    "raw_zero_momentum_integral": -0.11161160342607943,
+    "discrete_reference": 0.22123546835292027,
+    "analytic_reference": 0.2211063090075304,
+    "ir_subtracted_integral": -0.1117407627714693,
+    "peak_memory_gib": 0.18194580078125
+  }
+]

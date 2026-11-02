@@ -1,6 +1,6 @@
 # Stress tensor and sphere free energy bound
 
-Research status, 2026-11-01: **active and unresolved**. Eight exploration batches have produced analytic bounds for several theory classes, positive leading scalar large-rank gaps, restrictions on generalized gauging, and finite sewing results. The recent batches prove a common stronger bound for good fundamental SQCD with classical gauge groups, rule out the proposed sharp endcap bridge using the actual free scalar vacuum, and evaluate additional finite stress subintegrals. The eighth batch also obtains an exact leading critical-vector collider coefficient and a positive leading gap for a stronger comparison. The full next stress two-point coefficient and the universal bound remain unresolved. Neither a universal proof nor an admissible counterexample has been obtained. The new derivations below await independent review; no claim of literature novelty is made.
+Research status, 2026-11-01: **active and unresolved**. Nine exploration batches have produced analytic bounds for several theory classes, positive leading scalar large-rank gaps, restrictions on generalized gauging, and finite sewing results. The recent batches prove a common stronger bound for good fundamental SQCD with classical gauge groups, rule out the proposed sharp endcap bridge using the actual free scalar vacuum, and evaluate additional finite stress subintegrals. They also obtain an exact leading critical-vector collider coefficient and a controlled balanced-quiver stress asymptotic. The full next stress two-point coefficient and the universal bound remain unresolved. Neither a universal proof nor an admissible counterexample has been obtained. The new derivations below await independent review; no claim of literature novelty is made.
 
 ## Target
 
@@ -72,7 +72,27 @@ A dilation identity cancels the unbounded root terms in the stress insertion. Se
 
 This does not prove the same statement for all good quivers. The exact \(T[SU(4)]\) sphere value already violates the intermediate estimate \(F\geq n_{\rm hyp}\log2\), while remaining consistent with the target. A general quiver argument needs to control the integrated stress response more accurately.
 
-The eighth batch supplies an all-rank reduction for the balanced \(T[SU(q)]\) tail: each node has an explicit logistic-convolution Pólya ensemble, and the full stress response reduces to one-dimensional integrals of finite Appell matrices, including adjacent-node correlations. The [kernel derivation](../work/tail-stress-kernel.md) gives the recurrence and the exact \(q=3\) value \(C_T=27/(10\pi^4)+11/(2\pi^2)-8/75\). A [Fourier variance theorem](../work/polya-fourier-variance.md) controls a useful integrated correlation even though pointwise negative association fails. The remaining uniform bound requires a global density or \(L^2\) estimate; a central-density estimate alone is insufficient. The [protected axial locus](../work/special-axial-locus.md) also leaves the required curvature undetermined.
+The eighth batch supplies an all-rank reduction for the balanced \(T[SU(q)]\) tail: each node has an explicit logistic-convolution Pólya ensemble, and the full stress response reduces to one-dimensional integrals of finite Appell matrices, including adjacent-node correlations. The [kernel derivation](../work/tail-stress-kernel.md) gives the recurrence and the exact \(q=3\) value \(C_T=27/(10\pi^4)+11/(2\pi^2)-8/75\). A [Fourier variance theorem](../work/polya-fourier-variance.md) controls a useful integrated correlation even though pointwise negative association fails. The [protected axial locus](../work/special-axial-locus.md) alone leaves the required curvature undetermined.
+
+The ninth batch supplies the missing global density estimate and proves
+
+\[
+\boxed{
+C_T(T[SU(q)])=\frac3{\pi^4}q^2\log q+O(q^2),
+\qquad
+\frac{F_q}{C_{T,q}}\longrightarrow\frac{\pi^4}{6}.
+}
+\]
+
+The [stress asymptotic](../work/polya-stress-asymptotic.md) gives an explicit finite error inequality, using the [Cauchy remainder estimate](../work/polya-density-remainder.md). This is a consequence of the exact localization measure, with no holographic approximation. A separate [shorter Hardy bound](../work/polya-density-bound.md) already suffices for eventual positivity. The exact leading slack is
+
+\[
+\frac{F_q-k_sC_{T,q}}{q^2\log q}
+\longrightarrow\frac12-\frac{3k_s}{\pi^4}
+=0.293119797931012\ldots>0.
+\]
+
+Thus every sufficiently large tail rank satisfies the target. The conservative finite error bound is not used to claim a complete classification at all finite ranks, and no enormous finite-rank scan was performed.
 
 ## Diagonal S-fold family
 
@@ -244,6 +264,8 @@ The [pillow reduction](../work/stress-pillow-norm.md) isolates a finite positive
 
 The next continuation supplies the rigorous finite-piece upper bound \(c_{2,{\rm a,norm}}\leq64/(3\sqrt{15}\pi^4)\), evaluates the flat scalar spectral residual, and fixes the finite-coupling critical linear counterterm and its spectral-power derivative. The [residual note](../work/stress-pillow-residual.md) and [critical-subtraction note](../work/stress-critical-linear.md) retain their common-prescription dependence. A [direct Fourier-grid prototype](../work/stress-auxiliary-flat-grid.md) reproduces the free scalar normalization but fails the known interacting leading coefficient; its output is not used to infer \(c_2\). The remaining task includes the identified physical stress/Ward normalization, rather than merely increasing the grid size.
 
+The subsequent [Ward calculation](../work/stress-ward-matching.md) determines that normalization through a direct constant-metric identity, retaining the noncommuting regulator boundary terms. Its [lattice evaluation](../work/stress-lattice-ward-direct.md) gives an unfitted regulator-specific correction near \(-0.113\), with an unresolved mass extrapolation. This is useful matching data, not a restored validation of the interacting prototype or a value of \(c_2\).
+
 ## Collider-weighted comparison
 
 A sharper candidate organizes a different local test:
@@ -279,6 +301,23 @@ d_{\rm ref}>\frac{89}{1728\pi^2}>0.
 
 Both \(b\) and this leading gap multiply by the number \(r\) of mixed critical scalar channels under the earlier projector and conformal-branch assumptions. This is an analytic asymptotic result awaiting independent review; no finite-rank threshold is claimed without a remainder estimate.
 
+A second near-free test also has an analytic answer. For a real symmetric sextic coupling tensor at quadratic order, the [six-particle collider bound](../work/sextic-collider.md) proves
+
+\[
+n_M={\cal R}_6\,\operatorname{tr}\gamma_\phi,\qquad
+0\leq{\cal R}_6\leq\frac{92}{105}+\frac{24\sqrt2}{35}
+<\frac{40}{21}.
+\]
+
+Combined with the preceding sphere and stress diagram coefficients, this gives a strictly positive leading stronger-gap correction for nonzero coupling,
+
+\[
+\delta(F-F_{\rm ref})>
+\frac{29}{1260}\operatorname{tr}\gamma_\phi>0.
+\]
+
+The inequality follows from analytic phase-space estimates, without a high-dimensional numerical scan. A separate flavor-counting argument transfers it to the leading proposed Pisarski-branch term; that application retains the branch-existence and remainder qualifications. It is not a construction of a new finite-\(N\) CFT.
+
 ## Continuation
 
 The central obstacle is a universal relation between an absolute sphere functional and its local stress response. Neither positivity of the latter nor the ordinary F theorem supplies that relation.
@@ -288,7 +327,7 @@ The next useful calculations are:
 1. Seek a new geometry or normalization-sensitive principle that can saturate on the free scalar. The sharp cap bridge and optimization within the semicircle family are excluded. Weak round-disk SSA cells cancel \(F\), while separated nondegenerate topology changes have positive scalar slack. Null or more singular sewing constructions require additional control.
 2. Complete the next singlet stress calculation: either determine the bootstrap mixing moments or evaluate the remaining metric-response masters with matched regulator and counterterms. The convergent quadratic sewing and common finite-coupling self-energies are now available. They are not the full \(c_2\). A finite-order result would still need remainder control for a specified rank.
 3. Revisit the intrinsic \(PSU(2)_{-10}\) construction only with new physical input: its conformal potential, the one-adjoint-puncture spectrum, or a duality identifying the residual spin theory. Category matching alone has not supplied those data.
-4. For a genuinely new gauge-theory candidate, use the general \(\mathcal N=2\) insertion or develop a stress-sensitive quiver kernel. The good classical fundamental \(\mathcal N=4\) SQCD families above are now analytically excluded as counterexample sources. For an Euler-shift proposal, supply the additional leading thermal phases required for a consistent canonical trace.
+4. For a genuinely new gauge-theory candidate, use the general \(\mathcal N=2\) insertion or seek a finite-rank quiver inequality. The good classical fundamental \(\mathcal N=4\) SQCD families are excluded as counterexample sources, and the balanced tail has a controlled positive large-rank gap. The all-rank kernel and density estimates are now available; a finite intermediate-rank completion or a more general quiver theorem would need a sharper argument. For a holographic Euler-shift proposal, supply the additional leading thermal phases required for a consistent canonical trace.
 5. Develop a mechanism for the stronger free-reference inequality beyond its tested subclasses, or identify a controlled violating family. The leading critical-vector collider test is now evaluated and positive. It is distinct from the still unresolved next-order \(TT\) coefficient and does not settle the original universal quantifier.
 
 The research goal is active and not complete. On interruption and resumption, read `ENTRY.md` in full and continue from the explicit gaps above. Settling a subclass or documenting an obstruction does not complete the universal quantifier in the target.
@@ -319,6 +358,7 @@ uv run --with mpmath research/three-dimensional-ct-sphere-free-energy-bound/work
 uv run --with sympy --with mpmath research/three-dimensional-ct-sphere-free-energy-bound/work/collider-vector-exact.py
 uv run --with mpmath research/three-dimensional-ct-sphere-free-energy-bound/work/stress-pillow-residual.py
 uv run --with mpmath research/three-dimensional-ct-sphere-free-energy-bound/work/stress-critical-linear.py
+uv run --with sympy --with mpmath research/three-dimensional-ct-sphere-free-energy-bound/work/sextic-collider.py
 ```
 
 The programs above were executed successfully during their respective batches. The longer prism and pillow quadrature commands and raw records are linked from their individual notes. The subclass theorems, Gram obstruction, and cap obstruction follow from analytic derivations; the additional finite-rank \(\mathcal N=2\) values are numerical search results. The next-stress program reproduces algebraic constants, while the new programs evaluate the specified subintegrals. None computes the full \(c_2\) or a finite-rank remainder. The scalar large-rank results and universal proof routes retain the explicit qualifications described above.

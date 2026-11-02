@@ -1,0 +1,35 @@
+[
+  {
+    "mesh": 384,
+    "mass_lattice": 0.05,
+    "mass_times_mesh": 19.200000000000003,
+    "subtraction_radius": 1.0,
+    "raw_zero_momentum_integral": -0.11289605896160897,
+    "discrete_reference": 0.23983267245236195,
+    "analytic_reference": 0.23983234442255338,
+    "ir_subtracted_integral": -0.11289638699141755,
+    "peak_memory_gib": 3.439971923828125
+  },
+  {
+    "mesh": 384,
+    "mass_lattice": 0.04,
+    "mass_times_mesh": 15.36,
+    "subtraction_radius": 1.0,
+    "raw_zero_momentum_integral": -0.11301426202192359,
+    "discrete_reference": 0.23826869290988797,
+    "analytic_reference": 0.23825665388266634,
+    "ir_subtracted_integral": -0.11302630104914521,
+    "peak_memory_gib": 3.4404144287109375
+  },
+  {
+    "mesh": 384,
+    "mass_lattice": 0.03,
+    "mass_times_mesh": 11.52,
+    "subtraction_radius": 1.0,
+    "raw_zero_momentum_integral": -0.11272166527030401,
+    "discrete_reference": 0.23576698533176282,
+    "analytic_reference": 0.2353690449175427,
+    "ir_subtracted_integral": -0.11311960568452414,
+    "peak_memory_gib": 3.4404144287109375
+  }
+]

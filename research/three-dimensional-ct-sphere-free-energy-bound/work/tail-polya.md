@@ -25,6 +25,8 @@ This supplies a new representation for the tail calculation, not yet a bound on 
 
 ## Cauchy-chain reduction
 
+The later [stress asymptotic](polya-stress-asymptotic.md) resolves the large-rank density-estimate gap left by this representation. It does not establish the target at every finite rank.
+
 Use \(\lambda_i^{(k)}=e^{2\pi\sigma_i^{(k)}}\) at node \(k\), and regard the final flavor node as \(\lambda_j^{(N)}=1\). The factors of \(\lambda\) from the Cartan measure, the two incident bifundamental determinants, and the vector determinant cancel exactly. Up to the fixed normalization,
 
 \[

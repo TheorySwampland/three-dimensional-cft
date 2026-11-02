@@ -1,0 +1,206 @@
+{
+  "selected_data": [
+    {
+      "mesh": 256,
+      "mass_lattice": 0.1,
+      "mass_times_mesh": 25.6,
+      "subtraction_radius": 1.0,
+      "raw_zero_momentum_integral": -0.11173480177549037,
+      "discrete_reference": 0.2335639089687697,
+      "analytic_reference": 0.23356390822719267,
+      "ir_subtracted_integral": -0.11173480251706738,
+      "peak_memory_gib": 1.0692596435546875
+    },
+    {
+      "mesh": 256,
+      "mass_lattice": 0.075,
+      "mass_times_mesh": 19.2,
+      "subtraction_radius": 1.0,
+      "raw_zero_momentum_integral": -0.11241246761864576,
+      "discrete_reference": 0.23916132328626585,
+      "analytic_reference": 0.23916099288307602,
+      "ir_subtracted_integral": -0.11241279802183557,
+      "peak_memory_gib": 1.07183837890625
+    },
+    {
+      "mesh": 384,
+      "mass_lattice": 0.05,
+      "mass_times_mesh": 19.200000000000003,
+      "subtraction_radius": 1.0,
+      "raw_zero_momentum_integral": -0.11289605896160897,
+      "discrete_reference": 0.23983267245236195,
+      "analytic_reference": 0.23983234442255338,
+      "ir_subtracted_integral": -0.11289638699141755,
+      "peak_memory_gib": 3.439971923828125
+    },
+    {
+      "mesh": 384,
+      "mass_lattice": 0.04,
+      "mass_times_mesh": 15.36,
+      "subtraction_radius": 1.0,
+      "raw_zero_momentum_integral": -0.11301426202192359,
+      "discrete_reference": 0.23826869290988797,
+      "analytic_reference": 0.23825665388266634,
+      "ir_subtracted_integral": -0.11302630104914521,
+      "peak_memory_gib": 3.4404144287109375
+    },
+    {
+      "mesh": 384,
+      "mass_lattice": 0.03,
+      "mass_times_mesh": 11.52,
+      "subtraction_radius": 1.0,
+      "raw_zero_momentum_integral": -0.11272166527030401,
+      "discrete_reference": 0.23576698533176282,
+      "analytic_reference": 0.2353690449175427,
+      "ir_subtracted_integral": -0.11311960568452414,
+      "peak_memory_gib": 3.4404144287109375
+    }
+  ],
+  "fits": [
+    {
+      "maximum_mass": 0.1,
+      "ansatz": "linear",
+      "number_of_points": 5,
+      "number_of_parameters": 2,
+      "massless_intercept": -0.11381622160849875,
+      "maximum_residual": 9.750943802502854e-05
+    },
+    {
+      "maximum_mass": 0.1,
+      "ansatz": "quadratic",
+      "number_of_points": 5,
+      "number_of_parameters": 2,
+      "massless_intercept": -0.11326922742271073,
+      "maximum_residual": 1.1894777478343999e-05
+    },
+    {
+      "maximum_mass": 0.1,
+      "ansatz": "linear_plus_quadratic",
+      "number_of_points": 5,
+      "number_of_parameters": 3,
+      "massless_intercept": -0.1132169266265189,
+      "maximum_residual": 4.498390752602499e-06
+    },
+    {
+      "maximum_mass": 0.1,
+      "ansatz": "quadratic_plus_quadratic_log",
+      "number_of_points": 5,
+      "number_of_parameters": 3,
+      "massless_intercept": -0.11324407810276019,
+      "maximum_residual": 4.910311996814132e-06
+    },
+    {
+      "maximum_mass": 0.1,
+      "ansatz": "linear_plus_quadratic_log",
+      "number_of_points": 5,
+      "number_of_parameters": 3,
+      "massless_intercept": -0.11300292852913624,
+      "maximum_residual": 4.7479356713869825e-06
+    },
+    {
+      "maximum_mass": 0.1,
+      "ansatz": "quadratic_plus_cubic",
+      "number_of_points": 5,
+      "number_of_parameters": 3,
+      "massless_intercept": -0.11325296962596504,
+      "maximum_residual": 5.927377854555993e-06
+    },
+    {
+      "maximum_mass": 0.075,
+      "ansatz": "linear",
+      "number_of_points": 4,
+      "number_of_parameters": 2,
+      "massless_intercept": -0.11364884114806392,
+      "maximum_residual": 5.274400882367136e-05
+    },
+    {
+      "maximum_mass": 0.075,
+      "ansatz": "quadratic",
+      "number_of_points": 4,
+      "number_of_parameters": 2,
+      "massless_intercept": -0.11326408660251122,
+      "maximum_residual": 9.066191993895023e-06
+    },
+    {
+      "maximum_mass": 0.075,
+      "ansatz": "linear_plus_quadratic",
+      "number_of_points": 4,
+      "number_of_parameters": 3,
+      "massless_intercept": -0.11318155855711166,
+      "maximum_residual": 7.34336134677882e-08
+    },
+    {
+      "maximum_mass": 0.075,
+      "ansatz": "quadratic_plus_quadratic_log",
+      "number_of_points": 4,
+      "number_of_parameters": 3,
+      "massless_intercept": -0.11322024833971905,
+      "maximum_residual": 6.013072077343251e-07
+    },
+    {
+      "maximum_mass": 0.075,
+      "ansatz": "linear_plus_quadratic_log",
+      "number_of_points": 4,
+      "number_of_parameters": 3,
+      "massless_intercept": -0.11304808141697059,
+      "maximum_residual": 1.7144220728904092e-06
+    },
+    {
+      "maximum_mass": 0.075,
+      "ansatz": "quadratic_plus_cubic",
+      "number_of_points": 4,
+      "number_of_parameters": 3,
+      "massless_intercept": -0.11323259626232342,
+      "maximum_residual": 1.0826416605297373e-06
+    },
+    {
+      "maximum_mass": 0.05,
+      "ansatz": "linear",
+      "number_of_points": 3,
+      "number_of_parameters": 2,
+      "massless_intercept": -0.11346053529457552,
+      "maximum_residual": 1.2203140782887645e-05
+    },
+    {
+      "maximum_mass": 0.05,
+      "ansatz": "quadratic",
+      "number_of_points": 3,
+      "number_of_parameters": 2,
+      "massless_intercept": -0.11324699333396282,
+      "maximum_residual": 2.8873237588461498e-06
+    },
+    {
+      "maximum_mass": 0.05,
+      "ansatz": "linear_plus_quadratic",
+      "number_of_points": 3,
+      "number_of_parameters": 3,
+      "massless_intercept": -0.11317986305656862,
+      "maximum_residual": 6.938893903907228e-17
+    },
+    {
+      "maximum_mass": 0.05,
+      "ansatz": "quadratic_plus_quadratic_log",
+      "number_of_points": 3,
+      "number_of_parameters": 3,
+      "massless_intercept": -0.11321339189180546,
+      "maximum_residual": 2.7755575615628914e-17
+    },
+    {
+      "maximum_mass": 0.05,
+      "ansatz": "linear_plus_quadratic_log",
+      "number_of_points": 3,
+      "number_of_parameters": 3,
+      "massless_intercept": -0.11309938727122479,
+      "maximum_residual": 6.938893903907228e-17
+    },
+    {
+      "maximum_mass": 0.05,
+      "ansatz": "quadratic_plus_cubic",
+      "number_of_points": 3,
+      "number_of_parameters": 3,
+      "massless_intercept": -0.11322432477083445,
+      "maximum_residual": 1.3877787807814457e-17
+    }
+  ],
+  "certified_interval": false
+}

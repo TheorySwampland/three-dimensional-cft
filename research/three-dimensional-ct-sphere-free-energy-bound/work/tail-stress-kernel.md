@@ -6,6 +6,8 @@ For every finite \(q\geq2\), the stress coefficient of the standard \(T[SU(q)]\)
 
 This is an exact representation within the standard positive localization framework. It does not yet prove a uniform upper bound on \(C_T\) sufficient to establish the target for all \(q\). The main missing estimate is stated at the end. The derivation awaits separate review; no novelty claim is made.
 
+Subsequent continuation: [polya-stress-asymptotic.md](polya-stress-asymptotic.md) supplies a global density remainder bound and obtains \(H_q=q^2\log q+O(q^2)\), with an explicit finite error inequality. This proves eventual target satisfaction, while an all-finite-rank theorem remains unproved.
+
 As a nontrivial normalization and recurrence check, the representation gives
 
 \[
