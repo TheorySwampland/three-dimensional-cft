@@ -1,0 +1,63 @@
+{
+  "size": 256,
+  "mass": 1.0,
+  "deformation": 0.0,
+  "rows": [
+    {
+      "momentum": 6,
+      "hessian_density": -42802.77781270555,
+      "mass_subtracted_density": 19290.1940715425,
+      "mass_counterterm": 10957.912523823692,
+      "scalar_green_second": -11.332992803009
+    },
+    {
+      "momentum": 8,
+      "hessian_density": -42304.398918078274,
+      "mass_subtracted_density": 19295.639967581716,
+      "mass_counterterm": 10957.912523823692,
+      "scalar_green_second": -11.243024390226664
+    },
+    {
+      "momentum": 10,
+      "hessian_density": -41583.63592252753,
+      "mass_subtracted_density": 19302.687803512694,
+      "mass_counterterm": 10957.912523823692,
+      "scalar_green_second": -11.112759586949931
+    },
+    {
+      "momentum": 12,
+      "hessian_density": -40639.62217789204,
+      "mass_subtracted_density": 19311.355664804098,
+      "mass_counterterm": 10957.912523823692,
+      "scalar_green_second": -10.942043516473817
+    },
+    {
+      "momentum": 14,
+      "hessian_density": -39473.86341772362,
+      "mass_subtracted_density": 19321.656102249566,
+      "mass_counterterm": 10957.912523823692,
+      "scalar_green_second": -10.73115329076507
+    },
+    {
+      "momentum": 16,
+      "hessian_density": -38089.16298677527,
+      "mass_subtracted_density": 19333.595588069416,
+      "mass_counterterm": 10957.912523823692,
+      "scalar_green_second": -10.480601747824027
+    },
+    {
+      "momentum": 18,
+      "hessian_density": -36489.2057188996,
+      "mass_subtracted_density": 19347.174278648432,
+      "mass_counterterm": 10957.912523823692,
+      "scalar_green_second": -10.19106145922477
+    },
+    {
+      "momentum": 20,
+      "hessian_density": -34678.370336203596,
+      "mass_subtracted_density": 19362.38593716653,
+      "mass_counterterm": 10957.912523823692,
+      "scalar_green_second": -9.863330475741552
+    }
+  ]
+}

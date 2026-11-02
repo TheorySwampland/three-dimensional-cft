@@ -1,0 +1,117 @@
+{
+  "size": 64,
+  "mass": 0.30932533645306015,
+  "deformation": 0.0,
+  "rows": [
+    {
+      "momentum": 2,
+      "hessian_density": -590.4501794137444,
+      "mass_subtracted_density": 292.29257760526514,
+      "saddle_subtracted_density": 295.29025508580673,
+      "mass_counterterm": 673.7156753211663,
+      "saddle_coefficient": 676.0035245186133,
+      "scalar_green_second": -2.6205201670517706,
+      "free_scalar_hessian": 677.406556952612
+    },
+    {
+      "momentum": 3,
+      "hessian_density": -493.53065019625683,
+      "mass_subtracted_density": 292.54498971456485,
+      "saddle_subtracted_density": 295.21439846929707,
+      "mass_counterterm": 673.7156753211663,
+      "saddle_coefficient": 676.0035245186133,
+      "scalar_green_second": -2.3335530660945136,
+      "free_scalar_hessian": 676.7598931899804
+    },
+    {
+      "momentum": 4,
+      "hessian_density": -355.91154799575514,
+      "mass_subtracted_density": 292.9043994721963,
+      "saddle_subtracted_density": 295.1076924919079,
+      "mass_counterterm": 673.7156753211663,
+      "saddle_coefficient": 676.0035245186133,
+      "scalar_green_second": -1.9260823852989768,
+      "free_scalar_hessian": 675.8494609961028
+    },
+    {
+      "momentum": 5,
+      "hessian_density": -178.72549062266708,
+      "mass_subtracted_density": 293.37182166294076,
+      "saddle_subtracted_density": 294.97500160456036,
+      "mass_counterterm": 673.7156753211663,
+      "saddle_coefficient": 676.0035245186133,
+      "scalar_green_second": -1.401473439253302,
+      "free_scalar_hessian": 674.6776621196589
+    },
+    {
+      "momentum": 6,
+      "hessian_density": 36.308818543285234,
+      "mass_subtracted_density": 293.9463361007116,
+      "saddle_subtracted_density": 294.8212389853669,
+      "mass_counterterm": 673.7156753211663,
+      "saddle_coefficient": 676.0035245186133,
+      "scalar_green_second": -0.7648256586418545,
+      "free_scalar_hessian": 673.2506775876815
+    },
+    {
+      "momentum": 7,
+      "hessian_density": 287.0590288137937,
+      "mass_subtracted_density": 294.62522501223566,
+      "saddle_subtracted_density": 294.650918812357,
+      "mass_counterterm": 673.7156753211663,
+      "saddle_coefficient": 676.0035245186133,
+      "scalar_green_second": -0.022461095906177616,
+      "free_scalar_hessian": 671.5782307348056
+    },
+    {
+      "momentum": 8,
+      "hessian_density": 571.0360084807977,
+      "mass_subtracted_density": 295.40410012833985,
+      "saddle_subtracted_density": 294.46809067596314,
+      "mass_counterterm": 673.7156753211663,
+      "saddle_coefficient": 676.0035245186133,
+      "scalar_green_second": 0.8182440113808,
+      "free_scalar_hessian": 669.6733566460119
+    },
+    {
+      "momentum": 9,
+      "hessian_density": 885.428389615992,
+      "mass_subtracted_density": 296.2770311524861,
+      "saddle_subtracted_density": 294.27635117425484,
+      "mass_counterterm": 673.7156753211663,
+      "saddle_coefficient": 676.0035245186133,
+      "scalar_green_second": 1.7489614092254935,
+      "free_scalar_hessian": 667.5521564690581
+    },
+    {
+      "momentum": 10,
+      "hessian_density": 1227.1334469908186,
+      "mass_subtracted_density": 297.2366800982744,
+      "saddle_subtracted_density": 294.0788738459121,
+      "mass_counterterm": 673.7156753211663,
+      "saddle_coefficient": 676.0035245186133,
+      "scalar_green_second": 2.7605020959301685,
+      "free_scalar_hessian": 665.2335328914555
+    },
+    {
+      "momentum": 11,
+      "hessian_density": 1592.788527170684,
+      "mass_subtracted_density": 298.27444215232595,
+      "saddle_subtracted_density": 293.87844378241834,
+      "mass_counterterm": 673.7156753211663,
+      "saddle_coefficient": 676.0035245186133,
+      "scalar_green_second": 3.842909204691583,
+      "free_scalar_hessian": 662.7389078191088
+    },
+    {
+      "momentum": 12,
+      "hessian_density": 1978.8040872407998,
+      "mass_subtracted_density": 299.3805925557276,
+      "saddle_subtracted_density": 293.67749281315855,
+      "mass_counterterm": 673.7156753211663,
+      "saddle_coefficient": 676.0035245186133,
+      "scalar_green_second": 4.985555646703562,
+      "free_scalar_hessian": 660.0919243392912
+    }
+  ]
+}

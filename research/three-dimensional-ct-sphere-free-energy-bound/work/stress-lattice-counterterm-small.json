@@ -1,0 +1,32 @@
+[
+  {
+    "mesh": 32,
+    "physical_gap_mass": 0.30900667234576484,
+    "lattice_gap_mass": 0.060673318234480196,
+    "rho1_physical": 0.5548836095349605,
+    "rho1_fixed_spacing": 0.10895114195702621,
+    "scalar_mass_piece_fixed_spacing": 6.487111296890596,
+    "green_squared_density": 0.5052478578450308,
+    "saddle_minus_mass_piece": 1.0982404000714319
+  },
+  {
+    "mesh": 64,
+    "physical_gap_mass": 0.30932533645306015,
+    "lattice_gap_mass": 0.0303679438928164,
+    "rho1_physical": 1.149313969491254,
+    "rho1_fixed_spacing": 0.11283363510068273,
+    "scalar_mass_piece_fixed_spacing": 6.493464056867843,
+    "green_squared_density": 0.5023556494780271,
+    "saddle_minus_mass_piece": 2.2878491974469664
+  },
+  {
+    "mesh": 128,
+    "physical_gap_mass": 0.30949754887707126,
+    "lattice_gap_mass": 0.015192425404003984,
+    "rho1_physical": 2.3471744095375136,
+    "rho1_fixed_spacing": 0.11521665440151582,
+    "scalar_mass_piece_fixed_spacing": 6.495450248566211,
+    "green_squared_density": 0.5008064393566214,
+    "saddle_minus_mass_piece": 4.686789595902349
+  }
+]

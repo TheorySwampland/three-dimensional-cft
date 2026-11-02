@@ -1,6 +1,6 @@
 # Collider-weighted free reference
 
-Status: targeted exploration, 2026-11-01. The proposed stronger comparison survives the leading Gross–Neveu test. The critical scalar vector test requires an independent stress three-point coefficient that was not located in the primary literature. No admissible violation or universal proof is obtained. The deductions below await independent review.
+Status: targeted exploration, 2026-11-01. The proposed stronger comparison survives the leading Gross–Neveu test. The critical scalar vector test initially required a stress three-point coefficient not located in the primary literature; the subsequent [inclusive-cut calculation](collider-vector-cut.md) evaluates that coefficient and proves a positive leading stronger gap. No admissible violation or universal proof is obtained. The new derivations below await independent review.
 
 ## Comparison
 
@@ -115,6 +115,24 @@ Consequently its constant term is nonnegative exactly when
 Equivalently, if \(t_4=4-a/N+O(N^{-2})\), the threshold is \(a\leq2.3662515475892466\ldots\), because \(a=8b\). A controlled calculation of this single local coefficient would therefore provide a decisive leading-order test of the stronger comparison without requiring a new sphere calculation.
 
 No primary calculation of \(b\) was located in the targeted search. The leading slightly-broken higher-spin result fixes the free scalar endpoint but does not determine this subleading tensor-structure split. The 2025-updated [Henriksson data review, Section 2.5.2](https://arxiv.org/html/2201.09520) explicitly records the absence of perturbative results for these \(TTT\) parameters; it is used here only to identify the unresolved calculation, not as new evidence for the proposed inequality.
+
+The subsequent fixed-order inclusive calculation gives
+
+\[
+b=\frac{20320}{9\pi^2}-\frac{686}{3}
+=0.094050179144835\ldots,\qquad
+a=8b=0.752401433158681\ldots .
+\]
+
+The [full derivation](collider-vector-cut.md) includes the induced source vertex, detector normalization, a convergent cut integral, and its exact angle and mass integrations. It establishes \(b<1/10\) analytically, so the stronger leading gap is
+
+\[
+d_{\rm ref}=d_0-\frac{3\zeta(3)}{8\pi^2}b
+=0.0092136086077354\ldots
+>\frac{89}{1728\pi^2}>0.
+\]
+
+This is a result within the standard asymptotic critical-vector expansion. It does not supply a remainder bound at a specified finite rank, and the new coefficient awaits independent review.
 
 The published Ising values \(n_s=0.933444559\) and \(n_M=0.013094116\) give
 

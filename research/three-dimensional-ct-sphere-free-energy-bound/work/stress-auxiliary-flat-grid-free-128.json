@@ -1,0 +1,35 @@
+{
+  "size": 128,
+  "mass": 0.5,
+  "deformation": 0.0,
+  "rows": [
+    {
+      "momentum": 2,
+      "free_scalar_hessian": 5422.722761535631
+    },
+    {
+      "momentum": 3,
+      "free_scalar_hessian": 5421.459743473004
+    },
+    {
+      "momentum": 4,
+      "free_scalar_hessian": 5419.679988114851
+    },
+    {
+      "momentum": 5,
+      "free_scalar_hessian": 5417.379034377593
+    },
+    {
+      "momentum": 6,
+      "free_scalar_hessian": 5414.554435133869
+    },
+    {
+      "momentum": 7,
+      "free_scalar_hessian": 5411.205718883808
+    },
+    {
+      "momentum": 8,
+      "free_scalar_hessian": 5407.3343521003735
+    }
+  ]
+}

@@ -129,9 +129,9 @@ F_2=-\frac14Q_{\rm a}-\frac18Q_{\rm x}
 | Term | Result already obtained | Remaining finite calculation or identity | Consequence of its known sign |
 | --- | --- | --- | --- |
 | Prism \(P/12\) | The first-variation norm is an explicit convergent integral, \(c_{2,R}\approx-0.0049\). The algebraic \(J\) term is \(-1024/(45\pi^4)\). | Match the algebraic decomposition to (5)–(8), including the second scalar-coincidence response and overlapping tadpole regions. The conditional combination is \(-1024/(45\pi^4)+c_{2,R}\). | The finite norm can be omitted in an upper bound. The sign of the complete prism remains conditional until matching is done. |
-| Pillow \(-Q_{\rm a}/4\) | A finite positive norm contributes \(+0.0141607656663\). | Evaluate the residual \(4\kappa\,\partial_s\mathcal F_1''(0)-\kappa^2[\operatorname{Tr}\log^2(L/\mu^2)]''\), or the corresponding response in (5)–(8). | The isolated norm has a known positive sign. It gives no sign bound on the residual. |
+| Pillow \(-Q_{\rm a}/4\) | A finite positive norm contributes \(+0.0141607656663\), with analytic upper bound \(64/(3\sqrt{15}\pi^4)\). The flat scalar log-squared Hessian is now exact. | Evaluate the consistently subtracted \(4\kappa\,\partial_s\mathcal F_1''(0)\); its scale dependence must cancel the known scalar log-squared term. | The isolated norm has a positive sign and an analytic upper bound. The auxiliary determinant response has no established sign. |
 | Tetrahedron \(-Q_{\rm x}/8\) | An exact completion isolates a finite nonpositive quadratic term built from \(R'\). The self-energy logarithm is known in the same finite-\(u\) prescription. | Evaluate \(B_0''+C_0''\) in the completion \(Q_{\rm x}=A+B_0+C_0\), including its regulator matching. These terms retain second metric variations and a term linear in the defect. | The finite \(A\) contribution can be omitted in an upper bound. The remaining terms have no established sign. |
-| Dumbbell and critical counterterm | The first scalar–TT mixed variation vanishes. The specific dangerous pair-collision term is identified and its candidate residue factors into a scalar tadpole. | Combine the second saddle/coincidence variation with the mass counterterm at finite \(u,\Lambda\). A scaleless label after an inconsistent order of limits is not sufficient. | No separate universal sign is established; finite allocations between diagrams can depend on the intermediate prescription. |
+| Dumbbell and critical counterterm | The first scalar–TT mixed variation vanishes. The common finite-\(u\) linear counterterm is now exact: \(\rho_1=u/(16\pi^2)\), with \(r_1=u\rho_1-K(0)\) and spectral-power derivative \(\rho_1'(0)=6\rho_1\log[u/(8\mu)]\). | Combine these counterterms with the second saddle/coincidence variation at finite \(u,\Lambda\), including overlapping regions and metric Ward normalization. | No separate universal sign is established; finite allocations between diagrams can depend on the intermediate prescription. |
 
 Here
 
@@ -146,9 +146,11 @@ The parameter \(s\) varies a spectral power of the fixed three-dimensional opera
 
 The definitions and derivations for the table are in [the prism continuation](stress-prism-continuation.md), [the pillow norm](stress-pillow-norm.md), [the self-energy and tetrahedron reduction](stress-selfenergy.md), and [the prism coincidence analysis](stress-prism-saddle.md).
 
+The new critical counterterm and its power derivative are derived in [stress-critical-linear.md](stress-critical-linear.md), with [a reproducible script](stress-critical-linear.py). The distinction between the infinite-volume critical subtraction and a finite-volume scalar saddle is essential. A raw finite-volume weighted self-energy \(K_{\rm avg}\) is not the critical subtraction.
+
 ## What a sign bound could bypass
 
-An upper bound on \(c_2\) need not evaluate either of the finite negative quadratic terms exactly. It may replace each by zero. The positive pillow norm would need an upper enclosure, or one could evaluate it together with its residual.
+An upper bound on \(c_2\) need not evaluate either of the finite negative quadratic terms exactly. It may replace each by zero. The positive pillow norm now has the analytic upper bound \(64/(3\sqrt{15}\pi^4)=0.0565475247002\ldots\), proved in [the flat pillow residual note](stress-pillow-residual.md).
 
 Even after those simplifications, the remaining pillow determinant derivative, the tetrahedron linear-defect response, and the common-regulator mass/evanescent completion have no established upper bound. Hence there is presently no route from the signs of the isolated norms to
 
@@ -166,6 +168,20 @@ If the prism matching were completed and the quoted pillow norm were enclosed, t
 
 after omitting the negative norm terms. This is a target for the remaining calculation, not an established inequality.
 
+Using the analytic upper bound on the positive norm instead of a numerical enclosure gives the stricter but fully explicit target
+
+\[
+\frac4{9\pi^2F_s}+\frac{1024}{45\pi^4}
+-\frac{64}{3\sqrt{15}\pi^4}
+=0.8828075999268469\ldots.
+\]
+
+The same unresolved prism matching and remaining-response bound are still required. This number is not a bound on \(c_2\).
+
 ## Stable checkpoint
 
 The completed numerical records linked in the notes are [prism seed 3](stress-prism-integral-3.json), [prism seed 5](stress-prism-integral-5.json), [pillow quadrature](stress-pillow-norm.json), and [finite-coupling radial data](stress-finite-coupling.json). Their scripts and the derivations are part of the same checkpoint. No numerical file estimates the complete \(c_2\), and none supplies a finite-\(N\) remainder bound.
+
+The post-checkpoint scalar residual and its analytic norm bound are in [stress-pillow-residual.md](stress-pillow-residual.md), with [code](stress-pillow-residual.py) and [output](stress-pillow-residual.json). The separate [Berger spectral calculation](stress-pillow-spectral-scalar.md), [code](stress-pillow-spectral-scalar.py), and [output](stress-pillow-spectral-scalar.json) are geometry-specific. Their isolated Hessian is not converted to flat \(C_T\).
+
+The [FFT prototype record](stress-auxiliary-flat-grid.md) preserves the implementation and its raw diagnostics. Free-scalar normalization can be calibrated, but the interacting leading coefficient has not yet reproduced \(-40/(9\pi^2)\) in a controlled continuum subtraction. A finite constant-metric Ward mismatch has been identified; it must be computed and matched rather than fitted to the known coefficient. No derivative of that prototype is used as \(c_2\) data.
