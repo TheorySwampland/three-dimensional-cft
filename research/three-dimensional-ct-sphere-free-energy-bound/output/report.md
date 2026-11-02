@@ -1,6 +1,6 @@
 # Stress tensor and sphere free energy bound
 
-Research status, 2026-11-01: **active and unresolved**. Nine exploration batches have produced analytic bounds for several theory classes, positive leading scalar large-rank gaps, restrictions on generalized gauging, and finite sewing results. The recent batches prove a common stronger bound for good fundamental SQCD with classical gauge groups, rule out the proposed sharp endcap bridge using the actual free scalar vacuum, and evaluate additional finite stress subintegrals. They also obtain an exact leading critical-vector collider coefficient and a controlled balanced-quiver stress asymptotic. The full next stress two-point coefficient and the universal bound remain unresolved. Neither a universal proof nor an admissible counterexample has been obtained. The new derivations below await independent review; no claim of literature novelty is made.
+Research status, 2026-11-01: **paused at Owner's requested quota cutoff and unresolved**. Ten exploration batches have produced analytic bounds for several theory classes, positive leading scalar large-rank gaps, restrictions on generalized gauging, and finite sewing results. The recent batches obtain an exact leading critical-vector collider coefficient, a controlled balanced-quiver stress asymptotic, and a stronger bound for an effectively good vectorlike \(\mathcal N=2\) charge interval. The full next stress two-point coefficient and the universal bound remain unresolved. Neither a universal proof nor an admissible counterexample has been obtained. The new derivations below await independent review; no claim of literature novelty is made.
 
 ## Target
 
@@ -156,6 +156,10 @@ The Willmore theorem gives \(\int_\Sigma\widehat K^2\geq4\pi^2\) for every embed
 
 ## Replica normalization
 
+The tenth batch tracks the fixed sphere normalization through all spherical-boundary sewing graphs. For \(M_g=\#^g(S^2\times S^1)\), it gives \(Z(M_g)=e^{(g-1)F}\widehat Z_g\). Every channel crossing equation cancels this factor, and reflection Gram matrices cancel it by positive diagonal congruence even when their entries have different sewn topologies. The [sphere-sewing note](../work/sphere-sewing-normalization.md) identifies the missing datum as an independently controlled absolute finite remainder involving positive-genus spatial sewing.
+
+The [modular-nuclearity note](../work/modular-nuclearity-normalization.md) explains why normalized modular operators and cylinder traces do not recover the ball-preparation norm. It also repairs a specific intermediate max-information estimate in a recent source, yielding a valid thermal-trace bound under that source's nuclear decomposition. This diagnoses a proof step; it does not refute the source's final inequality or the target.
+
 For the canonically sewn circular twist amplitude \(a(n)=\log\langle\tau_n(S^1)\rangle_{\mathrm{univ}}\), the third batch derives
 
 \[
@@ -213,6 +217,20 @@ The center quotient of \(\mathcal N=2\), \(SU(2)_2\) with one adjoint chiral ini
 The calculation produced an elementary squashing insertion for a general \(\mathcal N=2\) chiral, valid by meromorphic continuation on justified complex Coulomb contours. Topological R mixing and its imaginary-FI Hessian are retained in the chiral-Abelian examples. This provides a reusable tool for a more targeted finite-rank search. See [the gauge search](../work/less-supersymmetric-gauge.md), [the squashing derivation](../work/n2-squashing.md), and [the chiral-Abelian result](../work/chiral-abelian.md).
 
 The [meson-flip analysis](../work/meson-flip.md) treats a separate cancellation mechanism. Exact Aharony duality reduces full meson flips to magnetic SQCD with monopole flips; the confining boundary is covered by free chiral fields. A proposed finite-\(F\), large-flavor branch has exactly one stationary trial-R point, proved by a perspective-convexity argument to be a strict \(F\) minimum. It therefore cannot be a unitary superconformal saddle. This excludes that scaling branch, without claiming a classification of all partial flips or finite-rank endpoints.
+
+The tenth batch identifies a physical partial-flip branch with a magnetic vectorlike description. A positive Fourier representation bounds its stress insertion, and the final determinant comparison proves a more general result. For compact \(U(N)_0\) with \(n\) vectorlike pairs of common charge \(s\), put \(a=1-s\). Whenever \(1/4\leq a\leq1/2\) and \(an\geq N\),
+
+\[
+\boxed{
+F_{\rm gauge}\geq c_{\rm V}C_{T,{\rm gauge}}+\log(\pi/2),
+\qquad
+c_{\rm V}=
+\frac{2\pi^4\log2}{3(1+5\pi^2/4-13\pi/6)}
+=6.89296043561\ldots>k_s.
+}
+\]
+
+The [charge-interval proof](../work/vectorlike-charge-bound.md) compares the positive chiral determinant with a hyperbolic-secant integral of real flavor exponent. Adding physical singlets of charges in \([1/2,1]\) preserves the target. This closes the strict-interior magnetic branch of the half-block partial-flip candidate, including its middle Veneziano interval; no saddle scan is needed for the sign. The distinction between effective goodness \(an\geq N\) and mere convergence \(an>N-1\) remains essential. The thin finite-rank strip, other charge assignments, and complex gauge measures are not covered. The [partial-flip record](../work/partial-flip-status.md) preserves the duality, saddle analysis, and earlier endpoint attempt.
 
 ## Scalar precision
 
@@ -330,7 +348,7 @@ The next useful calculations are:
 4. For a genuinely new gauge-theory candidate, use the general \(\mathcal N=2\) insertion or seek a finite-rank quiver inequality. The good classical fundamental \(\mathcal N=4\) SQCD families are excluded as counterexample sources, and the balanced tail has a controlled positive large-rank gap. The all-rank kernel and density estimates are now available; a finite intermediate-rank completion or a more general quiver theorem would need a sharper argument. For a holographic Euler-shift proposal, supply the additional leading thermal phases required for a consistent canonical trace.
 5. Develop a mechanism for the stronger free-reference inequality beyond its tested subclasses, or identify a controlled violating family. The leading critical-vector collider test is now evaluated and positive. It is distinct from the still unresolved next-order \(TT\) coefficient and does not settle the original universal quantifier.
 
-The research goal is active and not complete. On interruption and resumption, read `ENTRY.md` in full and continue from the explicit gaps above. Settling a subclass or documenting an obstruction does not complete the universal quantifier in the target.
+The research goal is paused at Owner's request, not complete. On resumption, read `ENTRY.md` in full and continue from the explicit gaps above. Settling a subclass or documenting an obstruction does not complete the universal quantifier in the target.
 
 The newer [Kusuki–Tang thermal-entropy proposal, arXiv:2610.37449v1, equation (14)](https://arxiv.org/html/2610.37449v1), posted after the input's assessment date, still treats the target as an independent conjecture. Its thermal upper bound does not provide the missing sphere-to-stress implication.
 
