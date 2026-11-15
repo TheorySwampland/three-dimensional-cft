@@ -1,0 +1,33 @@
+\documentclass{standalone}
+\usepackage{tikz}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+
+\begin{document}
+\begin{tikzpicture}[scale=2]
+\begin{axis}[
+    xmin=-0.4, xmax=0.7,
+    y=3cm/5,
+    x=3cm,
+    clip=false, %
+    axis lines=middle,
+    xmajorticks=false,
+    ymajorticks=false,
+    xlabel=$\mathfrak{l}_0$,
+    ylabel=$\mathfrak{g}$,
+    every axis x label/.style={at={(1,0.32)}, anchor=west}, every axis y label/.style={at={(0.3,1)}, anchor=south}
+]
+\addplot [->,thick, domain=4:2.4066, samples=50, blue, dashed] ({x/(1-x)^3}, {x}) node[left] {$-\scriptstyle\infty$};
+\addplot [thick, domain=-0.5:0.28, samples=50, blue,->] ({x/(1-x)^3}, {x}) node[right] {$\scriptstyle\infty$};
+\addplot [thick, domain=-2:-0.5, samples=50, dashed] ({x/(1-x)^3}, {x});
+\node[gray] at (-0.1,1) {$\mathfrak{g}_c$};
+\draw[thick, densely dotted, gray] (0,1) -- (0.8,1);
+\node at (1, 1) {SR};
+\draw[gray] (1,1) ellipse ({0.5/5} and 0.5);
+\draw[thick, densely dotted, gray] (-0.105,-0.5) -- (0, -0.5);
+\node[gray] at (0.1,-0.5-0.1) {$\mathfrak{g}_0$}; %
+\end{axis}
+\end{tikzpicture}
+\end{document}

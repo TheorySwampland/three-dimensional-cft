@@ -1,0 +1,146 @@
+\section{Diagrammatic proof of constrained \FtextOrPDF-extremization} \label{app:diagrammaticProof}
+
+In the following, we demonstrate how $\Ft$-extremization can be recovered by a more standard Feynman-diagrammatic calculation of the two-point Schwinger-Dyson equations.
+
+\subsection{Conformal two-point functions and conventions}
+
+The inverse of a conformal two-point function $\twoPt_\phi$, if it exists, is defined by
+\begin{equation}\begin{aligned}
+\int \dd^d x \, \twoPt_\phi (w-x)\indices{_{\mu_1 \cdots \mu_s}^{\nu_1 \cdots \nu_s}} \, [\twoPt_\phi^{-1}(x-y)]\indices{_{\nu_1 \cdots \nu_s}^{\sigma_1 \cdots \sigma_s}} &\equiv \delta^d(w-y) \, \hat{\delta}\indices{_{\mu_1\cdots \mu_s}^{\sigma_1 \cdots \sigma_s}},
+\end{aligned}\end{equation} 
+which we write in the shorthand form
+\begin{equation}\begin{aligned}
+\int \dd^d x \, \twoPt_\phi (w-x) \cdot \twoPt_\phi^{-1}(x-y) &\equiv \delta^d(w-y)\, \mathbb{I}_{\rho_{\phi}},
+\end{aligned}\end{equation} 
+where $\mathbb{I}_{\rho_{\phi}} \equiv\hat{\delta}\indices{_{\mu_1\cdots \mu_s}^{\sigma_1 \cdots \sigma_s}}$ is the appropriate identity for $\rho_{\phi}$. As usual, all $\Gglobal$ indices are suppressed.
+
+Now define the unique shadow field $\tilde\phi$ to be the field with scaling dimension $\tilde{\Delta}_\phi \equiv d-\Delta_\phi$, transforming in the \textit{reflected representation}\footnote{The reflected representation of $\rho$ is defined by $\rho^R(g) \equiv \rho(RgR^{-1})$, where $R \in \gO(d)$ is a reflection in any direction. In odd dimensions, $\rho^R$ and $\rho$ are equivalent, because $\gO(d)$ factorizes into $\SO(d) \times \mathbb{Z}_2$ as $-1$ is a reflection matrix.  In even dimensions, to obtain $\rho^R$, we swap the weights associated to the two spinor representations.} $\rho_{\phi}^{\mathrm{ref}}$. The operator $\tilde{\phi}^\dagger$ then has scaling dimension $d-\Delta$ and $\SO(d)$ representation $\rho^\star$ (the dual of $\rho$). The inverse propagator and the shadow field propagator transform identically under conformal symmetry. Since both are unique, we must have%
+\begin{equation}\begin{aligned}
+\twoPt_\phi^{-1}(x-y) &=\frac{1}{\cN_{\phi}} \twoPt_{\tilde\phi}(x-y), %
+\label{eq:inverseIsShadow}
+\end{aligned}\end{equation} 
+for some $\cN_\phi$; this must be a purely representation-theoretical quantity (since $D_\phi$s are unit normalised) that can be calculated explicitly by taking the inverse in momentum space. This result is a generic identity for CFTs, provided that $\cN_{\phi} \neq \infty,0$, which occurs for operators transforming in the exceptional series of conformal group representations. $\cN_\phi$ can be found using \cite{Karateev:2018oml} %
+\begin{equation}\begin{aligned}
+(-1)^{\mathrm{F}_\Psi} \frac{\dim_{\mathbb{R}}(\rho_\phi)}{\cN_\phi} = \Omega_d \, \mu(\phi),
+\end{aligned}\end{equation} 
+where $\Omega_d=2^d \vol\SO(d)$ is a constant that drops out of all computations, $(-1)^{\mathrm{F}_\psi}$ just gives a minus sign for fermionic reps, %
+and $\mu(\phi)$ is the Plancherel measure of $\SO(d+1,1)$ for the conformal representation of $\phi$. For comparison with the main text, we note that $\Ft$ for a generalized free field is defined by
+\begin{equation}\begin{aligned} \label{eq:FtEqIntMu}
+\Ft(\Delta_\phi, \rho_\phi) = \frac{\pi^{d+1}}{\Gamma(d+1)}\int_{\frac{d}{2}}^{\Delta_\phi} \dd \Delta' \, \Omega_d \, \mu(\phi|_{\Delta'}),
+\end{aligned}\end{equation} 
+where for a scalar field, $\cN_\phi^{-1} = c(\Delta)c(d-\Delta)$.
+
+
+In the scalar case, these correspond to the GFFs with Lagrangian $\phi (-\partial^2)^{k} \phi$ for $k\in \mathbb{N}_0$ -- in particular,  we have that $\cN_\phi =\infty$ for the free scalar.
+
+
+
+
+\subsection{Two-point Schwinger-Dyson equations}
+
+As is usual for conformal field theories, we will work in position space, where the two-point functions $G_\phi=\cZ_\phi D_\phi$ (defined in \eqref{eq:conformalG}) satisfy the usual Schwinger-Dyson equation %
+\begin{subequations}
+  \begin{align}%
+\vcenter{\hbox{\begin{tikzpicture}
+  \begin{feynman}[every blob={/tikz/fill=gray!30}]
+    \vertex[small,rectangle, draw=black,fill=gray!30]  (m) at (0,0) {$\mathcal{Z}_\phi D_\phi$};
+    \vertex (a) at (-1,0) ;
+    \vertex (b) at ( 1,0);
+    \diagram* {
+      (a) --[scalar] (m) --[scalar] (b),
+      };
+  \end{feynman}
+\end{tikzpicture}}}
+\quad &= \quad \vcenter{\hbox{\begin{tikzpicture}
+  \begin{feynman}
+  \vertex[small, rectangle, draw=black] (m) at (0,0) {$C^{\text{free}}_\phi$};
+    \vertex (a) at (-1,0) ;
+    \vertex (b) at ( 1,0);
+    \diagram* {
+      (a) --[scalar] (m) --[scalar] (b),
+      };
+  \end{feynman}
+\end{tikzpicture}}} \quad+ \quad
+\vcenter{\hbox{\begin{tikzpicture}
+    \begin{feynman}
+    \vertex (a) at (-1,0) ;
+     \vertex[small, rectangle,draw=black] (m) at (0,0) {$C^{\text{free}}_\phi$};
+   \vertex[large,blob,fill=gray!30] (centreblob2) at (1.5,0) {$\Pi_\phi$};
+   \vertex[small,rectangle, draw=black,fill=gray!30] (end) at (3,0) {$\mathcal{Z}_\phi D_\phi$};
+    \vertex (e) at (4,0);
+    \diagram* {
+      {[edges={scalar}] (a) -- (m)  -- (centreblob2) -- (end) -- (e)}
+      };
+    \end{feynman}
+  \end{tikzpicture}}}\\
+\cZ \twoPt_\phi &= C^{\text{free}}_\phi + C^{\text{free}}_\phi \star \Pi_\phi \star \cZ_\phi \twoPt_\phi.
+\end{align}\end{subequations}
+Here, $C^{\text{free}}_\phi(x,y)$ is the bare propagator of the field, assumed also to be conformal with scaling dimension $\Delta_\phi^\mathrm{free}$; $\Pi_\phi(x,y)$ is the 1PI self-energy for the field $\phi$; and $\star$ indicates convolution of these two-index objects.
+Convolving with the inverses, we find 
+\begin{equation}\begin{aligned} \label{eq:inversesRelationship}
+[C_\phi^{\text{free}}]^{-1} = \frac{1}{\cZ_\phi} [\twoPt_{\phi}]^{-1} + \Pi_\phi.
+\end{aligned}\end{equation} 
+We assume that the free propagator drops out. For an IR or UV CFT, this means that each field must satisfy
+\begin{equation}\begin{aligned} \label{eq:UVIRscaling}
+\text{IR: }\Delta_\phi > \Delta_\phi^{\text{free}}; \qquad \text{UV: }\Delta_\phi < \Delta_\phi^{\text{free}}.
+\end{aligned}\end{equation} 
+The case of equality, $\Delta_\phi = \Delta_\phi^{\text{free}}$, leads to the long-range melonic models \cite{Gross:2017vhb,Benedetti:2019rja,Benedetti:2020rrq,Benedetti:2021wzt,Shen:2023srk}. %
+Note that for canonical free field kinetic terms, any UV CFT must violate the unitarity bounds.
+
+\subsection{Melonic theories}
+
+We will specify a melonic-type theory with schematic interaction Lagrangian\footnote{Note that $\tilde{g}_m$ is the coupling constant with the conventional Feynman-diagrammatic normalising factor associated to a melon. This differs from the coupling normalisation commonly used for SYK.}
+\begin{equation}\begin{aligned}
+\sum_{m}^{n_m} \tilde{g}_m \prod_\Phi \frac{\Phi^{q^m_\Phi}}{q^m_\Phi!}.
+\end{aligned}\end{equation}  
+For convenience, we discuss only bosonic fields. %
+As discussed in the main text, we assume that there is an unspecified underlying mechanism (typically a disorder average or tensorial structure) that enforces the large-$N$ melonic dominance.
+It is standard that the self-energy $\Pi_\phi$ of each field can then be resummed to
+\begin{equation}\begin{aligned}
+\Pi_\phi(x,y) =\sum_m \vcenter{\hbox{\includestandalone[width=0.5\textwidth]{figures/genericMelon}}},
+\end{aligned}\end{equation} 
+where the propagator on each leg is the full resummed propagator $D_\Phi$. Each diagram has symmetry factor $\prod_\Phi q^m_\Phi!/q^m_\Phi$, so in the scaling limit \eqref{eq:inversesRelationship} becomes
+\begin{subequations}
+\begin{equation}\begin{aligned}
+\frac{-1}{\cZ_\phi} [\twoPt_\phi(x-y)]^{-1} =\frac{1}{\dim(\rhoext_\phi)} \sum_{m} \tilde{\mathfrak{g}}_m q^m_\phi [\cZ_\phi \twoPt_\phi (x-y)]^{q^m_\phi -1} \, \prod_{\Phi \neq \phi} [\cZ_\Phi \twoPt_{\Phi}(x-y)]^{q^m_{\Phi}},
+\end{aligned}\end{equation} 
+where
+\begin{equation}\begin{aligned}
+\tilde{\mathfrak{g}}_m = \frac{\tilde{g}_m^2}{\prod_{\Phi} q^m_\Phi!}.
+\end{aligned}\end{equation} \label{eq:2ptSDEfull}
+\end{subequations}
+Dimensional analysis of \eqref{eq:2ptSDEfull} tells us immediately that the continuous data of this melonic theory, being the scaling dimensions, are forced to obey the following equality for each melon $m$:
+\begin{equation}\begin{aligned}
+\sum_{\Phi} q^m_{\Phi} \Delta_\Phi = d. \label{eq:dimSumRuleGeneral}
+\end{aligned}\end{equation} 
+By \eqref{eq:inverseIsShadow}, the right-hand side must transform in the shadow representation of the field $\Phi$, that is $\rhoext_{\tilde{\Phi}}$. For this reason, we do not need to keep track of the Lorentz indices: the various contractions must end up giving an identity $\id_s$ on the right-hand side, and so only contribute a factor of $\dim(\rho_\Phi)$ inside $\dim(\rhoext_{\psi})$. Likewise, since the symmetry group is assumed unbroken, the $G$ indices marshal themselves into a $\id_R$.
+
+As before, the $D_\phi$s are unit normalised, and therefore we must have
+\begin{equation}\begin{aligned}
+[\twoPt_\phi (x-y)]^{q^m_\phi -1} \, \prod_{\Phi \neq \phi} [\twoPt_{\Phi}(x-y)]^{q^m_{\Phi}} & = \twoPt_{\tilde\phi}(x-y).
+\end{aligned}\end{equation} 
+Plugging that in to \eqref{eq:2ptSDEfull}, we find
+\begin{equation}\begin{aligned}
+[\cZ_\phi \twoPt_\phi(x-y)]^{-1} &= -\frac{1}{\dim \rhoext_\phi} \sum_{m} q^m_\phi \mathfrak{g}_m \twoPt_{\tilde\phi}(x-y),
+\end{aligned}\end{equation} 
+where we have defined a renormalized coupling constant for each melon
+\begin{equation}\begin{aligned}
+\mathfrak{g}_m \equiv \tilde{\mathfrak{g}}_m \left(\prod_{\Phi}^{\text{melon}} Z_\Phi^{q_\Phi}\right) = g_m^2 \prod_\Phi \frac{Z_\Phi^{q_\Phi^m}}{q^m_\Phi !}.
+\end{aligned}\end{equation} 
+Then using the identity \eqref{eq:inverseIsShadow}, for each field $\phi$ we obtain
+\begin{equation}\begin{aligned}
+\frac{\dim\rhoext_\phi}{\cN_\phi} =- \sum_{m} q^m_\phi  \mathfrak{g}_m. \label{eq:otherGeneralRule}
+\end{aligned}\end{equation} 
+Thus, if we have $n_m$ melons and $n_f$ fields $\{\phi\}$ in $\SO(d)\times G$ representations $\rhoext_{\phi}$, we have $n_m$ equations from \cref{eq:dimSumRuleGeneral} and $n_f$ equations from \cref{eq:otherGeneralRule}. Therefore, generically we can find a solution for the unknown $\mathfrak{g}_m$s and $\Delta_{\phi}$s. 
+
+Recall that we required $\Delta_{\phi} > \Delta^{\text{free}}_{\phi}$ in order to obtain consistent IR scaling. This picks out a polyhedron of allowed scaling dimensions in $\mathbb{R}^{n_f}$.
+However, we can always tune the free scaling dimension of the fields by modifying the kinetic terms; and so we ignore this condition. %
+Using \eqref{eq:FtEqIntMu}, we can eliminate $\cN_\phi$ in favour of $\dv{\Ft_\phi}{\Delta_\phi}$, and so derive:
+\begin{subequations}
+\begin{empheq}[box=\widefbox]{align}
+\text{Given a set of melonic data: }& \{m: \,\, \prod_\Phi \Phi^{q^m_\Phi} \}\\
+\text{For each melon: }& \sum_{\Phi}^{\text{melon}} q^m_{\Phi} \Delta_\Phi = d\\
+\text{For each field $\phi$: }&  \dv{\Ft_\phi(\Delta_\phi)}{\Delta_\phi} =- \frac{\pi^{d+1}}{\Gamma(d+1)} \sum_{m} q^m_\phi  \mathfrak{g}_m \label{eq:dimrhoOverN}
+\end{empheq}\label{eq:melonicsummary}
+\end{subequations}
+These equations give a complete solution for the conformal melonic limit, assuming appropriate IR (UV) scaling \eqref{eq:UVIRscaling}. We have assumed here that all melons are IR-relevant; if they are not, $\sum_{\Phi} q^m_\Phi \Delta_\Phi > d$, then they will drop out in the IR. These equations \eqref{eq:melonicsummary} are manifestly recoverable from the $\Ft$-extremization shown in the main text.

@@ -1,0 +1,146 @@
+\documentclass[a4paper,11pt]{article}
+
+\usepackage{subcaption}
+\usepackage{standalone}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.16}
+\usepackage{jheppub} %
+\usepackage{physics}
+\usepackage{derivative}
+
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifLuaTeX
+\usepackage{fontspec} %
+\else
+\usepackage[utf8]{inputenc} %
+\usepackage[T1]{fontenc} %
+\fi
+
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{cancel}
+\usepackage{bm}
+\usepackage{enumitem} %
+\usepackage{mathtools}
+\usepackage{braket}
+\usepackage{mdframed}
+\usepackage{cleveref}
+\usepackage{ytableau}
+\usepackage{comment}
+\usepackage{amstext} %
+\usepackage{lineno}
+\usepackage{nicematrix}
+\usepackage{xspace} %
+
+\usepackage{slashed}
+
+\input{shorthand}
+\newcommand{\LFT}[1]{\textcolor{green}{#1}}
+
+\usepackage[compat=1.1.0]{tikz-feynman}
+\tikzfeynmanset{warn luatex=false}
+
+\usepackage{array}   %
+\newcolumntype{L}{>{$}l<{$}} %
+\makeatletter
+\edef\savedcodes{\catcode`\noexpand\_=\the\catcode`\_}
+\edef\@tempa{\csname opt@newtxmath.sty\endcsname}
+\def\@tempb{{subscriptcorrection}}
+\expandafter\expandafter\expandafter
+  \in@\expandafter\@tempb\expandafter{\@tempa}
+\ifin@
+  \catcode`\_=12 %
+\fi
+\makeatother
+\usepackage{tensor}
+\savedcodes
+\newcommand{\od}[2]{\frac{\mathrm{d}#1}{\mathrm{d}#1}}
+\newcommand{\verticalcenter}[1]{\vcenter{\hbox{#1}}}
+
+
+
+\title{$F$-extremization determines certain large-$N$ CFTs}
+
+\author[a,1]{Ludo Fraser-Taliente,\note{Corresponding author.}}
+
+\author[a]{and John Wheater}
+
+\affiliation[a]{Rudolf Peierls Centre for Theoretical Physics, University of Oxford, Oxford OX1 3PU, UK}
+
+\emailAdd{ludovic.fraser-taliente@physics.ox.ac.uk}
+
+\abstract{
+We show that the conformal data of a range of large-$N$ CFTs, the melonic CFTs, are specified by constrained extremization of the universal part of the sphere free energy $F=-\log Z_{S^d}$. 
+This family includes the generalized SYK models, the vector models (O$(N)$, Gross-Neveu, etc.), and the tensor field theories. %
+The known $F$ and $a$-maximization procedures in SCFTs are therefore extended to these non-supersymmetric CFTs in continuous $d$.
+We establish our result using the two-particle irreducible (2PI) effective action, and, equivalently, by Feynman diagram resummation.
+The universal part of $F$ interpolates in continuous dimension between the known $C$-functions, so we can interpret this result as an extremization of the number of IR degrees of freedom, in the spirit of the generalized $c,F,a$-theorems.
+The outcome is a complete classification of the melonic CFTs: they are the conformal mean field theories which extremize the universal part of the sphere free energy, subject to an IR marginality condition on the interaction Lagrangian. 
+}
+
+
+
+
+
+
+
+
+
+
+
+
+\newcommand{\hmelonic}{\ensuremath{h_{\text{melonic}}}\xspace}
+\newcommand{\hprismatic}{\ensuremath{h_{\text{prismatic}}}\xspace}
+\newcommand{\lammelonic}{\ensuremath{\lambda_{\text{melonic}}}\xspace}
+\newcommand{\hlammelonic}{\ensuremath{h\lambda_{\text{melonic}}}\xspace}
+\newcommand{\hlamprismatic}{\ensuremath{h\lambda_{\text{prismatic}\xspace}}}
+\newcommand{\fJ}{\mathfrak{J}}
+\newcommand{\ShDoub}[2]{\tilde\Sh^2_{#1 #2}}
+\newcommand{\id}{\mathbb{I}}
+\newcommand{\spinid}{\mathbb{I}_s}
+\newcommand{\thalf}{\tfrac{1}{2}}
+\DeclareMathOperator{\Str}{\mathrm{Str}}
+\newenvironment{codecomment}%
+{%
+}%
+
+\newcommand{\Gglobal}{\mathcal{G}}
+\newcommand{\rhoext}{\rho^\prime}
+\newcommand{\Ft}{\tilde{F}}
+\newcommand{\FttextOrPDF}{\texorpdfstring{$\Ft$}{F~}\xspace}
+\newcommand{\FtextOrPDF}{\texorpdfstring{$F$}{F}\xspace}
+\newcommand{\crep}{\fr}
+\newcommand{\twoPt}{D}
+
+\usepackage{empheq} %
+\newcommand*\widefbox[1]{\fbox{\hspace{2em}#1\hspace{2em}}}
+
+\begin{document}
+\maketitle
+\flushbottom
+\input{01-Introduction}
+\include{02-1-MelonicsDef}
+\include{02-2-FMax}
+\include{03-FtildeCalculation}
+\include{04-VectorModels}
+\include{05-MelonicModels}
+\include{9-Discussion}
+
+\appendix
+\include{A0-diagrammaticProof}
+
+
+
+
+
+
+
+
+\bibliographystyle{JHEP} %
+{\raggedright  %
+\bibliography{references}    %
+}              %
+
+\end{document}

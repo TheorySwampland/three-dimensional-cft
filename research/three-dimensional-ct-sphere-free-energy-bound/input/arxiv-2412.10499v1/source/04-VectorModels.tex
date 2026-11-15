@@ -1,0 +1,120 @@
+\section{The pattern: large-\texorpdfstring{$n$}{n} vector models} \label{sec:vectorModels}
+
+The leading order of the large-$n$ vector models is melonic; we can therefore use \eqref{eq:FmaxSummary} to solve for the critical CFT$_d$. Certain features of the melonic models are already visible here in a more familiar context: namely, the multiple vacua solutions; the collision and hence disappearance (complexification) of these vacua as $d$ is varied; and the missing solutions at certain integer values of $d$. We will however promote the vector model to a model that is melonic for all values of $n$; thus by varying $n$, we interpolate from a standard large-$n$ vector theory to a more typical melonic theory.%
+
+\subsection{The vector model and the disordered vector model}
+
+We study the $\gO(n)$ $(\phi_I \phi_I)^2$ vector model \cite{Vasiliev:1981dg, Goykhman:2019kcj}. %
+Introducing an auxiliary field $\sigma$, the Lagrangian is given by 
+\begin{equation}\begin{aligned} \label{eq:vectorOn}
+\cL_{O(n)} = \sum_{I=1}^n \half \phi\indices{_I} (-\partial^2) \phi_{I}  - \frac{1}{4} (\sigma \sigma) + \sum_{I=1}^n g \sigma\phi\indices{_I} \phi_{I}.
+\end{aligned}\end{equation} 
+The leading propagator corrections are (with explicit symmetry factors)
+\begin{equation}\begin{aligned}
+\Pi_\phi = \verticalcenter{\begin{tikzpicture}\begin{feynman}
+  \vertex (a)  at (0,0);
+  \vertex (b) at (1,0);
+  \vertex (c) at (2,0);
+  \vertex (d) at (3,0);
+  \diagram* {
+    (a) -- [scalar] (b),
+    (b) -- [boson, half left, looseness=1.5] (c),
+    (c) -- [scalar, half left, looseness=1.5] (b),
+    (c) -- [scalar] (d)
+  };\end{feynman}\end{tikzpicture}} + O(n^{-1}), \quad 
+\Pi_\sigma= \frac{n}{2} \, \verticalcenter{\begin{tikzpicture}\begin{feynman}
+  \vertex (a) at (0,0);
+  \vertex (b) at (1,0);
+  \vertex (c) at (2,0);
+  \vertex (d) at (3,0);
+  \diagram* {
+    (a) -- [boson] (b),
+    (b) -- [scalar, half left, looseness=1.5] (c),
+    (c) -- [scalar, half left, looseness=1.5] (b),
+    (c) -- [boson] (d)
+  };\end{feynman}\end{tikzpicture}} + O(n^0) \label{eq:vectorModelLO}
+\end{aligned}\end{equation} 
+which are indeed melons, and hence the theory to leading order in $n$ is melonic, with melonic data
+\begin{equation}\begin{aligned} \label{eq:OnMelonicData}
+q_\phi =2, \quad q_\sigma = 1, \quad \frac{\dim \rhoext_\phi}{\dim \rhoext_\sigma} = n.
+\end{aligned}\end{equation}
+To aid our later comparison with the melonic models, we want to make this theory exactly melonic for all values of $n$. We can achieve this by adding a melonic mechanism such as a disordered coupling constant\footnote{As usual, a suitable generalization of the Amit-Rogansky model \cite{Benedetti:2020iku}, or a tensor model, would also give the same results without the disorder average.} $g_{aij}$, just as was done in \cite{Chang:2021wbx,Shen:2023srk}. Promoting both $\phi_I$ and $\sigma$ to $N$-component fields, \eqref{eq:vectorOn} becomes 
+\begin{equation}\begin{aligned}
+\cL_{\text{disordered }O(n)} = \sum_{i=1}^N \sum_{I=1}^n \half \phi\indices{^i_I} (-\partial^2) \phi\indices{^i_I}  - \sum_{a=1}^N\frac{1}{4} (\sigma^a \sigma^a) + \sum_{a,i,j=1}^N  \sum_{I=1}^n g_{aij} \sigma^a \phi\indices{^{i}_I} \phi\indices{^j_I},
+\end{aligned} \end{equation}
+where we disorder average the coupling $g_{aij}$. We then take $N\to \infty$, while keeping $n$ finite. The melonic data \eqref{eq:OnMelonicData} is identical, and so $2\Delta_\phi + \Delta_\sigma = d$ holds as an exact statement for finite $n$ as well, up to leading order in $N$. In this sense, this disordered vector theory is a consistent extension for finite $n$ of the leading large-$n$ physics of the vector model. 
+
+Assuming as usual unbroken symmetry, and using \eqref{eq:FmaxSummary}, we find that in the IR of the disordered vector model, to leading order in the melonic mechanism's $N$, but exactly in $n$,%
+\begin{equation}\begin{aligned} \label{eq:polesForVector}
+\frac{\Gamma (2 \Delta_\phi ) \Gamma (d-2 \Delta_\phi ) \Gamma \left(\frac{d}{2}-\Delta_\phi \right) \Gamma \left(\Delta_\phi -\frac{d}{2}\right)}{\Gamma (\Delta_\phi ) \Gamma \left(\frac{d}{2}-2 \Delta_\phi \right) \Gamma (d-\Delta_\phi ) \Gamma \left(2 \Delta_\phi -\frac{d}{2}\right)} = \frac{n}{2} \text{, where } 2\Delta_\phi + \Delta_\sigma = d, 
+\end{aligned}\end{equation}  
+with the IR wedge defined by $\Delta_\phi > \frac{d-2}{2}, \, \Delta_\sigma > \frac{d}{2}$.
+
+We now make the connection to the standard large-$n$ vector model by \textit{also} taking the large-$n$ limit. This has a solution for $\Delta_\phi = \frac{d-2}{2} + \gamma_\phi$, $\Delta_\sigma =2 + O(1/n)$, with
+\begin{equation}\begin{aligned}
+\gamma_\phi = \frac{1}{n} \frac{2 (4-d) \Gamma (d-2)}{d\, \Gamma(2-\frac{d}{2}) \Gamma (\frac{d}{2}-1)^2 \Gamma (\frac{d}{2})} + O\left(\frac{1}{n^2}\right), %
+\end{aligned}\end{equation} 
+
+which is exactly the standard result for the anomalous dimension of the field $\phi_I$ \cite{zinn-justin_quantum_2002}. For $2<d<4$ it is positive, and so lies in the IR wedge.
+
+There is one slight complication: at this stage, the correction to $\Delta_\sigma$ in the large-$n$ limit for the original vector model is undetermined, as there $\Delta_\sigma = d-2\Delta_\phi$ only up to $O(1/n)$ corrections. However, the actual value of $\Delta_\sigma$ would be calculable by studying the spectrum of bilinears appearing in the OPE $\phi \times \phi$. Nonetheless, we have the result described in \cite{Chang:2021wbx}, of a one-parameter family that interpolates from the critical $\gO(n)$ model (dual to higher spin AdS gravity) at $n\to\infty$ to the theory with a classical string dual. %
+
+\subsection{Further solutions}
+
+The story above is the usual solution of the $\gO(n)$ vector model, but in fact \cref{eq:polesForVector} has many other solutions for $\Delta_\phi$ in generic $d$. These are shown in \cref{fig:otherBranchesVectorModelFinite} by the black contours. Note that for $d>1$, only one of the contours lies within the IR wedge \eqref{eq:DelGreaterThanFree}, shown in red (for completeness we also show the UV wedge in blue). However, we are always allowed to modify the free propagator to that of a GFF -- that is, some formal expression like $\phi (-\partial^2)^\zeta \phi$ for any $\zeta$ -- usually at the cost of unitarity and locality \cite{Benedetti:2021wzt}. 
+Essentially, this modifies the UV scaling dimension $\Delta^{\mathrm{free}}_{\phi,\sigma}$, which changes the IR wedge. Then, the modified Lagrangian can access these extra solutions in its conformal limit.
+\begin{figure}[ht]
+\centering
+    \includegraphics[width=0.8\textwidth]{figures/strippedShortPathsphi4VectorFiniteN-modified.pdf}
+    \caption{Large (but finite) $n$ contours superimposed in black onto the poles of \eqref{eq:polesForVector}. Note the absence of the $\Delta_\phi \sim \frac{d}{2} + k, k>0$ contours; this is due to the complexity of the anomalous dimensions around those poles. The curious twisted behaviour of the $\Delta_\phi \sim \frac{d}{2}$ line is due to the triple pole. The line descending from the free theory should be in the IR consistent (red) region only for $2<d<4$. We have taken $n=200$, but note that the size of the perturbation around $\Delta_\phi = \frac{d-2}{2}$ has been manually enhanced for clarity, to indicate in which dimensional range the scaling dimensions lie in the regions of IR and UV validity.}
+    \label{fig:otherBranchesVectorModelFinite}
+\end{figure}
+
+Let us understand where these additional solutions come from in the large-$n$ limit; these lessons will transfer to the generic melonic case. The gamma function has no zeros. Therefore, in the large-$n$ limit, all solutions to \eqref{eq:polesForVector} must come from near the poles $\Delta^0_\phi$ of the gamma functions in the numerator. Of course, these poles must not coincide with poles in the denominator; expanding about them with $\Delta_\phi \equiv \Delta_\phi^0 + \gamma_\phi$, we can determine the leading-order anomalous dimensions for the fixed points. The order in $n$ of the correction then depends on the multiplicity of the pole. A pole of multiplicity $m$ at some $\Delta_\phi^0(d)$ leads to a leading-order equation
+\begin{equation}\begin{aligned}
+\frac{f(d)}{\gamma_\phi^m} +O(n^0) = \frac{n}{2} \quad \implies \quad \gamma_\phi \propto \frac{1}{n^{\frac{1}{m}}};
+\end{aligned}\end{equation} 
+this may be complex, depending on $m>1$ and the sign of $f(d)$ (which is always real, as $\Gamma(x)$ is real for real $x$). Thus, in practice, some of the perturbative poles will not give physical IR CFTs. 
+The locations and multiplicities of such poles for integer $k$ are
+\begin{equation*}\begin{aligned}
+\begin{matrix}
+     & \textbf{pole multiplicity} & \Delta_\phi^0 & \text{ values } & \gamma_\phi \textbf{ values}\\ \hline
+    \text{(i)} &  \textbf{triple pole }&\frac{d}{2}& \frac{d}{2} & \text{ one real, two imaginary } \propto \frac{1}{n^{1/3}} \\
+     \text{(ii)} & \text{double pole }& \frac{d}{2} + k, k>0 &\quad \frac{d}{2} + 1,\frac{d}{2} + 2,\ldots & \text{ for d<4, two imaginary } \propto \frac{i}{n^{1/2}} \\
+     \text{(iii)} & \text{single pole }&\frac{d}{2} - k, k>0&\quad \frac{d}{2}, \frac{d}{2}- 1,\ldots & \text{ real } \propto \frac{1}{n}\\
+     \text{(iv)} & \text{single pole }&\frac{d}{2} + k + \half, k \ge 0&\quad \frac{d}{2} + \half \frac{d}{2} + \frac{3}{2},\ldots & \text{ real } \propto \frac{1}{n}\\
+     \text{(v)} & \text{single pole }&-k -\half, k \ge 0 &\quad -\half, \, -\frac{3}{2}, \ldots & \text{ real } \propto \frac{1}{n}
+\end{matrix}
+\end{aligned}\end{equation*} 
+These five cases can be written compactly as 
+\begin{equation}
+    \text{(i-iii) } \Delta^0_\phi = \frac{d}{2} \pm k \text{ and (iv-v) } \Delta^0_\sigma = \frac{d}{2} \pm \left(\frac{d}{2} +2 k +1 \right), \text{ for } k \ge 0.
+\end{equation}%
+To make it clear that the solutions are perturbations around the pole lines, they are shown in colour in \cref{fig:otherBranchesVectorModelFinite}. %
+We make the following comments:
+\begin{itemize}
+    \item To ensure similarity to the actual large-$n$ vector model, we have chosen $n=200$ for the ratio of degrees of freedom of $\phi$ and $\sigma$. This ratio is tunable, and, as shown in the tables, all anomalous dimensions are order $1/n^k$. For small $n$, the solutions depend strongly on $n$.
+    \item For example, we have one real and two complex solutions around $\Delta_\phi =\frac{d}{2}$:
+\begin{equation}\begin{aligned}
+\Delta_\phi = \frac{d}{2} + \frac{\alpha}{n^{1/3}} + O(1/n^{2/3}), \quad \alpha^3 = \frac{\Gamma (d)}{\Gamma \left(-\frac{d}{2}\right) \Gamma \left(\frac{d}{2}\right)^3},
+\end{aligned}\end{equation} 
+which gives the notable twisted structure.
+\item There are no visible solutions for $\Delta^0_\phi = \frac{d}{2} + k$, $k=1,2$, since they are complex.
+\item We note that for $d=1$ exactly, for $\Delta_\phi>0$, there is only one real solution, with $\Delta_\phi = \frac{d}{2} + O(1/n^{1/3})|_{d=1}$. %
+However, there are an infinite number of real solutions perturbatively in $d=1+\epsilon$, which is why the contours appear unbroken. %
+\item The fact that $\gamma_\phi$ is positive for $2<d<4$ means that the $\Delta_\phi = \frac{d-2}{2} + \gamma_\phi$ solution is consistent in this region. We observe the presence of a second consistent IR solution (that is, one lying within the IR wedge) for $\Delta_\phi = -\half + O(1/n)$ for $d<1$, and hence $\Delta_\sigma = d+1 + O(1/n)$, that seemingly descends from the free $d=1$ boson. %
+\item We can immediately identify the poles at $\Delta^0_\phi = \frac{d}{2} - k$ in the large-$n$ limit as being the real $\Box^{k}$ CFT, which is dual to the minimal type-A$_k$ higher spin gravity \cite{Sun:2020ame,Bekaert:2013zya, Brust:2016zns}.%
+\end{itemize}
+
+This analysis extends immediately to other large-$n$ vector models, such as the Gross-Neveu model \cite{Zinn-Justin:1991ksq}, where we would take
+\begin{equation}\begin{aligned}
+\frac{\dim \rhoext_\psi}{\dim \rhoext_\sigma} =2 \Tr[\mathbb{I}_s]\times n,
+\end{aligned}\end{equation} 
+and again solve to leading order in $n$. The result matches the computations of \cite{Zinn-Justin:1991ksq,Goykhman:2020tsk}, and %
+changing the $\dim \rhoext$s, also solves the chiral and non-abelian \cite{Gracey:2018qba,Gracey:2021yyl} extensions. Hence, we have a simple example of how, as promised, only the dimension of complicated finite symmetry representations matters. %
+
+We have shown that the disorder-averaged vector model indeed gives a consistent extension of the leading-$n$ physics of the critical vector model ($n\to \infty$) to finite values of $n$. Of course, the melonic structure of the standard large-$n$ vector model does not persist to the next order in $n$: if we attempt to compute the subleading terms in $\Ft$, along the lines of \cite{Tarnopolsky:2016vvd}, we find non-melonic diagrams. This means that when solving for the IR, we no longer have the neat interpretation of the constrained extremization of $\Ft(\Delta_\phi,\Delta_\sigma)$ for two GFFs, $=N\Ft_b(\Delta_\phi) + \Ft_b(\Delta_\sigma)$. 
+
+The large-$n$ vector models provide simple examples in which we can observe these characteristic features. We turn next to the melonic models, in which case the equivalent of the parameter $n$ is decreased to order one, and so the anomalous dimensions are also order one. This makes it harder to see directly the reason for, for example, the disappearing contour lines (the generation of complex anomalous dimensions), but they occur for reasons identical to those shown here.%
+
+

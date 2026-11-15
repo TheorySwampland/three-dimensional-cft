@@ -1,0 +1,90 @@
+
+\section{Introduction}
+
+In this paper, we show that the conformal data of a particular family of large-$N$ CFTs, the melonic CFTs, are determined by constrained extremization of $\Ft$, the universal part of the sphere free energy of a collection of generalized free fields.
+The constraints arise directly from the interaction terms, and are linear in the conformal scaling dimensions of the fields. Put another way, the melonic CFTs are precisely the conformal mean field theories with constrained extremal $\Ft$. Notably, this procedure turns out to be identical to the $F$ and $a$-maximization principles used to determine the $R$-charges and scaling dimensions of SCFTs with four supercharges \cite{Giombi:2014xxa, Pufu:2016zxm}.
+
+The melonic CFTs arise as the conformal vacua of the melonic quantum field theories, which are a family of large-$N$ QFTs that have a resummable diagrammatic expansion. Recently discovered, they have a structure that is simpler than that of the matrix models, but nonetheless lead to exactly solvable large-$N$ CFTs \cite{Benedetti:2020seh}.
+It is useful to distinguish three principal types of melonic QFTs, all of which occur in the strict large-$N$ limit:
+\begin{itemize} 
+    \item the Sachdev-Ye-Kitaev (SYK) model and its generalizations \cite{Gross:2016kjj};
+    \item the tensor models $\phi_{a_1\cdots a_r}$ with $\gO(M)^r$ symmetry for rank $r\ge 3$  and $M^r=N$ \cite{Witten:2016iux,Giombi:2017dtl};
+    \item the vector models, such as the $\gO(N)$ $\phi^4$ model \cite{zinn-justin_quantum_2002}. 
+\end{itemize}
+The solvability of each of these models arises from the exact resummation of their Feynman-diagrammatic expansions at leading order in $N$. Using this, all the known melonic CFTs can and have been solved individually, whether in the SYK-like \cite{Maldacena:2016hyu,Rosenhaus:2018dtp,Murugan:2017eto,Liu:2018jhs,Bulycheva:2017ilt,Yoon:2017nig,Bulycheva:2017uqj,Gu:2019jub,Turiaci:2017zwd, Marcus:2018tsr,Fu:2016vas,Berkooz:2017efq,Chang:2021fmd,Chang:2023gow,Biggs:2023mfn}, tensor \cite{Witten:2016iux, Choudhury:2017tax, Klebanov:2018fzb, Gurau:2019qag, Gubser:2018yec,Fraser-Taliente:2024rql, Prakash:2017hwq, Klebanov:2019jup,Benedetti:2019rja,Chang:2018sve}, vector \cite{zinn-justin_quantum_2002,Chang:2021wbx}, or other \cite{Benedetti:2020iku} cases.  The resummability occurs for a slightly different (albeit related) reason in each case: for SYK-like theories, a disorder average over the coupling; for the vector and tensor models, the tuned combinatorics. However, for our purposes, the particular mechanism used is irrelevant -- the solvable CFT found in the IR is not sensitive to those details\footnote{Of course, the $N$-subleading dynamics of these mechanisms will certainly differ \cite{Gurau:2019qag,Choudhury:2017tax}.}. 
+
+In this paper, we show that for any melonic QFT$_d$, regardless of the individual complexities of the model in question, the IR CFT$_d$ is determined by a universal principle: extremization of $\Ft$, where $\Ft$ is defined for a mean field theory with the same field content as the QFT but arbitrary conformal scaling dimensions. This reflects our expectation that in the large-$N$ limit, factorization means that the leading order in $N$ is essentially Gaussian, i.e. mean field. Since $\Ft$ is thought to count the effective number of degrees of freedom of a CFT$_d$ \cite{Giombi:2014xxa,Fei:2015oha} (being a candidate weak $C$-function in the sense of Zamolodchikov \cite{Zamolodchikov:1986c,Cardy:1988cwa}), this has an appealing simplicity.
+
+
+In outline, the $\Ft$-extremization procedure is as follows. In arbitrary dimension $d$, we define a UV theory of order $\sim N$ free fields $\{\phi\}$ in arbitrary Lorentz and global symmetry representations. 
+We perturb by a particular relevant interaction and follow the renormalization group flow to the deep IR, where we reach the melonic CFT of interest. There, the conformal symmetry means that the fields have some conformal scaling dimensions $\Delta_\phi$.
+Thanks to the simplifications of the melonic limit, we can compute the universal part of the sphere free energy as a function of the unknown $\Delta_\phi$s,
+\begin{equation}\begin{aligned}
+\Ft \equiv \sum_{\text{fields } \phi} \Ft_{\phi}(\Delta_{\phi}). \label{eq:melonicFtSum}
+\end{aligned}\end{equation}
+This is interpreted as $\Ft$ for a mean field theory that has the same field content as the original theory, but each field $\phi$ has an arbitrary \textit{trial} dimension $\Delta_\phi$. Then, the \textit{actual} IR scaling dimensions are precisely those that extremize this $\Ft(\{\Delta_\phi\})$, subject only to the constraint that the potential evaluated in the IR is marginal (i.e. of dimension $d$). 
+Generically, this procedure leads to a finite number of vacua in the IR for each $d$. 
+Explicitly, for a perturbing melonic interaction of schematic form\footnote{We have suppressed the details that ensure the melonic resummability.}
+\begin{equation}\begin{aligned}
+S_{\mathrm{int}} \supset \sum_m g_m\int \dd^d x \prod_{\text{fields }\phi} \phi^{q_{\phi}^m},
+\end{aligned}\end{equation}
+the constraints are IR marginality of the integrated operator that each $g_m$ multiplies:
+\begin{equation}\begin{aligned}
+[\dd^d x] +\sum_{\text{fields } \phi} q^m_{\phi} \Delta_{\phi} = 0, \quad [\dd^d x]=-d; \label{eq:melonicConstraints}
+\end{aligned}\end{equation} 
+we call these the \textit{melonic constraints}. However, we must allow for the possibility that any given $g_m$ runs to zero, in which case the associated constraint is not applied.
+Remarkably, this formulation makes manifest that any apparent dependence on the details of the global symmetry representations, or any particular complicated form for the interaction (especially for non-scalar Lorentz representations) is washed out by the conformal melonic limit. The only pieces of data that matter are:
+\begin{enumerate}
+    \item the monomial form of the relevant melonic interactions (given by the integers $\{q^m_\phi\}$);
+    \item and the dimensions of the global symmetry representations of the fields.
+\end{enumerate}
+In the conformal large-$N$ limit, any non-Gaussian behaviour in the correlation functions of the CFT is subleading in $N$.
+Therefore, the melonic CFTs are the conformal mean field theories, with some given field content, that extremize $\Ft$, subject to the constraints \eqref{eq:melonicConstraints}.
+
+Because the universal part of the sphere free energy ($\Ft$) interpolates between the Weyl anomaly in even $d$ and the free energy in odd $d$, this procedure is identical to the mechanisms of $a$- and $F$-extremization in superconformal field theories (SCFTs) with four supercharges, without the large-$N$ limit\footnote{If the SCFTs are unitary, it can be shown that the extrema are actually maxima.} \cite{Giombi:2014xxa}: %
+we need only swap out the $\phi$s for chiral superfields $\Phi$, and space for superspace.
+The constraints \eqref{eq:melonicConstraints} are then exactly the SUSY-preserving constraints in the IR. A melonic version of such an SCFT can be solved using either the supersymmetry or the melonicity; indeed, the two procedures are identical in the SUSY-preserving sector. However, the melonic procedure extends to SUSY-breaking vacua.
+
+The $\Ft$-extremization procedure is proved using the two-particle-irreducible (2PI) effective action \cite{Benedetti:2018goh}, or, equivalently, using the Schwinger-Dyson equations. In this paper, we give both proofs. The effective action approach is more enlightening, and we focus on it: in particular, $\Ft(\{\Delta_\phi\})$ \textit{is} the 2PI effective action evaluated with the conformal ansatz on the sphere. At its extremum, this function coincides with the universal part of the CFT sphere free energy, which is the usual quantity $\Ft_\mathrm{CFT}=\sin(\pi d/2)\log Z_{S^d}$ \cite{Giombi:2014xxa,Fei:2015oha}. %
+
+The proof reduces to two components. The first is straightforward: since the full quantum solution functionally extremizes the 2PI effective action, the non-perturbative conformal scaling dimensions must also extremize $\Ft$. The second component is then demonstrating that in the conformal limit the running coupling constants become Lagrange multipliers implementing the constraints \eqref{eq:melonicConstraints}.
+There are no further contributions, so the effective action becomes simply the sum of the sphere free energies of generalized free fields, with a constraint on their scaling dimensions, which must vanish at the physical point.
+This gives a concrete understanding of why the $\Ft$-extremization procedure works. 
+Crucially, however, the proof that the interaction contributes only linear constraints on the IR scaling dimensions rests on the particular properties of the melonic limit; except for the supersymmetric melonic case mentioned above, this structure will not persist to subleading orders in $N$.
+
+
+We begin in \cref{sec:MelonicFTs} with the definition of the melonic field theories.
+In \cref{sec:FthmsFmax} we review the role of the universal part of the sphere free energy in QFT, generalized free fields, and the various maximization procedures appearing in supersymmetric quantum field theories.
+We give a careful explanation of our claim of $\Ft$-extremization in \cref{sec:fundamentalClaim}, and illustrate it with a simple example.
+Our claim is proved in \cref{sec:FtMaxFrom2PI}, using the 2PI effective action (\cref{app:diagrammaticProof} contains an alternative Feynman-diagrammatic proof using the Schwinger-Dyson equations).
+In the remainder of the paper, we explore the IR structure of these melonic CFTs as a function of $d$.
+Much of this structure can be understood by comparison with the more familiar critical vector models, which we examine from an $\Ft$-extremization point of view in \cref{sec:vectorModels}; in \cref{sec:melonicModels}, we consider as examples three melonic CFTs, one of which is an SCFT, and outline the similarities.
+We conclude with an outlook in \cref{sec:Discussion}. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+\newcommand{\fr}{\mathfrak{r}}
+\newcommand{\nrows}[1]{r(#1)}
+
+
+
+
+
+
+
+
+
+
+
+
+

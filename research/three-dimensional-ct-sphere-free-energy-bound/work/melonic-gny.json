@@ -1,0 +1,15 @@
+{
+  "certified": true,
+  "scope": "Leading replica-diagonal melonic GNY saddle, all positive M/N",
+  "parameter": "u = Delta_psi - 1, closed interval [0, 1/4]",
+  "interval_cells": 512,
+  "interval_decimal_precision": 50,
+  "chi_upper_bound": "9/4",
+  "largest_enclosed_chi_upper": "2.005861424787",
+  "largest_cell_index": 0,
+  "endpoint_sphere_lower": "0.149500531837",
+  "uniform_gap_per_dirac_lower": "0.005934658432",
+  "proven_uniform_gap_per_dirac": "59/10000",
+  "finite_rank_remainder_certified": false,
+  "mpmath_version": "1.4.1"
+}

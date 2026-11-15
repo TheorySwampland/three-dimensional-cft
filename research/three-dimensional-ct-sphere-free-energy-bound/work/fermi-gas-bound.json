@@ -1,0 +1,26 @@
+{
+  "certified": true,
+  "interval_decimal_precision": 50,
+  "kernel_interval": [
+    1,
+    4
+  ],
+  "kernel_box_count": 3000,
+  "kernel_box_width": "1/1000",
+  "kernel_weakest_box": [
+    "2415/1000",
+    "2416/1000"
+  ],
+  "kernel_margin_lower_bound": "0.045016153769",
+  "alpha_upper_bound": "207/1000",
+  "low_rank_gap_lower_bound": {
+    "1": "0.157790305607",
+    "2": "0.594727791774",
+    "3": "1.023130386049",
+    "4": "1.325215052776",
+    "5": "1.436443270817",
+    "6": "1.315993045652",
+    "7": "0.935693500315"
+  },
+  "display_rule": "Every displayed lower bound is rounded down to 12 decimal places."
+}
