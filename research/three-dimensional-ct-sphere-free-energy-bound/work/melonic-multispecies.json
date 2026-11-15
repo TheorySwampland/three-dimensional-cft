@@ -1,0 +1,22 @@
+{
+  "constant_certified": true,
+  "analytic_theorem": "Positive cubic melonic Yukawa networks, leading conformal saddle",
+  "rigorous_gap_per_dirac_lower": "0.021886422144",
+  "proven_rational_gap_per_dirac": "21/1000",
+  "finite_rank_remainder_certified": false,
+  "asymmetric_kernel_diagnostic": {
+    "dimensions_eta_x_y": [
+      "3/5",
+      "11/10",
+      "13/10"
+    ],
+    "fermion_to_scalar_ratios": [
+      "0.375",
+      "0.154919610234236988268520220105"
+    ],
+    "stress_ward_root_error": "9.33452e-61",
+    "stress_per_scalar_in_free_scalar_units": "1.63293183848746718155374189391",
+    "additive_identity_error": "1.55575e-61"
+  },
+  "mpmath_version": "1.4.1"
+}

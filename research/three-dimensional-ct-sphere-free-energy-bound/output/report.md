@@ -1,6 +1,6 @@
 # Stress tensor and sphere free energy bound
 
-Research status, 2026-11-15: **active and unresolved**. The latest continuation proves the target for all standard ADHM ranks and flavors, extends it to quivers with an adjoint at every node and full-rank remaining matter weights, and supplies a global sphere comparison for ordinary \(\mathcal N=2\) SQCD and specified rooted quivers. A new matched stress calculation also proves a positive leading gap throughout a nonsupersymmetric melonic Yukawa saddle family, with its finite-rank and disorder qualifications retained. Earlier all-rank balanced-tail and positive-quiver results remain available. Neither a universal proof nor an admissible counterexample has been obtained. The new derivations below await independent review; no claim of literature novelty is made.
+Research status, 2026-11-15: **active and unresolved**. The latest continuation proves a positive leading gap for arbitrary finite positive cubic melonic Yukawa networks, extends ordinary \(\mathcal N=2\) SQCD to every finite rank with \(n\geq37N/20\), and proves the target for quivers admitting a balanced fractional edge reference, including every regular graph with common rank and a fundamental at every node. An independent finite-coupling matching fixes the complete pillow contribution to the next critical-vector stress coefficient; the tetrahedron and full prism combination remain unresolved. Two new normalization-sensitive approaches give a finite-cutoff Gaussian comparison and a crossover derivative identity, with their continuum and global gaps stated below. Earlier all-rank balanced-tail, ADHM, and positive-quiver results remain available. Neither a universal proof nor an admissible counterexample has been obtained. The new derivations retain their review and physical-scope qualifications; no claim of literature novelty is made.
 
 ## Target
 
@@ -137,6 +137,21 @@ The new mechanism writes the matrix integral with a positive pair energy \(E\). 
 
 The proof extends to product-unitary quivers with at least one adjoint at every node, whenever the remaining integer matter weights span the full Cartan space. A connected bifundamental quiver needs only one fundamental anchor. Keeping the other determinants in the auxiliary reference integral, an integer charge basis bounds its absolute normalization; the same node certificates then supply a positive gap. This is a bound on the coupled theory, not an assumption that its observables add.
 
+## Graph reference comparison
+
+The [graph comparison](../work/good-quiver-comparison.md) extends the interaction argument to loop-free \(\mathcal N=4\) quivers with full gauge group \(\prod_iU(N_i)\), integer bifundamental multiplicities \(e_{ij}\), at least one fundamental hypermultiplet at each node, and no Chern–Simons or BF coupling. A sufficient condition is a symmetric real allocation
+
+\[
+\boxed{0\leq f_{ij}\leq e_{ij},\qquad
+\sum_j f_{ij}N_j=2N_i.}
+\]
+
+The matrix \(2I-f\) is positive semidefinite and annihilates the rank vector. Fractional determinant powers define only an auxiliary positive reference integral; the theorem concerns the original integer-matter CFT. The reference retains the full Weyl normalization and the growing part of the vector determinant. Its sphere bound and a Fourier comparison of the actual stress insertion reduce the gap to a sum of the established positive ADHM bounds. Leftover edges and added conventional hypermultiplets each improve the estimate.
+
+This proves the target at all ranks for affine ADE graphs with ranks proportional to their positive null vector, and for every regular graph of degree at least two with common rank, subject to the stated fundamental condition. In the latter case \(f_{ij}=2e_{ij}/k\) is explicit. For a general rank assignment, feasibility is a finite linear problem with edge capacities \(e_{ij}N_iN_j\) and vertex demands \(2N_i^2\). An [independent positive-kernel argument](../work/quiver-reference.md) gives the same sphere reference for equal-rank cycles.
+
+For every good quiver with a fundamental anchor in each connected component, the note also proves positivity and convergence of the stripped-root reference through an exact graph identity. This does not by itself prove the target: zero-framing nodes, finite-Cartan boundary costs, and graphs without a feasible balanced reference remain explicit gaps. The usual localization/SCFT interpretation and full global normalization remain hypotheses.
+
 ## Diagonal S-fold family
 
 The diagonal \(T[SU(2)]\) S-fold theory and its specified \(\text{``PSU(2)''}\) global quotient satisfy the target for every integer \(|k|\geq3\), within the source's SCFT and localization framework. The calculation retains the anomaly-canceling topological factor at odd levels. It reduces the axial Hessian to a one-dimensional Fresnel integral, rotates to a positive-weight representation, and proves a uniform insertion bound giving \(C_T<21/\pi^4\).
@@ -185,6 +200,49 @@ A formal four-dimensional Euler term changes \(F\) without changing the graviton
 Under that explicit saddle hypothesis, the allowed coefficient implies \(F/C_T\geq4\pi^4/27>k_s\). Additional leading phases could evade the hypothesis, so this is a conditional completion obstruction, not a theorem about all holographic CFTs. The [same note](../work/generalized-global-structure.md) gives the exact normalization, a separate compact-hyperbolic entropy test, and the limitations of an unrestricted entropy-surface argument.
 
 The [Einstein–Weyl continuation](../work/einstein-weyl-normalization.md) reduces a seemingly different higher-curvature proposal exactly to this Euler-weight problem on Einstein fillings. Pure Weyl-squared gravity can formally raise \(C_T\) at fixed sphere action, but its extra spin-two mode obstructs untruncated unitarity. A proposed boundary truncation retains the thermal-normalization issue. Keeping the compensating Euler term in the cited source's actual action instead restores \(F/C_T=\pi^4/6\).
+
+## Gaussian sphere comparison
+
+The [Gaussian comparison](../work/normalization-comparison.md) gives a scalar-sharp nonperturbative inequality at finite spherical-mode cutoff. Let \(q\) parametrize the Berger metric and set
+
+\[
+\mathcal G[F]=F(1)+\eta F''(1),\qquad
+\eta=\frac{3k_s}{\pi^4}=0.206880202068\ldots.
+\]
+
+At a conformal fixed point, the physical relation \(F''(1)=-\pi^4C_T/3\) makes \(\mathcal G[F]=D\). For a nonnegative even convex homogeneous interaction \(V\) of degree \(p\), the actual Berger eigenvalues and the strong Gaussian B theorem instead yield an exact finite-cutoff comparison with the free Gaussian measure:
+
+\[
+\Delta\mathcal G
+=D_{\rm KL}(\mu\Vert\gamma)
++\left[1-\frac{\eta(p+2)}4\right]\mathbb E_\mu V
++\eta s'^T\nabla^2\Phi\,s'
++\eta\sum_iw_i\Phi_i.
+\]
+
+Here \(\nabla^2\Phi\succeq0\), \(\Phi_i\geq0\), and \(w_i\geq0\). For sextic interactions the coefficient of \(\mathbb E V\) is \(1-2\eta>0\), and equality holds at the free scalar. The identity controls the absolute partition ratio as well as its metric curvature, at arbitrary coupling and component count within these cutoff assumptions.
+
+This is not yet a continuum CFT theorem. The critical Wick counterterms for \(\phi^6\) destroy convexity, and local vacuum and curvature subtractions survive \(\mathcal G\). A positive cutoff relative entropy need not have a positive finite part after those subtractions. The note calculates both obstructions explicitly. A useful continuation must preserve a comparison through critical renormalization rather than simply discard the divergent terms.
+
+## Crossover curvature
+
+The [crossover calculation](../work/crossover-curvature.md) combines canonical sphere conformal perturbation theory with stress multiplet recombination. For a local CFT admitting a perturbative shadow-field crossover with scalar dimension \(\Delta\), cubic beta coefficient \(\beta_3>0\), and a single relevant interacting stress tensor, let \(\mathscr F(\epsilon)\) be the coupled sphere value minus the specified auxiliary Gaussian factor, so \(\mathscr F(0)=F\). Let \(\gamma_T(\epsilon)\) be the anomalous dimension of the continued stress primary. The normalization and beta coefficient cancel in
+
+\[
+\boxed{C_T=
+\frac{6\Delta(3-\Delta)}{5\pi^4}
+\frac{-\mathscr F''(0)}{\gamma_T'(0)}.}
+\]
+
+Thus, for this crossover class, the target is equivalent to
+
+\[
+\mathscr F(0)\gamma_T'(0)
+\geq\frac{6k_s\Delta(3-\Delta)}{5\pi^4}
+[-\mathscr F''(0)].
+\]
+
+The known local maximum of \(\mathscr F\) supplies the curvature sign, but no estimate relating it to the absolute endpoint value. A global bound on the normalized crossover curve remains necessary, and not every admissible CFT is known to possess such a crossover. The nonlocal intermediate theories are auxiliary and do not furnish counterexamples to the stated local-CFT target.
 
 ## Proof obstruction
 
@@ -312,6 +370,16 @@ The [ordinary SQCD continuation](../work/ordinary-sqcd-bound.md) closes the stan
 
 A center-of-mass Ward identity proves strict concavity of the entire convergent trial-R functional. Endpoint derivative bounds locate its unique physical maximum in \(1/2<a_*<3/4\), without assuming a global F-max comparison. A scaled determinant inequality then produces the needed rank-squared sphere gain. Exact rational certificates also cover \(n=2N-1\) for \(N\geq12\), and a matched Aharony branch with monopole-singlet charge in \([1/2,3/2]\), retaining its mesons and singlets. Branch selection and the remaining intermediate flavors are still open.
 
+The [convergence-preserving extension](../work/sqcd-convergence-continuation.md) now proves
+
+\[
+\boxed{F\geq6.803116447596\ldots\,C_T,
+\qquad F-k_sC_T>0.016784N^2,
+\qquad n\geq37N/20.}
+\]
+
+The result covers every finite rank. A fractional Vandermonde comparison retains the original matrix-integral convergence below \(n=2N\), while a fully normalized Selberg estimate supplies the sphere bound. Exact rational Bernstein certificates prove the required hyperbolic inequality and the improved charge-endpoint estimate. Ward identities locate the maximum strictly above the monopole unitarity wall and below \(a=3/4\), so the standard mesons and monopoles do not require accidental-field corrections in this range. The earlier stronger coefficient remains available for \(n\geq2N\); the lower flavor range outside the already matched magnetic branches remains open.
+
 For [rooted gauge trees](../work/rooted-quiver-concavity.md) with fundamentals only at the root, cut-subtree translations isolate every independent edge charge. They prove joint concavity and transfer the same coefficient to unequal physical charges when the charge-\(1/2\) tree meets the elimination condition. This extension assumes the raw stationary SCFT branch, no unaccounted accidental sector, and allowed trial flavor-R directions. Pointwise convexity of the determinant potential would be false; the collective Ward identities supply the comparison.
 
 ## Scalar precision
@@ -368,7 +436,18 @@ The subsequent [Ward calculation](../work/stress-ward-matching.md) determines th
 
 The [flat critical-saddle calculation](../work/stress-response-continuation.md) evaluates the scalar-coincidence spectral Hessian exactly and removes the residual matched saddle from its nonlocal response in the stated order of limits. Local seagulls remain explicitly retained. The subsequent [continuum auxiliary calculation](../work/stress-spectral-auxiliary.md) evaluates the three direct-response pieces in one meromorphic prescription: their poles cancel analytically, and a wavefunction term fixed by the self-energy restores the known leading stress Hessian numerically, \(0.0008795246415\) versus \(5/(576\pi^2)=0.0008795241636\ldots\).
 
-Its spectral derivative is approximately \(-0.00542283Q^3\) at \(Q=\mu\) in that prescription. Because the same parameter also moves a regulator pole, matching this derivative to the pillow trace identity still requires an independent ultraviolet parameter or a finite trace-residue correction. The [two-parameter Bessel master](../work/stress-bessel-master.md) supplies an explicit route to that comparison. Neither the full pillow term nor the complete \(c_2\) is claimed.
+Its spectral derivative is approximately \(-0.00542283Q^3\) at \(Q=\mu\). The new [finite-coupling spectral matching](../work/stress-spectral-matching.md) resolves the prior prescription ambiguity independently: the self-energy, momentum-norm tail, and coordinate-space crossed tail have separately controlled Mellin coefficients, their poles cancel, and the finite wavefunction term removes the crossover scale. The result agrees with the meromorphic local-\(L\) prescription without fitting the known leading stress coefficient. The [trace-residue account](../work/stress-trace-residue.md) retains why strict separated kernels alone would miss this finite correction.
+
+This supplies the complete matched pillow contribution,
+
+\[
+c_{2,{\rm a}}=c_{2,{\rm a,norm}}+c_{2,{\rm a,residual}}
+\approx0.01416077+0.3224131=0.3365739.
+\]
+
+The numerical derivative and integral estimates have no certified upper enclosure. The full \(c_2\) still requires the tetrahedron and complete prism combination; this isolated positive value is neither a total coefficient nor an upper bound on it.
+
+The [tetrahedron response reduction](../work/stress-tetrahedron-response.md) expresses the strict critical-kernel completion through the known scalar self-energy, first metric vertices, logarithmic trace insertions, and two remaining first-vertex graph contractions. All explicit second auxiliary metric vertices cancel. Two logarithmic subintegrals are evaluated in specified meromorphic prescriptions, including the finite conversion between their momentum and position normalizations. Direct functional differentiation and the strict separated-kernel completion nevertheless give scalar-gradient coefficients differing by a factor of two. Their finite-regulator identity is exact, so a distributional or subgraph residue must reconcile the continuum reductions. The note isolates that matching condition; it does not discard the nominally vanishing linear term or infer a total sign from the finite negative norm.
 
 The [direct massless Ward evaluation](../work/stress-ward-mass-evaluation.md) also estimates the earlier [mass-slope integral](../work/stress-ward-mass.md), giving evidence for a linear coefficient near \(-0.012\). It does not fit positive-mass data, but its mesh and subtraction dependence have no certified error bound. This diagnostic does not turn the old interacting grid output into physical \(c_2\) data.
 
@@ -376,14 +455,25 @@ The [direct massless Ward evaluation](../work/stress-ward-mass-evaluation.md) al
 
 A new nonsupersymmetric calculation tests the flavor-disordered cubic Gross–Neveu–Yukawa saddle of [Prakash, arXiv:2207.13983v2](https://arxiv.org/abs/2207.13983v2), with \(M\) real scalars, \(N\) Dirac fermions, and fixed \(\lambda=M/N>0\). The [complete derivation](../work/melonic-candidate.md) obtains the physical spin-two residue of its three-component ladder, retaining both fermion orientations and the scalar projector. It produces an elementary closed expression for the leading total \(C_T\), rather than estimating stress data from the sphere determinant alone.
 
-Write the replica-diagonal saddle observables as \(\overline F=N\mathcal F(\lambda)+o(N)\), \(\overline C_T=NC_{T,s}\mathcal C(\lambda)+o(N)\). The new result is
+The [multispecies continuation](../work/melonic-multispecies.md) extends the result to every finite network of positive cubic melonic vertices \(\sigma_a\bar\psi_i\psi_j+\mathrm{h.c.}\), with arbitrary fixed positive scalar and Dirac multiplicity ratios. At the stated symmetry-preserving replica-diagonal saddle, the full matrix ladder gives the additive total-stress identity
 
 \[
-\boxed{\mathcal F(\lambda)-F_s\mathcal C(\lambda)>\frac{59}{10000}
-\qquad(0<\lambda<\infty).}
+\frac{C_T^{(0)}}{C_{T,s}}
+=\sum_aM_aT_b(\eta_a)+\sum_iN_iT_f(x_i),
+\qquad 0\leq T_b\leq1,\quad0\leq T_f\leq2.
 \]
 
-The sphere extremization gives \(\mathcal F\geq\lambda F_s+D(5/4)\), while a [closed-interval certificate](../work/melonic-gny.json) gives \(\mathcal C-\lambda<9/4\). An elementary tangent-chord integral bounds \(D(5/4)\) from below, so no numerical sphere quadrature enters the sign. At the initially promising scalar-dominated endpoint, the exact stress remainder is
+The [constituent inequalities](../work/melonic-constituent-bound.md) are analytic on the full unitary dimension intervals. A positive allocation of the sphere functional over interaction vertices then compares each vertex with a free-scalar boundary trial point. The [mixed-vertex proof](../work/melonic-mixed-saddle.md) establishes the needed global maximum without assuming global concavity of the scalar determinant. Together these give
+
+\[
+\boxed{F^{(0)}-k_sC_T^{(0)}
+\geq[D(5/4)-2F_s]N_{\rm tot}
+>\frac{21}{1000}N_{\rm tot}>0,}
+\]
+
+where \(N_{\rm tot}\) counts Dirac fields. The exact first coefficient is \(0.0243044579179221\ldots\); an elementary chord estimate proves the weaker rational margin without sphere quadrature. The full matrix stress projector and vertex marginality constraints are essential: \(T_b,T_f\) are terms in the local interacting response, not separate stress tensors assigned to nonlocal Gaussian fields.
+
+The earlier one-species model is included and has a stronger bound than its original [interval certificate](../work/melonic-gny.json). Write its leading observables as \(\overline F=N\mathcal F(\lambda)+o(N)\), \(\overline C_T=NC_{T,s}\mathcal C(\lambda)+o(N)\). At the initially promising scalar-dominated endpoint, the exact stress remainder remains
 
 \[
 \mathcal C(\lambda)-\lambda\longrightarrow
@@ -392,7 +482,7 @@ The sphere extremization gives \(\mathcal F\geq\lambda F_s+D(5/4)\), while a [cl
 
 well below the violating threshold \(D(5/4)/F_s=2.38090549709855\ldots\).
 
-This is a theorem about the stated leading replica-diagonal melonic saddle. The disorder average itself is not a standalone theory in the target class. The existence and dominance of this saddle, a conformal finite-sample completion, and finite-rank remainders remain separate conditions. The result excludes this controlled leading branch as a violating mechanism; it does not assert the universal bound for every finite random sample.
+This is a theorem about the stated leading replica-diagonal melonic saddles with positive active weights and a common sphere/metric prescription. The disorder average itself is not a standalone theory in the target class. Saddle existence and dominance, a conformal finite-sample completion, and finite-rank remainders remain separate conditions. The result excludes these controlled leading branches as violating mechanisms; it does not assert the universal bound for every finite random sample or for other leading interactions.
 
 ## Collider-weighted comparison
 
@@ -467,11 +557,11 @@ The central obstacle is a universal relation between an absolute sphere function
 
 The next useful calculations are:
 
-1. Seek a new geometry or normalization-sensitive principle that can saturate on the free scalar. The sharp cap bridge and optimization within the semicircle family are excluded. Weak round-disk SSA cells cancel \(F\), while separated nondegenerate topology changes have positive scalar slack. Null or more singular sewing constructions require additional control.
-2. Complete the next singlet stress calculation: match the evaluated auxiliary spectral derivative using independent spectral and ultraviolet parameters, then combine the remaining tetrahedron/prism terms. The direct response now has analytic pole cancellation and a restored leading-stress check; its derivative still has a finite prescription issue. The bootstrap mixing moments remain an alternative. A finite-order result would still need remainder control for a specified rank.
+1. Seek a normalization-sensitive principle that survives critical renormalization. The new scalar-sharp Gaussian comparison has an exact positive cutoff decomposition, but Wick and local curvature counterterms obstruct a direct continuum limit. The crossover identity supplies a separate exact derivative bridge, but needs a global estimate relating those derivatives to its absolute endpoint value. The earlier sharp cap and semicircle-family bridges are excluded; null or more singular sewing constructions still require additional control.
+2. Complete the next singlet stress calculation by combining the remaining tetrahedron and prism terms. The independent finite-coupling spectral matching now fixes the pillow prescription and its numerical contribution. The tetrahedron reduction removes explicit second metric vertices but retains first-vertex contractions and a distributional matching gap. The bootstrap mixing moments remain an alternative. A finite-order result would still need remainder control for a specified rank.
 3. Revisit the intrinsic \(PSU(2)_{-10}\) construction only with new physical input: its conformal potential, the one-adjoint-puncture spectrum, or a duality identifying the residual spin theory. Category matching alone has not supplied those data.
-4. Focus the gauge route on theories outside the elimination, balanced-tail and ADHM-core classes, the remaining ordinary-SQCD flavor/branch range, or a justified complex-measure candidate. The new charge-concavity and interaction-energy arguments give two useful absolute-normalization mechanisms to extend. Pointed modular factorization is now constructive under actual local defect/gauging data; the degenerate intrinsic candidate still lacks those dynamical identifications. For a holographic Euler-shift proposal, supply the additional leading thermal phases required for a consistent canonical trace.
-5. Develop a mechanism for the stronger free-reference inequality beyond its tested subclasses, or identify a controlled violating family. The critical-vector and Gross–Neveu collider tests and the complementary Gaussian interpolation are positive. The new cubic Yukawa stress residue also controls the original bound throughout its leading melonic flavor branch. A broader melonic comparison would need additional kernels and physical-saddle control; finite-rank remainders and admissibility are still essential.
+4. Focus the gauge route on theories outside the elimination, balanced-tail, ADHM-core and balanced fractional-reference classes, ordinary SQCD below \(37N/20\) outside the matched branches, or a justified complex-measure candidate. The graph reference is positive and convergent for all good anchored quivers, but its current lower bound can lose too much absolute normalization. Pointed modular factorization is constructive under actual local defect/gauging data; the degenerate intrinsic candidate still lacks those dynamical identifications. For a holographic Euler-shift proposal, supply the additional leading thermal phases required for a consistent canonical trace.
+5. Develop a mechanism for the stronger free-reference inequality beyond its tested subclasses, or identify a controlled violating family. The critical-vector and Gross–Neveu collider tests and the complementary Gaussian interpolation are positive. Arbitrary finite positive cubic Yukawa networks now have an analytic leading bound for the original target; other leading interactions, finite-rank remainders, and physical admissibility remain separate research directions.
 
 The research goal remains active and incomplete. On a later continuation, read `ENTRY.md` in full and continue from the explicit gaps above. Settling a subclass or documenting an obstruction does not complete the universal quantifier in the target.
 
@@ -508,6 +598,10 @@ uv run research/three-dimensional-ct-sphere-free-energy-bound/work/polya-finite-
 uv run research/three-dimensional-ct-sphere-free-energy-bound/work/ordinary-sqcd-bound.py
 uv run research/three-dimensional-ct-sphere-free-energy-bound/work/fermi-gas-bound.py
 uv run research/three-dimensional-ct-sphere-free-energy-bound/work/melonic-gny.py
+uv run research/three-dimensional-ct-sphere-free-energy-bound/work/melonic-multispecies.py
+uv run research/three-dimensional-ct-sphere-free-energy-bound/work/sqcd-convergence-continuation.py
+uv run --with sympy --with mpmath research/three-dimensional-ct-sphere-free-energy-bound/work/stress-spectral-matching.py
+uv run --with numpy --with scipy research/three-dimensional-ct-sphere-free-energy-bound/work/stress-tetrahedron-first-vertex.py --orders 32,64,96
 uv run --with numpy --with scipy research/three-dimensional-ct-sphere-free-energy-bound/work/stress-spectral-auxiliary.py --combined --cutoff 64 --nx 512 --nt 128 --nv 80 --nu 40 --step .0005
 uv run --with numpy --with scipy research/three-dimensional-ct-sphere-free-energy-bound/work/stress-ward-mass-evaluation.py --meshes 32,48,64,96,128
 ```
