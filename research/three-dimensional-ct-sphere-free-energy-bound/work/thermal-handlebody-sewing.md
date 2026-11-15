@@ -215,3 +215,51 @@ uv run research/three-dimensional-ct-sphere-free-energy-bound/work/thermal-handl
 This family supplies an explicit absolute positive-genus amplitude controlled by the ordinary radial spectrum, together with its exact free-scalar value. It does not require fractional powers of the metric fidelity kernel, analytic replica continuation, or an unrenormalized round-torus seam.
 
 The remaining target-specific step is a finite comparison between \(F(S^3_{\rm round})\) and \(F[g_{a,b}]\), with enough control of the accompanying thermal traces and overlap to be sharp for the free scalar. The \(TT\) Hessian fixes only the infinitesimal round response; no sign or integral bound for that finite metric change is supplied by (4). Thus the construction advances the normalization-sensitive sewing route without proving the universal sphere inequality.
+
+## Toric conformal reduction
+
+A further calculation isolates the conformal difference from the round sphere. Away from the shrinking circles, write a general toric metric as
+
+\[
+ds^2=d\chi^2+A(\chi)^2d\phi^2+B(\chi)^2d\psi^2.
+\]
+
+Divide by the Weyl factor \(AB\), and set
+
+\[
+dr=\frac{d\chi}{\sqrt{AB}},\qquad
+u=\frac12\log(A/B).
+\]
+
+The conformal representative becomes
+
+\[
+d\widehat s^2=dr^2+e^{2u(r)}d\phi^2+e^{-2u(r)}d\psi^2.
+\tag{15}
+\]
+
+Put \(v=u'\). Its orthonormal Ricci components are \((-2v^2,-v',v')\), and the scalar curvature is \(-2v^2\). The Cotton tensor vanishes precisely when
+
+\[
+\boxed{u'''=2(u')^3,\qquad (v')^2-v^4=\text{constant}.}
+\tag{16}
+\]
+
+For the round metric \(A=\cos\chi\), \(B=\sin\chi\), the constant is \(-1/4\). For each equal-radius thermal cap \(A=\sin\theta\), \(B=1\), it is \(+1/4\). At the cross interface, \(v=0\), while \(v'\) jumps from \(-1/2\) to \(+1/2\) in the common orientation. Thus each cap is locally conformally flat, and the plumbing's nonconformality is concentrated in a Cotton jump at the interface. The Weyl representative (15) is used only away from the circle axes; it is not a globally smooth replacement at their degeneration.
+
+This gives a specific alternative to comparing arbitrary metric functionals: organize a controlled interface deformation by the Cotton jump and track its finite generating functional. No inequality for that interface response has been derived.
+
+## Continuation checkpoint
+
+The comparison exploration was stopped at Owner's requested compute cutoff. No numerical process remains live, and no new round-sphere inequality was established. Aspect-ratio variation alone does not provide a vacuum-normalized endpoint: \(\beta\beta'=4\pi^2\), so both thermal traces cannot simultaneously be sent to their low-temperature vacuum limits. Every finite aspect ratio also retains the totally geodesic torus, hence remains outside the round conformal class.
+
+An exploratory evaluation of the existing gamma-function sum at square cutoff \(M=512\) gave the following additional values; neither their anisotropic tails nor a limiting expansion were certified:
+
+| \(b/a\) | Overlap cost \(L_M\), approximately | \(F_s[g_{a,b}]\), approximately |
+| --- | --- | --- |
+| \(1/4\) | 0.13240 | −0.39054 |
+| \(1/8\) | 0.30954 | −1.70324 |
+| \(1/16\) | 0.68480 | −7.20282 |
+| \(1/32\) | 1.46231 | −29.83857 |
+
+These observations suggest testing a finite limit of \((b/a)L(a/b)\), but no interchange of the anisotropic lattice sum with that limit has been justified. The next calculation can either establish such a limit with uniform gamma-ratio bounds, or specify a smooth interface interpolation using (15)–(16), retaining its full stress one-point response and its scalar benchmark. Neither a monotonicity theorem for that finite interpolation nor an analytic optimization of the aspect ratio has been obtained. The exact convergent scalar amplitude (11) remains the available absolute starting datum.
