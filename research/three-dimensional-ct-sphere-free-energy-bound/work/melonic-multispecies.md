@@ -341,3 +341,5 @@ uv run research/three-dimensional-ct-sphere-free-energy-bound/work/melonic-multi
 ```
 
 The new theorem needs no scan over the continuous dimension domain or over interaction graphs. Its proof remains conditional on the conformal melonic framework, common metric/source normalization, positive active weights, and stable saddle. It supplies no finite-rank remainder, no automatic infrared completion for a random coupling sample, and no universal proof for all local three-dimensional CFTs.
+
+The subsequent [scalar network theorem](melonic-scalar-network.md) covers positive scalar-cubic auxiliary vertices and combines them with the present Yukawa vertices. It tracks the raw scalar response and the marginality-dependent response shifts separately, so mixed networks inherit a leading gap without assigning the Yukawa-only shift to an entire scalar sector. The same finite-rank and physical-completion qualifications remain.

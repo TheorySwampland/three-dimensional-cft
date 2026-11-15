@@ -119,7 +119,7 @@ Here \(V\) is the round interaction, including its coupling, and \(\gamma\) is t
 The Gaussian strong B-theorem of [Cordero-Erausquin–Fradelizi–Maurey, JFA 214 (2004), theorem 1](https://perso.math.u-pem.fr/fradelizi.matthieu/pdf/Bconjecture.pdf) states that, for a centrally symmetric convex set \(K\), its Gaussian measure after independent coordinate dilations is log-concave in the logarithmic dilation parameters. It implies the functional form needed here:
 
 \[
-\boxed{\nabla_{\boldsymbol s}^{,2}\Phi_\Lambda\succeq0.}
+\boxed{\nabla_{\boldsymbol s}^{2}\Phi_\Lambda\succeq0.}
 \tag{9}
 \]
 
@@ -291,3 +291,5 @@ For example, the two relevant geometric power divergences do not drop out of \(\
 and both coefficients are positive. Their counterterm coefficients need not be. Field-dependent critical counterterms such as (18) are a further issue: they change the probability measure and invalidate (9)–(11), so they cannot be accounted for by \(\mathcal C_\Lambda\) alone.
 
 The concrete next target is therefore a renormalization-stable extension of the functional B comparison to the required Wick-ordered critical potential, with the fixed local vacuum and curvature subtractions retained. Such a result would give a normalization-sensitive inequality with exact scalar saturation and an explicit stress-response coefficient. Equation (16) supplies a nonperturbative positive starting point; equations (18)–(23) specify the physical terms that a successful extension must control. No positivity is assigned to a subtracted KL finite part on its own, and no universal CFT conclusion is obtained here.
+
+The subsequent [continuum repair analysis](renormalized-comparison.md) rules out a direct Wick-ordered B-convexity statement, an uncorrected covariance optimization, and positivity of the usual counterterm-filtered Berger gap. It identifies the missing optimization susceptibility explicitly and gives a continuum massive-scalar counterexample to the proposed RG interpolant. A successful extension must therefore change or strengthen those proof steps; it cannot simply retain their original signs after subtraction.

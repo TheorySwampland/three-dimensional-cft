@@ -370,9 +370,9 @@ Finding such a reference is a finite linear feasibility problem. Set \(w_{ij}=f_
 
 ## Remaining obstruction
 
-The reference formulas preserve the graph, the growing vector factor, the full Weyl normalization, and the absolute sphere amplitude. They isolate two concrete missing steps for the general good-quiver problem.
+The reference formulas preserve the graph, the growing vector factor, the full Weyl normalization, and the absolute sphere amplitude. The subsequent [graph-energy continuation](quiver-stress-energy.md) improves this stage: it supplies an exact stress identity for every good anchored graph and a broader all-rank collective-pinning theorem. The remaining normalization problem is therefore narrower than the limits of the original transfer argument below.
 
 * For finite-type graphs with \(C\succ0\), or affine graphs with a non-null rank vector, the same stress comparison holds, but the reference lower bound need not make (15) positive. The boundary quantity \(\boldsymbol N^TC\boldsymbol N\) and zero-excess nodes retain information absent from the simple affine comparison. The coarse pinned-graph bound (11) ensures convergence but can lose too much finite normalization to certify the target.
-* When the actual \(C\) is indefinite and no balanced fractional reference satisfying (17) is available, (12) fails as a graph-matrix inequality. The reference action is still nonnegative by (10). A useful continuation may retain some of that additional positive graph energy instead of attempting to absorb every bifundamental insertion into the root pair energy alone.
+* When the actual \(C\) is indefinite and no balanced fractional reference satisfying (17) is available, (12) fails as a graph-matrix inequality. The continuation retains the positive graph energy from (10) and removes this restriction from the stress bound itself. For quivers outside its collective-pinning theorem, the remaining task is an absolute reference estimate, potentially supplemented by that retained positive term.
 
 These limitations do not affect (16) or (18). The physical interpretation continues to require the usual local unitary infrared SCFT, its physical \(\mathcal N=4\) R symmetry, all decoupled factors, and the specified full product-unitary global form. The universal CFT proposition remains unresolved.

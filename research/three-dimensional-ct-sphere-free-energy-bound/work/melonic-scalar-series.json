@@ -1,0 +1,13 @@
+{
+  "certified": true,
+  "statement": "E(3/2-t) has strictly positive t derivative on the closed interval [0,1]",
+  "series_order": 40,
+  "interval_cells_in_t_squared": 512,
+  "interval_decimal_precision": 100,
+  "derivative_lower_bound": "0.080999762117",
+  "weakest_cell_index": 511,
+  "E_at_dimension_one_lower_bound": "0.058562620408",
+  "proven_vertex_gap_per_weight": "117/2000",
+  "scope": "Leading positive scalar-cubic melonic saddle; no finite-rank remainder",
+  "mpmath_version": "1.4.1"
+}

@@ -1,6 +1,6 @@
 # First vertex reduction of the tetrahedron response
 
-Status, 2026-11-15: the strict critical-kernel expression for \(B_0''+C_0''\) in the tetrahedron completion reduces to scalar self-energy traces and first metric vertices. Its explicit second auxiliary metric vertex cancels. Two logarithmically weighted first-vertex masters are evaluated below: one exactly and one by a rapidly convergent elementary integral. A concrete factor-of-two discrepancy with the direct functional gradient remains when both are reduced using unregulated star–triangle identities. The result retains that matching condition; it is not a physical tetrahedron coefficient or sign bound.
+Status, 2026-11-15: the strict critical-kernel expression for \(B_0''+C_0''\) reduces to scalar self-energy traces and first metric vertices. Its explicit second auxiliary metric vertex cancels. The later [common finite-coupling subtraction](stress-tetrahedron-common-subtraction.md) resolves the apparent factor of two in the scalar functional gradient: the outer \(D_u/G\) profile and the inner-star endpoint must be matched together, giving \(48K/\pi^2\). The strict derivation below is retained. Its full quadratic metric completion and the opposite-edge reference/cross finite parts remain necessary before assigning a physical tetrahedron coefficient or sign bound.
 
 ## Convention
 
@@ -195,7 +195,9 @@ With (3), the direct expression reduces to \(96K/\pi^2\), while the completion r
 
 The finite-regulator completion identity is algebraically exact, so (14)–(15) cannot both be its fully matched continuum gradient. This isolates a specific matching issue: a finite residue from the nominally vanishing \(A_{\rm def}\) linear term, from the star–triangle replacement of a divergent subgraph, or from their common counterterm completion must reconcile the factor of two. The separated identities \(R_0=0\) and \(E_0=E'_0=0\) do not settle that question because regulator-suppressed kernels can multiply logarithmic subgraph poles.
 
-Equation (12) should therefore be used as a first-vertex reduction subject to this explicit matching condition. It does not justify declaring the entire \(A_{\rm def}\) contribution nonpositive merely because its finite \(R'DR'\) part has that sign. The original tetrahedron's finite-coupling metric response must fix the residue before (12) is assigned a physical stress coefficient or used in a bound.
+The subsequent [common finite-coupling calculation](stress-tetrahedron-common-subtraction.md) identifies the missing finite term in the naive replacement \(U_G=(D/G)S_{\rm x}\): it is \(-12K/\pi^2\). Including it changes (14)'s coefficient from \(96\) to \(48\), agreeing with (15). This resolves the scalar-gradient discrepancy without adding an integrated theta functional to the defect sector. The [endpoint-forest record](stress-tetrahedron-residue.md) distinguishes the valid contact-opening analysis from that unsupported functional lift.
+
+Equation (12) remains a first-vertex reduction requiring quadratic metric matching. It does not justify declaring the entire \(A_{\rm def}\) contribution nonpositive merely because its finite \(R'DR'\) part has that sign. In particular, [the mixed opposite-edge reference term](stress-opposite-reference.md) has an explicit nonlocal ultraviolet logarithm from a soft region inside an already expanded metric vertex; a primitive unmarked-graph locality argument does not remove it. The two logarithmic traces below now have explicit [finite-coupling matching shifts](stress-tetrahedron-trace-matching.md), while the remaining sewings still require a common subtraction.
 
 ## Fixed vertex logarithmic norm
 
