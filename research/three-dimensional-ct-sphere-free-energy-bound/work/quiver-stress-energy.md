@@ -289,4 +289,6 @@ The reference therefore has no quadratic restoring term in this traceless direct
 
 This is an obstruction to that normalized pointwise comparison, not to the sphere inequality or to an integrated bound on \(Z_0\). A shifted comparison, a genuinely quartic reference, transfer estimates through unframed nodes, or a lower bound on \(\langle\mathscr G\rangle\) may still succeed. The exact identity (7) preserves the positive information needed for those continuations.
 
+The subsequent [balanced-reference calculation](balanced-reference-normalization.md) proves that the stronger baseline volume bound itself fails for a fully balanced long rank-two chain. The [stress-tilted transfer theorem](quiver-stress-tilt.md) nevertheless proves the physical target for all uniform-rank-two balanced chains and anchored cycles, at every length. It retains the root repulsion and uses a certified positive-operator contraction. Higher-rank balanced graphs remain outside that completion.
+
 The physical interpretation retains the standard compact product-unitary group, its full Weyl measure, the physical \(\mathcal N=4\) R symmetry, and all free or topological factors. Neither a quotient normalization nor a changed sector sum is implicit. The universal CFT proposition remains unresolved.

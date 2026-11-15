@@ -1,0 +1,41 @@
+{
+  "outer_matching_constant": -2.314807289288619,
+  "outer_sector_log_M_Q_coefficient": 0.1752060971466127,
+  "rigorous_residual_strict_coefficient_bound": 0.47805282639171637,
+  "runs": [
+    {
+      "power": 20,
+      "seed": 3,
+      "importance_normalization": 0.9999996213071911,
+      "mixed_endpoint_finite_part_divided_by_pole_residue": 1.9829707735313267,
+      "reference_strict_coefficient": 0.013031379452796126,
+      "one_mixed_endpoint_strict_coefficient": 0.08685714249655584,
+      "both_mixed_outer_matching_shift_at_M_Q": -0.20278417540139448,
+      "matched_outer_known_finite_partial_sum": -0.016038510955486696,
+      "largest_weighted_mixed_sample": 7.670421858597476
+    },
+    {
+      "power": 20,
+      "seed": 5,
+      "importance_normalization": 0.9999994449778034,
+      "mixed_endpoint_finite_part_divided_by_pole_residue": 1.98296533020608,
+      "reference_strict_coefficient": 0.01303020779922569,
+      "one_mixed_endpoint_strict_coefficient": 0.08685690407061285,
+      "both_mixed_outer_matching_shift_at_M_Q": -0.20278417540139448,
+      "matched_outer_known_finite_partial_sum": -0.016040159460943088,
+      "largest_weighted_mixed_sample": 7.6159691293933385
+    },
+    {
+      "power": 20,
+      "seed": 11,
+      "importance_normalization": 0.9999995098658137,
+      "mixed_endpoint_finite_part_divided_by_pole_residue": 1.9829762782820333,
+      "reference_strict_coefficient": 0.013019448913096962,
+      "one_mixed_endpoint_strict_coefficient": 0.08685738361302761,
+      "both_mixed_outer_matching_shift_at_M_Q": -0.20278417540139448,
+      "matched_outer_known_finite_partial_sum": -0.016049959262242286,
+      "largest_weighted_mixed_sample": 7.675189980683925
+    }
+  ],
+  "qualification": "Actual outer-opposite first-pair sector only. Inner-W completion, other metric placements, and common total c2 assembly remain. Scramble variation is not an interval certificate."
+}

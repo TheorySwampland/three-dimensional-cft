@@ -1,0 +1,40 @@
+{
+  "certified": true,
+  "interval_decimal_precision": 50,
+  "alpha_upper": "207/1000",
+  "pi_squared_upper": "987/100",
+  "pointwise_majorant": "4/3 times the permanent of the one-particle tilted kernel",
+  "sector_certificate": [
+    {
+      "sector": "XXYY",
+      "visited_box_count": 5,
+      "certified_leaf_count": 3,
+      "maximum_bisection_depth": 2,
+      "exact_certified_volume": "1",
+      "largest_leaf_upper_bound": "1.205038764022",
+      "smallest_leaf_margin_below_4_over_3": "0.128294569311"
+    },
+    {
+      "sector": "XYXY",
+      "visited_box_count": 13839,
+      "certified_leaf_count": 6920,
+      "maximum_bisection_depth": 20,
+      "exact_certified_volume": "1",
+      "largest_leaf_upper_bound": "1.333332181489",
+      "smallest_leaf_margin_below_4_over_3": "0.000001151844"
+    },
+    {
+      "sector": "XYYX",
+      "visited_box_count": 9139,
+      "certified_leaf_count": 4570,
+      "maximum_bisection_depth": 20,
+      "exact_certified_volume": "1",
+      "largest_leaf_upper_bound": "1.333332227731",
+      "smallest_leaf_margin_below_4_over_3": "0.000001105603"
+    }
+  ],
+  "single_particle_row_upper_bound": "0.858795366882",
+  "rank_two_row_upper_bound": "0.983372642904",
+  "rank_two_contraction_margin_lower_bound": "0.016627357096",
+  "rounding": "Displayed upper bounds round upward and margins downward to 12 decimal places."
+}

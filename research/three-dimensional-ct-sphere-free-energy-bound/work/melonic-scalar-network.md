@@ -387,3 +387,5 @@ F^{(0)}-k_sC_T^{(0)}
 \]
 
 The statement retains positive active weights, conformal saddle and metric/source matching, and the appropriate unitary dimension ranges. It does not assert microscopic boundedness for every formal cubic graph. For actual sum-of-squares auxiliary presentations, the contour and ultraviolet completion in the linked note provide the relevant local starting point; stable finite-rank infrared completion and a controlled remainder are still required. Neither an ensemble nor a leading saddle is silently promoted to a full theory satisfying every admissibility condition of the original universal proposition.
+
+The subsequent [general-valency continuation](melonic-general-valency.md) extends the scalar residue to quartic and quintic melons and gives a sign-independent constituent bound in their unitary dimension range. Its [complete-melon Gram argument](melonic-weight-positivity.md) also proves nonnegative grouped weights under the stated Hermitian physical assumptions, including correlated disorder. These extensions retain the finite-rank and saddle qualifications above.
