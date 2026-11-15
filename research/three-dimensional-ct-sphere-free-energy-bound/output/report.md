@@ -1,6 +1,6 @@
 # Stress tensor and sphere free energy bound
 
-Research status, 2026-11-01: **paused at Owner's requested quota cutoff and unresolved**. Ten exploration batches have produced analytic bounds for several theory classes, positive leading scalar large-rank gaps, restrictions on generalized gauging, and finite sewing results. The recent batches obtain an exact leading critical-vector collider coefficient, a controlled balanced-quiver stress asymptotic, and a stronger bound for an effectively good vectorlike \(\mathcal N=2\) charge interval. The full next stress two-point coefficient and the universal bound remain unresolved. Neither a universal proof nor an admissible counterexample has been obtained. The new derivations below await independent review; no claim of literature novelty is made.
+Research status, 2026-11-15: **active and unresolved**, resumed at Owner's request. The new continuation proves the target for every standard balanced tail \(T[SU(q)]\), establishes bounds for a broad gauge-quiver elimination class, and extends the positive vectorlike charge bound to unequal charges. A newly available primary calculation agrees with the earlier critical-scalar collider coefficient and supplies a stronger Gross–Neveu test. The continuation also isolates a positive complementary boson–fermion interpolation and removes one critical-saddle dependency from the next stress calculation. Neither a universal proof nor an admissible counterexample has been obtained. The new derivations below await independent review; no claim of literature novelty is made.
 
 ## Target
 
@@ -92,7 +92,35 @@ The [stress asymptotic](../work/polya-stress-asymptotic.md) gives an explicit fi
 =0.293119797931012\ldots>0.
 \]
 
-Thus every sufficiently large tail rank satisfies the target. The conservative finite error bound is not used to claim a complete classification at all finite ranks, and no enormous finite-rank scan was performed.
+The new [finite Pólya norm bound](../work/polya-finite-norm.md) completes this family at every rank. It first makes eventual positivity explicit:
+
+\[
+\boxed{F_q-k_sC_{T,q}>0.0654q^2\qquad(q\geq512).}
+\]
+
+Its hyperbolic-integral estimate replaces a coarse Gaussian remainder by \(\log2\), followed by a rational uniform comparison. A separate bounded-insertion estimate proves \(D_4>0.39255\). For \(5\leq q\leq511\), retaining the positive Fourier diagonal subtraction sharpens the finite response envelope. The [outward-interval certificate](../work/polya-finite-certificate.py) proves that envelope positive at all 507 remaining ranks, using only elementary finite sums, with [recorded worst lower bounds](../work/polya-finite-certificate.json) \(D_q>0.662727809555\) and \(D_q/F_q>0.013476563920\). Together with the existing exact \(q=2,3\) cases, this proves
+
+\[
+\boxed{F(T[SU(q)])>k_sC_T(T[SU(q)])\qquad\text{for every integer }q\geq2.}
+\]
+
+The scope is the standard full unitary quiver normalization at zero masses and FI parameters, within its localization/SCFT framework. The finite certificate bounds analytic expressions; it does not approximate a multidimensional stress integral. The all-rank result awaits independent review.
+
+## Successive gauge integration
+
+The [new quiver theorem](../work/quiver-finite-bound.md) covers standard massless \(\mathcal N=4\) product-unitary quivers with fundamentals and bifundamentals, provided the nodes have an ordering satisfying
+
+\[
+M_i+\sum_{j>i}e_{ij}N_j\geq2N_i.
+\]
+
+For \(L\) gauge nodes and \(n_{\rm hyp}\) hypermultiplet weights, it proves
+
+\[
+\boxed{F\geq7.58450852329\ldots\,C_T+L\log(\pi/2).}
+\]
+
+Hölder's inequality makes each conditional SQCD integral no larger than its zero-mass value, uniformly in the remaining eigenvalues. Successive integration bounds the full sphere amplitude; the dilation identity bounds the stress response in the original quiver. The class includes rooted trees, suitable cycles, repeated edges, and additional hypermultiplets, with the full product gauge normalization. It is stronger than ordinary nodewise goodness and does not include the balanced tails above.
 
 ## Diagonal S-fold family
 
@@ -123,11 +151,15 @@ The apparent noncompact \(\mathbb R\) Chern–Simons normalization loophole is a
 
 The abstract invertible-bulk construction has a separate resolution. A real four-dimensional Euler TFT is genuinely invertible and reflection-positive; rejecting it merely because its amplitudes are not phases would be incorrect. Its unitary three-dimensional anomaly truncation is nevertheless trivial. The bulk-ball factor therefore cancels when one extracts the intrinsic standalone boundary amplitude, and cannot shift the target \(F\). The [Euler-anomaly note](../work/euler-anomaly.md) distinguishes this from normalizing the CFT hemisphere state and gives the fully extended source.
 
+The new [anomalous line-sewing result](../work/anomalous-line-sewing.md) works directly in a gapless theory: nondegenerate finite Abelian one-form braiding forces exact \(|A|^g\) spectral multiplicity on every genus-\(g\) spatial surface. It also fixes a factor \(|A|^{-1/2}\) in a smooth solid-torus overlap inequality. This factors the line algebra and its commuting Hamiltonian, but does not construct a residual standalone CFT. The resulting sphere metric is nonround; converting its inequality to the target still requires the uncontrolled finite metric comparison.
+
 ## Holographic completion
 
 A formal four-dimensional Euler term changes \(F\) without changing the graviton stress coefficient and appears to permit violations. The third batch isolates a boundary consistency constraint: if the thermal \(S^2\) ensemble is exhausted by the usual thermal-AdS and Schwarzschild–AdS saddles, too large an Euler coefficient produces a finite jump in the leading \(\log Z\) when the black-hole branch appears. A finite pointwise large-central-charge limit of canonical \(\log\operatorname{Tr}e^{-\beta H}\) must instead be convex and continuous.
 
 Under that explicit saddle hypothesis, the allowed coefficient implies \(F/C_T\geq4\pi^4/27>k_s\). Additional leading phases could evade the hypothesis, so this is a conditional completion obstruction, not a theorem about all holographic CFTs. The [same note](../work/generalized-global-structure.md) gives the exact normalization, a separate compact-hyperbolic entropy test, and the limitations of an unrestricted entropy-surface argument.
+
+The [Einstein–Weyl continuation](../work/einstein-weyl-normalization.md) reduces a seemingly different higher-curvature proposal exactly to this Euler-weight problem on Einstein fillings. Pure Weyl-squared gravity can formally raise \(C_T\) at fixed sphere action, but its extra spin-two mode obstructs untruncated unitarity. A proposed boundary truncation retains the thermal-normalization issue. Keeping the compensating Euler term in the cited source's actual action instead restores \(F/C_T=\pi^4/6\).
 
 ## Proof obstruction
 
@@ -232,6 +264,20 @@ c_{\rm V}=
 
 The [charge-interval proof](../work/vectorlike-charge-bound.md) compares the positive chiral determinant with a hyperbolic-secant integral of real flavor exponent. Adding physical singlets of charges in \([1/2,1]\) preserves the target. This closes the strict-interior magnetic branch of the half-block partial-flip candidate, including its middle Veneziano interval; no saddle scan is needed for the sign. The distinction between effective goodness \(an\geq N\) and mere convergence \(an>N-1\) remains essential. The thin finite-rank strip, other charge assignments, and complex gauge measures are not covered. The [partial-flip record](../work/partial-flip-status.md) preserves the duality, saddle analysis, and earlier endpoint attempt.
 
+The new [unequal-charge continuation](../work/gauge-charge-continuation.md) substantially enlarges this result. For vectorlike pairs with \(a_j=1-s_j\), \(S=\sum_j a_j\), it proves:
+
+| Charge condition | Result for the gauge contribution |
+| --- | --- |
+| \(a_j\in[1/12,1/2]\), \(S\geq N\) | \(F\geq6.719308400079\ldots C_T+\log(\pi/2)\) |
+| \(a_j\in(0,1/2]\), \(S\geq51N/50\) | \(F\geq6.718075301258\ldots C_T+\log(\pi/2)\) |
+| \(a_j\in[1/4,1/2]\), \(S\geq N-1/2\), \(N\geq23\) | An explicit positive polynomial lower bound for \(F-k_sC_T\) |
+
+Exact rational certificates place both displayed coefficients above \(k_s\). The strip result follows from an exact arcsine Selberg endpoint. Singlets with physical charges in \([1/2,1]\) may be added, but relevant monopole-flip singlets outside that interval still require separate accounting. Fourier positivity also extends the stress estimate to \(0<a\leq3/4\); a matching sphere lower bound in \(a>1/2\) is still missing.
+
+The [weighted quiver extension](../work/vectorlike-quiver-bound.md) combines this charge estimate with successive gauge integration. For positive vectorlike \(\mathcal N=2\) product-unitary quivers, replace each remaining flavor count by its charge-weighted sum \(S_i\). The conditions \(S_i\geq N_i\), \(a_A\in[1/12,1/2]\), or alternatively \(S_i\geq51N_i/50\), \(a_A\in(0,1/2]\), give the same respective coefficients and an additive \(L\log(\pi/2)\). Weighted Hölder handles unequal charges and masses. Physical R assignments, accidental sectors and the full gauge global form remain explicit hypotheses.
+
+The same argument transfers the convergence-strip bound node by node: \(a_A\in[1/4,1/2]\), \(S_i\geq N_i-1/2\), and every \(N_i\geq23\) give a positive sum of the certified rank polynomials. This closes another stated quiver class without evaluating its matrix integral.
+
 ## Scalar precision
 
 The standard critical \(O(N)\) expansion gives
@@ -284,6 +330,8 @@ The next continuation supplies the rigorous finite-piece upper bound \(c_{2,{\rm
 
 The subsequent [Ward calculation](../work/stress-ward-matching.md) determines that normalization through a direct constant-metric identity, retaining the noncommuting regulator boundary terms. Its [lattice evaluation](../work/stress-lattice-ward-direct.md) gives an unfitted regulator-specific correction near \(-0.113\), with an unresolved mass extrapolation. This is useful matching data, not a restored validation of the interacting prototype or a value of \(c_2\).
 
+The new [flat critical-saddle calculation](../work/stress-response-continuation.md) evaluates the scalar-coincidence spectral Hessian exactly and proves that the residual matched saddle contribution to its nonlocal response vanishes in the stated order of limits. Local seagulls remain explicitly retained. This removes one dependency from the auxiliary determinant derivative, while leaving its direct metric response, wavefunction subtraction, and the complete \(c_2\) unevaluated. A [massless Ward integral](../work/stress-ward-mass.md) now specifies the possible linear mass-extrapolation coefficient without larger grids; that integral has not yet been evaluated.
+
 ## Collider-weighted comparison
 
 A sharper candidate organizes a different local test:
@@ -319,6 +367,21 @@ d_{\rm ref}>\frac{89}{1728\pi^2}>0.
 
 Both \(b\) and this leading gap multiply by the number \(r\) of mixed critical scalar channels under the earlier projector and conformal-branch assumptions. This is an analytic asymptotic result awaiting independent review; no finite-rank threshold is claimed without a remainder estimate.
 
+[Guo–Li, arXiv:2611.07394v1](https://arxiv.org/abs/2611.07394v1), posted after the previous checkpoint, obtains exactly the same critical-scalar coefficient. Its Gross–Neveu scalar weight gives the new explicit stronger gap
+
+\[
+F_{\rm GN}-F_{\rm ref}=0.0219999437356792\ldots+O(N^{-1}).
+\]
+
+The [source continuation](../work/collider-source-continuation.md) tracks the matching conventions and an exact cancellation between the two critical endpoints. For a [complementary boson–fermion double-trace interpolation](../work/complementary-double-trace.md), the Gaussian determinant and Ward-completed shadow kernels then give
+
+\[
+F-F_{\rm ref}
+=\frac{4\log2}{9\pi^2}\frac{t^2}{1+t^2}+O(N_{\min}^{-1}).
+\]
+
+This conditional large-rank result assumes the physical conformal branch and common source/metric prescription. It does not assert that every finite \(t\) survives as a finite-rank CFT. The order-one sphere change vanishes, while the total stress response decreases.
+
 A second near-free test also has an analytic answer. For a real symmetric sextic coupling tensor at quadratic order, the [six-particle collider bound](../work/sextic-collider.md) proves
 
 \[
@@ -343,12 +406,12 @@ The central obstacle is a universal relation between an absolute sphere function
 The next useful calculations are:
 
 1. Seek a new geometry or normalization-sensitive principle that can saturate on the free scalar. The sharp cap bridge and optimization within the semicircle family are excluded. Weak round-disk SSA cells cancel \(F\), while separated nondegenerate topology changes have positive scalar slack. Null or more singular sewing constructions require additional control.
-2. Complete the next singlet stress calculation: either determine the bootstrap mixing moments or evaluate the remaining metric-response masters with matched regulator and counterterms. The convergent quadratic sewing and common finite-coupling self-energies are now available. They are not the full \(c_2\). A finite-order result would still need remainder control for a specified rank.
+2. Complete the next singlet stress calculation: either determine the bootstrap mixing moments or evaluate the remaining metric-response masters with matched regulator and counterterms. The residual flat critical saddle is now removed from the nonlocal spectral derivative, and the Ward mass coefficient has a convergent integral. The direct auxiliary response, wavefunction subtraction and remaining two-loop terms are still required. A finite-order result would still need remainder control for a specified rank.
 3. Revisit the intrinsic \(PSU(2)_{-10}\) construction only with new physical input: its conformal potential, the one-adjoint-puncture spectrum, or a duality identifying the residual spin theory. Category matching alone has not supplied those data.
-4. For a genuinely new gauge-theory candidate, use the general \(\mathcal N=2\) insertion or seek a finite-rank quiver inequality. The good classical fundamental \(\mathcal N=4\) SQCD families are excluded as counterexample sources, and the balanced tail has a controlled positive large-rank gap. The all-rank kernel and density estimates are now available; a finite intermediate-rank completion or a more general quiver theorem would need a sharper argument. For a holographic Euler-shift proposal, supply the additional leading thermal phases required for a consistent canonical trace.
-5. Develop a mechanism for the stronger free-reference inequality beyond its tested subclasses, or identify a controlled violating family. The leading critical-vector collider test is now evaluated and positive. It is distinct from the still unresolved next-order \(TT\) coefficient and does not settle the original universal quantifier.
+4. Focus the gauge route on quivers outside the elimination condition and the now-completed balanced-tail family, ordinary vectorlike charges \(a>1/2\), or a justified complex-measure candidate. The new unequal-charge and convergence-strip bounds should be used before launching another scan. A topological-line proof still needs a finite comparison with the round metric. For a holographic Euler-shift proposal, supply the additional leading thermal phases required for a consistent canonical trace.
+5. Develop a mechanism for the stronger free-reference inequality beyond its tested subclasses, or identify a controlled violating family. The critical-vector and Gross–Neveu collider tests are positive, and the complementary Gaussian interpolation preserves that sign. Physical branch existence and remainders still limit the interpolation; these tests do not settle the original universal quantifier.
 
-The research goal is paused at Owner's request, not complete. On resumption, read `ENTRY.md` in full and continue from the explicit gaps above. Settling a subclass or documenting an obstruction does not complete the universal quantifier in the target.
+The research goal remains active and incomplete. On a later continuation, read `ENTRY.md` in full and continue from the explicit gaps above. Settling a subclass or documenting an obstruction does not complete the universal quantifier in the target.
 
 The newer [Kusuki–Tang thermal-entropy proposal, arXiv:2610.37449v1, equation (14)](https://arxiv.org/html/2610.37449v1), posted after the input's assessment date, still treats the target as an independent conjecture. Its thermal upper bound does not provide the missing sphere-to-stress implication.
 
@@ -377,6 +440,9 @@ uv run --with sympy --with mpmath research/three-dimensional-ct-sphere-free-ener
 uv run --with mpmath research/three-dimensional-ct-sphere-free-energy-bound/work/stress-pillow-residual.py
 uv run --with mpmath research/three-dimensional-ct-sphere-free-energy-bound/work/stress-critical-linear.py
 uv run --with sympy --with mpmath research/three-dimensional-ct-sphere-free-energy-bound/work/sextic-collider.py
+uv run research/three-dimensional-ct-sphere-free-energy-bound/work/gauge-charge-continuation.py
+uv run --with sympy research/three-dimensional-ct-sphere-free-energy-bound/work/stress-response-continuation.py
+uv run research/three-dimensional-ct-sphere-free-energy-bound/work/polya-finite-certificate.py
 ```
 
 The programs above were executed successfully during their respective batches. The longer prism and pillow quadrature commands and raw records are linked from their individual notes. The subclass theorems, Gram obstruction, and cap obstruction follow from analytic derivations; the additional finite-rank \(\mathcal N=2\) values are numerical search results. The next-stress program reproduces algebraic constants, while the new programs evaluate the specified subintegrals. None computes the full \(c_2\) or a finite-rank remainder. The scalar large-rank results and universal proof routes retain the explicit qualifications described above.

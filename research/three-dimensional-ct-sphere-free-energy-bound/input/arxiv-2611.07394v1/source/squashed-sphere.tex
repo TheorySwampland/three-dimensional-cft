@@ -1,0 +1,545 @@
+\subsection{Free energy and conformal collider parameters}\label{sec:sphere-sources}
+
+We now compute the three-point coefficients independently using the squashed sphere framework of Parmentier and Bobev
+\cite{ParmentierBobev}.
+We will extract the required CFT data from free-energy derivatives.
+This provides an efficient alternative to the flat-space diagrammatic calculation. 
+%Their evaluation of free-energy derivatives using harmonic expansions and their discussion of metric contact terms in section~2.2.3 are particularly relevant to our calculation.
+%We apply this framework to the singlet fluctuation determinants of the critical $O(N)$ vector and GNY models.
+%For $\TJJ$ we also turn on a gauge source and calibrate the mixed projection explicitly below. 
+Consider the unit-radius Hopf metric and background gauge one-form
+\begin{align}
+ \dd s^2&=\frac14\left[\dd\theta^2+\sin^2\theta\,\dd\varphi^2
+ +(1+\varepsilon)(\dd\psi+\cos\theta\,\dd\varphi)^2\right],
+ \label{eq:hopf-metric}\\
+ A&=\frac\lambda2(\dd\psi+\cos\theta\,\dd\varphi).
+ \label{eq:hopf-gauge}
+\end{align}
+The ranges are $0\leq\theta\leq\pi$, $0\leq\varphi<2\pi$, and
+$0\leq\psi<4\pi$, with the usual sphere identifications.
+%The round background is $(\varepsilon,\lambda)=(0,0)$.
+%We hold $A$ fixed as a covector when varying the metric. Its field strength is nonzero, so this source probes integrated current correlators.
+%For even $N$ we choose identical unit-charge $O(2)$ blocks in the flavor generator. There are $N/2$ charged complex scalars or Dirac fermions; the resulting quadratic flavor invariant is $\tau=N$.
+%The chosen $U(1)$ current therefore has two-point coefficient $N C_J$, where $C_J$ is the coefficient with the flavor trace removed.
+%The factor $N$ cancels from the ratios of free-energy derivatives. The coefficients extend to general $N$ in the large $N$ expansion.
+We take the parity-even free energy
+\begin{equation}
+ F(\varepsilon,\lambda)=-\log|Z[g(\varepsilon),A(\lambda)]|
+ =N F_0(\varepsilon,\lambda)+F_1(\varepsilon,\lambda)+O(N^{-1}),
+ \label{eq:sphere-expansion}
+\end{equation}
+%in the conformal scheme that removes local power divergences.
+The metric responses \cite{BobevBuenoVreys,BuenoEtAl,BuenoEtAl2020,ParmentierBobev}
+and the mixed response are\footnote{The theory-independent factors in these relations can be fixed by considering $N$ free real scalars or $N$ free Majorana fermions, where the conformal data are known.}
+\begin{equation}
+ \begin{gathered}
+ \left.\partial_\varepsilon^2 F\right|_0=-\frac{\pi^4 C_T}{3},
+ \qquad
+ \left.\partial_\varepsilon^3 F\right|_0=\frac{\pi^4 C_Tt_4}{630},\\[4pt]
+ \left.\partial_\lambda^2F\right|_0=2\pi^4 N C_J,
+ \qquad
+ \left.\partial_\varepsilon\partial_\lambda^2F\right|_0
+ =\frac{16\pi^4 N C_J\gamma}{5},
+ \end{gathered}
+ \label{eq:sphere-stress-response}
+\end{equation}
+where all derivatives are evaluated at $(\varepsilon,\lambda)=(0,0)$.
+%The gauge source couples to a current with two-point coefficient $N C_J$, corresponding to identical unit-charge $O(2)$ blocks in the flavor generator.
+%These formulas refer to the parameter entering the covariant metric linearly in eq.~\eqref{eq:hopf-metric}; changing the squashing coordinate changes the cubic derivative.
+%The metric functional derivatives already include the contacts of section~\ref{sec:background}, which must not be added a second time.
+Therefore, the conformal collider parameters are given by
+\begin{equation}
+ t_4=-210\left.\frac{\partial_\varepsilon^3F}
+ {\partial_\varepsilon^2F}\right|_0,
+ \qquad
+ \gamma=\frac58\left.\frac{\partial_\varepsilon\partial_\lambda^2F}
+ {\partial_\lambda^2F}\right|_0.
+ \label{eq:sphere-extraction}
+\end{equation}
+%The mixed normalization can be fixed directly in free theories.
+%Denote Taylor coefficients without derivative factorials by $[\varepsilon^i\lambda^j]F$. For a charged complex scalar and a charged two-component Dirac fermion, respectively, the determinants give
+%\begin{equation}
+%\begin{array}{c|cc}
+% & [\lambda^2]F &[\varepsilon\lambda^2]F\\ \hline
+% \text{complex scalar}&\pi^2/8&-\pi^2/60\\
+% \text{Dirac fermion}&\pi^2/8&+\pi^2/60
+%\end{array}
+% \label{eq:sphere-free-calibration}
+%\end{equation}
+%Linearity in the two $\TJJ$ structures then gives
+%\begin{equation}
+% \left.\frac{\partial_\varepsilon\partial_\lambda^2F}
+% {\partial_\lambda^2F}\right|_0
+% =\frac{[\varepsilon\lambda^2]F}{[\lambda^2]F}
+% =\frac2{15}\frac{\nfJ-\nsJ}{\nsJ+\nfJ}
+% =\frac85\gamma.
+% \label{eq:sphere-mixed-calibration}
+%\end{equation}
+%The two gauge-derivative factorials cancel in this ratio. In the stress ratio, $3!/2!=3$ must instead be retained.
+At $N=\infty$, the free energy per real scalar or Majorana fermion reads
+\begin{align}
+ F_0^{\ON}-F_0^{\ON}(0,0)
+ &=-\frac{\pi^2}{64}\varepsilon^2+\frac{\pi^2}{10080}\varepsilon^3
+ +\frac{\pi^2}{16}\lambda^2-\frac{\pi^2}{120}\varepsilon\lambda^2+\cdots,
+ \label{eq:sphere-leading-on}\\
+ F_0^{\GN}-F_0^{\GN}(0,0)
+ &=-\frac{\pi^2}{64}\varepsilon^2-\frac{\pi^2}{10080}\varepsilon^3
+ +\frac{\pi^2}{16}\lambda^2+\frac{\pi^2}{120}\varepsilon\lambda^2+\cdots.
+ \label{eq:sphere-leading-gn}
+\end{align}
+This leads to
+\begin{equation}
+\begin{aligned}
+ t_{4,\ON}&=4, &\qquad \gamma_{\ON}&=-\frac1{12},\\
+ t_{4,\GN}&=-4, &\qquad \gamma_{\GN}&=\frac1{12},
+\end{aligned}
+\end{equation}
+as expected.
+For the $1/N$ correction, define
+\begin{equation}
+ F_1-F_1(0,0)=f_2\varepsilon^2+f_3\varepsilon^3
+ +a_{02}\lambda^2+a_{12}\varepsilon\lambda^2
+ +O(\varepsilon^4,\varepsilon^2\lambda^2,\lambda^4).
+ \label{eq:sphere-f1-coefficients}
+\end{equation}
+In what follows, we determine these four coefficients from the
+matter spectrum and the singlet fluctuation kernel.
+
+\subsection{The critical \texorpdfstring{$O(N)$}{O(N)} saddle and fluctuation kernel}\label{sec:sphere-on}
+
+For scalar harmonics $Y_{nma}$ on the round sphere, take
+\begin{equation}
+ n=1,2,\ldots,\qquad m=-\frac{n-1}{2},\ldots,\frac{n-1}{2},
+ \qquad a=1,\ldots,n.
+ \label{eq:sphere-harmonics}
+\end{equation}
+They satisfy $-\nabla_0^2Y=(n^2-1)Y$ and $-\ii\partial_\psi Y=mY$.
+The degeneracy at each $m$ is $n$. The charged scalar operator at the
+homogeneous saddle and its eigenvalues are
+\begin{align}
+ L_A&=-D^2+\frac{\mathcal{R}}{8}+\sigma_*(\varepsilon,\lambda),
+ \qquad \mathcal{R}=6-2\varepsilon,\\
+ \Lambda_{nm}&=n^2-\frac14-\frac{4m^2\varepsilon}{1+\varepsilon}
+ -\frac\varepsilon4+\frac{4m\lambda+\lambda^2}{1+\varepsilon}
+ +\sigma_*(\varepsilon,\lambda).
+ \label{eq:sphere-scalar-spectrum}
+\end{align}
+The leading free energy per real scalar takes the form
+\begin{equation}
+ F_0^{\ON}(\varepsilon,\lambda)
+ =\frac12\log\det L_A
+ =\frac12\sum_{n,m} n\log\Lambda_{nm}.
+ \label{eq:sphere-scalar-free-energy}
+\end{equation}
+Stationarity with respect to the homogeneous auxiliary field gives the gap equation
+$\sum_{n,m}n/\Lambda_{nm}=0$, which should be understood as a regularized equation.
+The solution is
+\begin{equation}
+ \sigma_*(\varepsilon,\lambda)
+ =\frac{\varepsilon^2}{10}
+ +\frac{202-21\pi^2}{84}\varepsilon^3
+ -\frac23\lambda^2
+ +\frac{-418+45\pi^2}{45}\varepsilon\lambda^2
+ +O(\varepsilon^4,\varepsilon^2\lambda^2,\lambda^4).
+ \label{eq:sphere-scalar-saddle}
+\end{equation}
+Substituting this saddle into eq.~\eqref{eq:sphere-scalar-free-energy}
+yields the leading free-energy expansion in eq.~\eqref{eq:sphere-leading-on}.
+%This expansion follows by expanding the gap equation and using
+%\begin{equation}
+% \sum_{n=1}^{\infty}\frac1{n^2-u^2}
+% =\frac1{2u^2}-\frac{\pi\cot(\pi u)}{2u},
+% \label{eq:sphere-resolvent-trace}
+%\end{equation}
+%and its derivatives at $u=1/2$, together with the analytically continued polynomial sums. For example, the first three metric equations reduce to $-\pi^2s_1/4=0$, $\pi^2(1/10-s_2)/4=0$, and $\pi^2((202-21\pi^2)/84-s_3)/4=0$.
+%Stationarity makes the saddle shifts cancel from the displayed gauge and mixed coefficients of $F_0$, but they remain necessary in the fluctuation kernel.
+
+We expand $\sigma$ around the homogeneous saddle as
+\begin{equation}
+ \sigma(x)=\sigma_*(\varepsilon,\lambda)
+ +\ii\sqrt{\frac{2}{N}}\,\eta(x).
+ \label{eq:sphere-scalar-fluctuation}
+\end{equation}
+To compute the leading $1/N$ correction, we keep only the quadratic effective action for $\eta$:
+\begin{equation}
+ S_{\mathrm{eff}}^{(2)}[\eta]
+ =\frac12\int\dd V_g(x)\dd V_g(y)\,
+ \eta(x)G(x,y)G(y,x)\eta(y).
+\label{eq:sphere-scalar-quadratic-action}
+\end{equation}
+The squashed-sphere volume element is $\dd V_g=\rho\,\dd V_0$,
+where $\rho=\sqrt{1+\varepsilon}$ and $\dd V_0$ is the round-sphere
+volume element.
+Using harmonics normalized with respect to $\dd V_0$,
+we write the scalar Green function as
+\begin{equation}
+ G(x,y)=\rho^{-1}\overline G(x,y),\qquad
+ \overline G(x,y)=\sum_{n,m,a}
+ \frac{Y_{nma}(x)Y_{nma}^*(y)}{\Lambda_{nm}}.
+\end{equation}
+The kernel in \eqref{eq:sphere-scalar-quadratic-action} is a pointwise product,
+\begin{equation}
+ B_{\ON}(x,y)=G(x,y)G(y,x).
+ \label{eq:sphere-scalar-bubble}
+\end{equation}
+%At zero gauge source this is $G(x,y)^2$, rather than an operator square.
+
+To expand $\overline G$ in $\varepsilon$ and $\lambda$, introduce
+the commuting operators
+$R_r=(-\nabla_0^2+3/4)^{-r}$, $Q=-4\partial_\psi^2+1/4$, and $U=-4\ii\partial_\psi$.
+The coefficients $g_{ij}(x,y)$ of $\varepsilon^i\lambda^j$ in $\overline G(x,y)$ are
+\begin{align}
+ g_{10}&=QR_2,\qquad g_{01}=-UR_2,\\
+ g_{02}&=U^2R_3-\frac13R_2,\qquad g_{11}=UR_2-2UQR_3,\\
+ g_{12}&=\left(\frac{463}{45}-\pi^2\right)R_2-\left(\frac23Q+2U^2\right)R_3
+ +3U^2QR_4,\\
+ g_{20}&=Q^2R_3-\left(Q-\frac3{20}\right)R_2,\notag\\
+ g_{30}&=Q^3R_4-2Q\left(Q-\frac3{20}\right)R_3
+ +\left(Q+\frac{21\pi^2-223}{84}\right)R_2.
+ \label{eq:sphere-scalar-inverse}
+\end{align}
+Exchanging $x$ and $y$ in $\overline G(x,y)$ changes the sign of
+terms with odd powers of $\lambda$.
+Multiplying $\overline G(x,y)$ by $\overline G(y,x)$ therefore gives
+the following expansion, whose right-hand side contains pointwise products
+of kernels evaluated at $(x,y)$:
+\begin{equation}
+ \begin{aligned}
+ \overline B_{\ON}
+ &=G_0^2+2\varepsilon G_0g_{10}\\
+ &\quad+\varepsilon^2\bigl(2G_0g_{20}+g_{10}^2\bigr)
+ +\varepsilon^3\bigl(2G_0g_{30}+2g_{10}g_{20}\bigr)\\
+ &\quad+\lambda^2\bigl(2G_0g_{02}-g_{01}^2\bigr)
+ +\varepsilon\lambda^2\bigl(2G_0g_{12}+2g_{10}g_{02}-2g_{01}g_{11}\bigr)\\
+ &\quad+O(\varepsilon^4,\varepsilon^2\lambda^2,\lambda^4),
+ \end{aligned}
+ \label{eq:sphere-scalar-mixed-bubble}
+\end{equation}
+and the correction to the free energy is given by $F_1^{\ON}=\frac12\log\det (\rho^{-1}\overline B_{\ON})$.
+Here $G_0(x,y)=R_1(x,y)$ denotes the Green function on the
+round sphere at zero gauge source.
+
+%The position-space kernels of $R_r$ depend only on the geodesic distance $\chi$ between $x$ and $y$ on the unit round sphere.
+%To evaluate these kernels, introduce an auxiliary parameter $u$ near $1/2$ and use the harmonic sum
+%\begin{equation}
+% \sum_{n=1}^{\infty}\frac{n\sin(n\chi)}{2\pi^2\sin\chi\,(n^2-u^2)}
+% =\frac{\sin[u(\pi-\chi)]}{4\pi\sin\chi\sin(\pi u)},
+% \qquad 0<\chi<\pi.
+% \label{eq:sphere-radial-resolvent}
+%\end{equation}
+%At $u=1/2$, this sum gives $R_1(x,y)=G_0(x,y)=1/[8\pi\sin(\chi/2)]$.
+%For integer $r\geq2$, differentiating the sum $r-1$ times with respect to $u^2$ replaces each factor $(n^2-u^2)^{-1}$ by $(r-1)!(n^2-u^2)^{-r}$.
+%Dividing by $(r-1)!$ and then setting $u=1/2$ therefore gives the kernel $R_r(x,y)$.
+%These kernels determine the coefficients $g_{ij}(x,y)$ through the operator expressions above, and hence the bubble expansion in eq.~\eqref{eq:sphere-scalar-mixed-bubble}.
+%This expansion follows from the scalar spectrum and the gap equation, without using the interacting three-point coefficients as input.
+
+\subsection{The GNY saddle and spinor kernel}\label{sec:sphere-gn}
+
+The parity-even fermion effective action is even in the singlet mass.
+We use its massless symmetric saddle, $\sigma_*=0$, near the round
+background. At this saddle, the Hermitian Dirac operator in a
+left-invariant orthonormal frame is
+\begin{equation}
+ \begin{aligned}
+ H_A={}&-2\ii(\tau_2\cos\psi-\tau_1\sin\psi)\partial_\theta
+ -\frac{2\ii(\tau_1\cos\psi+\tau_2\sin\psi)}{\sin\theta}
+ (\partial_\varphi-\cos\theta\,\partial_\psi)\\
+ &-\frac{2\ii}{\rho}\tau_3\partial_\psi
+ +\left(\frac\rho2+\frac1\rho\right)\mathbf1
+ +\frac\lambda\rho\tau_3.
+ \end{aligned}
+ \label{eq:sphere-dirac-operator}
+\end{equation}
+Here $\tau_a$ are Pauli matrices.
+The coordinate derivatives act on the spinor components in this frame.
+The leading free energy per Majorana fermion is
+$F_0^{\GN}=-\tfrac12\log\det|H_A|$.
+
+The inverse operator $P_A=H_A^{-1}$ has a kernel $P_A(x,y)$ with
+respect to $\dd V_g$.
+Using harmonics normalized with respect to $\dd V_0$, we write this kernel as
+\begin{equation}
+ P_A(x,y)=\rho^{-1}\overline P_A(x,y).
+\end{equation}
+The quadratic fluctuation kernel is
+\begin{equation}
+ B_{\GN}(x,y)=-\operatorname{tr}[P_A(x,y)P_A(y,x)]
+ =\rho^{-2}\overline B_{\GN}(x,y).
+ \label{eq:sphere-fermion-bubble}
+\end{equation}
+The trace acts on the two spinor components.
+The minus sign follows from the relation between the fermion propagator
+and the Hermitian inverse, $(\gamma^\mu D_\mu)^{-1}=-\ii P_A$.
+
+To expand $\overline P_A$ in $\varepsilon$ and $\lambda$, write
+$\overline P_A=\sum_{i,j\geq0}\varepsilon^i\lambda^jP_{ij}$.
+At zero source, the corresponding operators are
+\begin{equation}
+ \begin{aligned}
+ H_0={}&-2\ii(\tau_2\cos\psi-\tau_1\sin\psi)\partial_\theta
+ -\frac{2\ii(\tau_1\cos\psi+\tau_2\sin\psi)}{\sin\theta}
+ (\partial_\varphi-\cos\theta\,\partial_\psi)
+ -2\ii\tau_3\partial_\psi+\frac32,\\
+ P_{00}={}&H_0^{-1}=\frac{H_0-1}{-\nabla_0^2+3/4}.
+ \end{aligned}
+\end{equation}
+For pure metric variations,
+$H_A|_{\lambda=0}=H_0+\varepsilon V_1+\varepsilon^2V_2+\varepsilon^3V_3
++O(\varepsilon^4)$, where
+\begin{equation}
+ V_1=\ii\tau_3\partial_\psi-\frac14,\quad
+ V_2=-\frac{3\ii}{4}\tau_3\partial_\psi+\frac5{16},\quad
+ V_3=\frac{5\ii}{8}\tau_3\partial_\psi-\frac9{32}.
+\end{equation}
+Expanding the inverse gives the operator recursion
+\begin{equation}
+ P_{k0}=-P_{00}\sum_{a=1}^kV_aP_{k-a,0},\qquad k=1,2,3.
+ \label{eq:sphere-fermion-metric-inverse}
+\end{equation}
+
+To obtain the gauge and mixed coefficients, let $K_A=H_A-\rho/2$.
+On the spin-$j$ representation with $j=(n-1)/2$, this operator satisfies
+\begin{equation}
+ K_A^2=n^2-\frac{\varepsilon}{1+\varepsilon}(-2\ii\partial_\psi+\tau_3)^2
+ +\frac{2\lambda(-2\ii\partial_\psi+\tau_3)+\lambda^2}{1+\varepsilon}.
+ \label{eq:sphere-spin-identity}
+\end{equation}
+This identity gives
+$H_A^{-1}=(K_A-\rho/2)(K_A^2-\rho^2/4)^{-1}$.
+For the component with $\tau_3$ eigenvalue $v=\pm1$, set
+$Q_v=-2\ii\partial_\psi+v$ and $W_v=Q_v^2+1/4$.
+The coefficients $\mathcal{C}_{ij}^{(v)}$ of $\varepsilon^i\lambda^j$
+in $(K_A^2-\rho^2/4)^{-1}$ on this component are
+\begin{align}
+ \mathcal{C}_{00}^{(v)}&=R_1,\qquad
+ \mathcal{C}_{10}^{(v)}=W_vR_2,\\
+ \mathcal{C}_{01}^{(v)}&=-2Q_vR_2,\qquad
+ \mathcal{C}_{02}^{(v)}=4Q_v^2R_3-R_2,\\
+ \mathcal{C}_{11}^{(v)}&=2Q_vR_2-4Q_vW_vR_3,\\
+ \mathcal{C}_{12}^{(v)}&=R_2-(2W_v+8Q_v^2)R_3+12W_vQ_v^2R_4.
+ \label{eq:sphere-fermion-resolvents}
+\end{align}
+Here $R_r$ are the same operators used in section~\ref{sec:sphere-on}.
+Multiplying this expansion on the left by $K_A-\rho/2$ and collecting
+powers of $\varepsilon$ and $\lambda$ gives $P_{01},P_{02},P_{11},P_{12}$.
+
+Substituting these coefficients into the product of the two inverse kernels
+gives the bubble expansion below.
+In each product $P_{ij}P_{kl}$, the first kernel is evaluated at $(x,y)$
+and the second at $(y,x)$.
+Charge conjugation cancels the terms with odd powers of $\lambda$, so
+\begin{equation}
+ \begin{aligned}
+ \overline B_{\GN}(x,y)
+ =-\operatorname{tr}\Bigl[&P_{00}P_{00}
+ +\varepsilon\bigl(P_{10}P_{00}+P_{00}P_{10}\bigr)\\
+ &+\varepsilon^2\bigl(P_{20}P_{00}+P_{10}P_{10}+P_{00}P_{20}\bigr)\\
+ &+\varepsilon^3\bigl(P_{30}P_{00}+P_{20}P_{10}+P_{10}P_{20}+P_{00}P_{30}\bigr)\\
+ &+\lambda^2\bigl(P_{02}P_{00}+P_{01}P_{01}+P_{00}P_{02}\bigr)\\
+ &+\varepsilon\lambda^2\bigl(P_{12}P_{00}+P_{11}P_{01}+P_{10}P_{02}\\
+ &\hspace{54pt}+P_{02}P_{10}+P_{01}P_{11}+P_{00}P_{12}\bigr)\Bigr]\\
+ &+O(\varepsilon^4,\varepsilon^2\lambda^2,\lambda^4).
+ \end{aligned}
+ \label{eq:sphere-fermion-mixed-bubble}
+\end{equation}
+The corresponding free-energy correction is
+$F_1^{\GN}=\frac12\log\det\bigl(\rho^{-1}\overline B_{\GN}\bigr)$,
+where the determinant is evaluated using the round-sphere measure.
+
+\subsection{Harmonic projection and regularization}\label{sec:sphere-sums}
+
+Project either round-measure bubble onto the scalar harmonics:
+\begin{equation}
+ \overline b_{nm}=\int\dd V_0(x)\dd V_0(y)\,
+ Y_{nma}^*(x)\overline B(x,y)Y_{nma}(y).
+ \label{eq:sphere-bubble-projection}
+\end{equation}
+Homogeneity removes dependence on $a$ and leaves degeneracy $n$.
+The physical eigenvalues are $b_{nm}=\rho^{-1}\overline b_{nm}$, with
+\begin{equation}
+ b_{nm}^{\ON}(0,0)=\frac1{8n},\qquad b_{nm}^{\GN}(0,0)=\frac n8.
+\end{equation}
+Write the relative expansion as
+\begin{equation}
+ \frac{\overline b_{nm}}{b_{nm}(0,0)}
+ =1+r_1\varepsilon+r_2\varepsilon^2+r_3\varepsilon^3
+ +r_{02}\lambda^2+r_{12}\varepsilon\lambda^2+\cdots.
+ \label{eq:sphere-relative-eigenvalues}
+\end{equation}
+%The first metric variations have the exact forms
+%\begin{equation}
+% r_1^{\ON}=\frac{(n+1)^2}{2n(n+2)}
+% +\frac{2(n+3)m^2}{n(n+1)(n+2)},\qquad
+% r_1^{\GN}=1-r_1^{\ON}.
+% \label{eq:sphere-r1}
+%\end{equation}
+The coefficients $r_1,r_2,r_3,r_{02},r_{12}$ are obtained by applying
+the projection in eq.~\eqref{eq:sphere-bubble-projection} to the corresponding Taylor coefficients of the bubble kernel and dividing by $b_{nm}(0,0)$.
+%For eq.~\eqref{eq:sphere-q-definitions}, we need only their sums over $m$ and the $m^2$-weighted sums of $r_2$ and $r_{02}$.
+%Together, the unweighted and weighted sums determine the sums of $r_1r_2$ and $r_1r_{02}$, because $r_1$ is a constant plus a term proportional to $m^2$ at fixed $n$.
+%The implementation evaluates the required sums directly, without a separate numerical integration for each $m$.
+%The implementation files and their execution order are described below.
+
+To regulate the free energy, use
+\begin{align}
+ \mathcal Z_{\ON}(s)&=\sum_{n,m}n[b_{nm}^{\ON}]^s,
+ &F_1^{\ON}&=\frac12\partial_s\mathcal Z_{\ON}(0),\\
+ \mathcal Z_{\GN}(s)&=\sum_{n,m}n[b_{nm}^{\GN}]^{-s},
+ &F_1^{\GN}&=-\frac12\partial_s\mathcal Z_{\GN}(0).
+ \label{eq:sphere-zeta}
+\end{align}
+Both series initially converge for $\operatorname{Re}s>3$ and are
+continued to zero.
+%Their opposite powers reflect the opposite kernel orders.
+%Through the pure metric cubic order the continued trace at zero vanishes, so the common $\rho^{-1}$ and constant kernel normalization do not change $f_2,f_3$.
+The direct summands are
+\begin{align}
+ q_{2,n}&=\frac n2\sum_m\left(r_2-\frac12r_1^2\right),&
+ q_{3,n}&=\frac n2\sum_m\left(r_3-r_1r_2+\frac13r_1^3\right),\\
+ q_{02,n}&=\frac n2\sum_m r_{02},&
+ q_{12,n}&=\frac n2\sum_m(r_{12}-r_1r_{02}).
+ \label{eq:sphere-q-definitions}
+\end{align}
+%These alone are insufficient: the regulated eigenvalue powers must be
+%expanded before differentiating in $s$. For $\eta=+1$ in the critical $O(N)$ vector model and $\eta=-1$ in the GNY model, for example,
+%\begin{align}
+% [\varepsilon^2](1+r_1\varepsilon+r_2\varepsilon^2+\cdots)^{\eta s}
+% &=\eta s\left(r_2-\frac12r_1^2\right)+\frac{s^2}2r_1^2,\\
+% [\varepsilon\lambda^2](1+r_1\varepsilon+r_{02}\lambda^2
+% +r_{12}\varepsilon\lambda^2)^{\eta s}
+% &=\eta s(r_{12}-r_1r_{02})+s^2r_1r_{02}.
+% \label{eq:sphere-spectral-residues}
+%\end{align}
+%A $1/n$ asymptotic term produces $\sum n^{-1-s}=1/s+O(1)$.
+%The nominal $s^2$ terms then leave a finite contribution. For instance, the $1/n$ coefficient in $n\sum_mr_1^2/4$ is $1/15$ in both theories, with opposite determinant signs giving opposite additions to $f_2$.
+With zeta regularization, the convergent expressions are
+\begin{align}
+ f_2^{\ON}&=\sum_{n=1}^{\infty}
+ \left(q_{2,n}^{\ON}+\frac{11n^2}{60}-\frac1{20}\right)
+ -\frac1{40}+\frac1{15},\\
+ f_3^{\ON}&=\sum_{n=1}^{\infty}
+ \left(q_{3,n}^{\ON}-\frac{9n^2}{70}+\frac1{70}\right)
+ +\frac1{140}+\frac{59}{1575},\\
+ f_2^{\GN}&=\sum_{n=1}^{\infty}
+ \left(q_{2,n}^{\GN}+\frac{n^2}{15}+\frac1{20}\right)
+ +\frac1{40}-\frac1{15},\\
+ f_3^{\GN}&=\sum_{n=1}^{\infty}
+ \left(q_{3,n}^{\GN}-\frac{4n^2}{105}-\frac1{70}\right)
+ -\frac1{140}-\frac{61}{1575},
+ \label{eq:sphere-metric-sums}\\
+ a_{02}^{\ON}&=\sum_{n=1}^{\infty}q_{02,n}^{\ON},\qquad
+ a_{12}^{\ON}=\sum_{n=1}^{\infty}q_{12,n}^{\ON}+\frac4{225},\\
+ a_{02}^{\GN}&=\sum_{n=1}^{\infty}q_{02,n}^{\GN},\qquad
+ a_{12}^{\GN}=\sum_{n=1}^{\infty}q_{12,n}^{\GN}+\frac4{225}.
+ \label{eq:sphere-mixed-sums}
+\end{align}
+%The constants involving $1/40$ and $1/140$ use $\zeta(0)=-1/2$;
+%the quadratic polynomial sums vanish by $\zeta(-2)=0$.
+%The other finite constants are the spectral residues, including the cubic ones.
+%For the mixed metric--gauge derivative, the $1/n$ coefficients of
+%$n\sum_mr_1r_{02}/2$ are $+4/225$ and $-4/225$ in the critical $O(N)$ vector model and the GNY model, respectively. The determinant signs turn these into the same addition:
+%There is no corresponding $1/n$ term in $n\sum_mr_{02}$, so the physical $\rho^{-1}$ factor leaves no residual mixed contribution.
+%With the conformal subtraction of the kernels, both direct sums converge.
+%Their leading tails are
+%\begin{align}
+% q_{02,n}&\sim-\frac8{5n^3}+\frac{72}{7n^5}-\frac{488}{5n^7}+\cdots,\\
+% q_{12,n}^{\ON}&\sim-\frac{15184}{6825n^3}-\frac8{75n^4}
+% +\frac{3520}{231n^5}+\cdots,\\
+% q_{12,n}^{\GN}&\sim-\frac{18096}{6825n^3}+\frac8{75n^4}
+% +\frac{242528}{15015n^5}+\cdots.
+% \label{eq:sphere-mixed-tails}
+%\end{align}
+%The common gauge tail is an output of the independent kernel constructions.
+%The sums over $m$ can be evaluated using the characters of $SU(2)$.
+%Write $g=\cos\chi+\ii\sin\chi\,\widehat u_a\tau_a$, where $\chi$ is the class angle and $\widehat u$ is a unit vector.
+%The diagonal matrix elements $D^{(n-1)/2}_{mm}(g)$ of the spin-$(n-1)/2$ representation satisfy $\sum_mD^{(n-1)/2}_{mm}(g)=\sin(n\chi)/\sin\chi$.
+%The corresponding sum weighted by $m^2$ follows by differentiating this character.
+%With $x=\cos\chi$ and $y=\sin\chi\,\widehat u_3$, we obtain
+%\begin{equation}
+% \sum_m m^2D^{(n-1)/2}_{mm}(g)
+% =\frac14(x\partial_x-y^2\partial_x^2)
+% \frac{\sin(n\chi)}{\sin\chi},\qquad
+% \langle y^{2k}\rangle_{\widehat u}=\frac{\sin^{2k}\chi}{2k+1}.
+%\end{equation}
+%Here $\partial_x$ acts on the character viewed as a polynomial in $x$.
+%The brackets denote the normalized average over the directions of $\widehat u$, with $k=0,1,2,\ldots$.
+%Performing these sums and angular averages reduces the remaining projections to one-dimensional integrals over $\chi$.
+
+\subsection{Numerical results and comparison with the diagrams}\label{sec:sphere-matching}
+
+The numerical coefficients of the singlet determinant in
+ eq.~\eqref{eq:sphere-f1-coefficients} are
+\begin{equation}
+ \begin{aligned}
+ f_2^{\ON}&\simeq 0.06944444444444444444,
+ &f_2^{\GN}&\simeq -0.01388888888888888890,\\
+ f_3^{\ON}&\simeq -0.00062509132623677169,
+ &f_3^{\GN}&\simeq 0.00062509132623677163,\\
+ a_{02}^{\ON}&\simeq -0.444444444444444441,
+ &a_{02}^{\GN}&\simeq -0.44444444444444444445,\\
+ a_{12}^{\ON}&\simeq 0.075604517795933740,
+ &a_{12}^{\GN}&\simeq -0.12004896224037819917.
+ \end{aligned}
+ \label{eq:sphere-numerical-coefficients}
+\end{equation}
+The parameter $t_4$ in eq.~\eqref{eq:sphere-extraction} is given by
+\begin{align}
+ t_{4,\ON}&=4+\frac{40320f_3^{\ON}+256f_2^{\ON}}{\pi^2N}
+ +O(N^{-2}),
+ \label{eq:sphere-t4-matching-on}\\
+ t_{4,\GN}&=-4+\frac{40320f_3^{\GN}-256f_2^{\GN}}{\pi^2N}
+ +O(N^{-2}).
+ \label{eq:sphere-t4-matching}
+\end{align}
+Likewise the parameter $\gamma$ is
+\begin{align}
+ \gamma_{\ON}&=-\frac1{12}+\frac{10}{\pi^2N}
+ \left(a_{12}^{\ON}+\frac2{15}a_{02}^{\ON}\right)+O(N^{-2}),
+ \label{eq:sphere-gamma-matching-on}\\
+ \gamma_{\GN}&=\frac1{12}+\frac{10}{\pi^2N}
+ \left(a_{12}^{\GN}-\frac2{15}a_{02}^{\GN}\right)+O(N^{-2}).
+ \label{eq:sphere-gamma-matching}
+\end{align}
+%The same denominators independently test the central charges:
+%\begin{equation}
+% \frac{C_T}{3N/(32\pi^2)}=1-\frac{64f_2}{\pi^2N}+O(N^{-2}),
+% \qquad
+% \frac{C_J}{C_J^{\mathrm s}}
+% =1+\frac{16a_{02}}{\pi^2N}+O(N^{-2}).
+% \label{eq:sphere-central-charges}
+%\end{equation}
+%Here $C_J^{\mathrm s}=1/(16\pi^2)$ is the free reference value used in section~\ref{sec:tjj-general}.
+%For the chosen sphere current, the same ratio is $(N C_J)/(N C_J^{\mathrm s})$.
+%The numerical results agree with $f_2^{\ON}=5/72$, $f_2^{\GN}=-1/72$, and $a_{02}=-4/9$ in both theories.
+%They reproduce eqs.~\eqref{eq:ward-j} and~\eqref{eq:ward-t} without imposing these normalizations on the sums.
+%
+%Independent constant-mode checks are available because
+%\begin{equation}
+% \overline b_1^{\ON}=\frac{\Tr L_A^{-2}}{2\pi^2},\qquad
+% \overline b_1^{\GN}=-\frac{\Tr H_A^{-2}}{2\pi^2},
+%\end{equation}
+%with the same analytic continuation and critical subtraction.
+%Direct spectral evaluation gives
+%\begin{align}
+% r_{02}^{\ON}(1)&=\frac{28}{3}-\pi^2,&
+% r_{12}^{\ON}(1)&=\frac{16(326-33\pi^2)}{45},\\
+% r_{02}^{\GN}(1)&=\frac{28}{3}-\pi^2,&
+% r_{12}^{\GN}(1)&=\frac{1372-139\pi^2}{15}.
+%\end{align}
+%These agree with the position-space projections to approximately 44 decimal places for the kernel of the critical $O(N)$ vector model and better than $10^{-35}$ for the kernel of the GNY model.
+%The finite-spin identity \eqref{eq:sphere-spin-identity} provides an additional operator check.
+Inserting the values in eq.~\eqref{eq:sphere-numerical-coefficients} into
+eqs. \eqref{eq:sphere-t4-matching-on}, \eqref{eq:sphere-t4-matching}, \eqref{eq:sphere-gamma-matching-on}, and \eqref{eq:sphere-gamma-matching} gives
+\begin{align}
+ t_{4,\ON}&=4-\frac{0.75240143315868\ldots}{N}+O(N^{-2}),\\
+ t_{4,\GN}&=-4+\frac{2.91392001752855\ldots}{N}+O(N^{-2}),\\
+ \gamma_{\ON}&=-\frac1{12}+\frac{0.0165612094188\ldots}{N}+O(N^{-2}),\\
+ \gamma_{\GN}&=\frac1{12}-\frac{0.0615928465931\ldots}{N}+O(N^{-2}).
+ \label{eq:sphere-final-comparison}
+\end{align}
+They agree with the exact expressions in
+eqs.~\eqref{eq:shape-on} and~\eqref{eq:shape-gn}.
+%For the mixed coefficients, the diagrammatic comparison predicts $a_{12}^{\ON}=\pi^2/60-4/45$ and $a_{12}^{\GN}=-\pi^2/60+2/45$. The numerical sums agree with these values, but the comparison is not an analytic proof of those sums.
+%Together with the central charges, the two shape parameters determine both parity-even structure coefficients of each correlator in each model.
+The squashed-sphere calculation determines the physical three-point data without separately evaluating flat-space Feynman diagrams.
+Its agreement with the diagrammatic calculation provides a consistency check.

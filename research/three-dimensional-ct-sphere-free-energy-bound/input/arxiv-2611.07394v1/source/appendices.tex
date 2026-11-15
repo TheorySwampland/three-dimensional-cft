@@ -1,0 +1,1990 @@
+\section{Momentum-space tensor basis for \texorpdfstring{$\TJJ$}{TJJ}}\label{app:tjj-basis}
+
+Set $U_\mu=q_\mu/|q|$, $V_\mu=p_\mu/|p|$, and $W=U\cdot V$.
+The soft stress pair is projected with
+\begin{equation}
+ P_{\alpha\beta}^{\rho\sigma}
+ =\frac12(\delta_\alpha^\rho\delta_\beta^\sigma
+ +\delta_\alpha^\sigma\delta_\beta^\rho)
+ -\frac13\delta_{\alpha\beta}\delta^{\rho\sigma}.
+ \label{eq:traceless-projector}
+\end{equation}
+To keep the basis compact, let
+$\mathcal P_J[X_{\rho\sigma\mu\nu}]
+=P_{\alpha\beta}^{\rho\sigma}X_{\rho\sigma\mu\nu}$. Then
+\begin{align}
+ K_1&=\mathcal P_J[U_\rho U_\sigma\delta_{\mu\nu}],&
+ K_2&=\mathcal P_J[U_\rho U_\sigma U_\mu U_\nu],\\
+ K_3&=\mathcal P_J[U_\rho U_\sigma U_\mu V_\nu],&
+ K_4&=\mathcal P_J[U_\rho U_\sigma V_\mu U_\nu],\\
+ K_5&=\mathcal P_J[U_\rho U_\sigma V_\mu V_\nu],&
+ K_6&=\mathcal P_J[(U_\rho V_\sigma+V_\rho U_\sigma)\delta_{\mu\nu}],\\
+ K_7&=\mathcal P_J[(U_\rho V_\sigma+V_\rho U_\sigma)U_\mu V_\nu],&
+ K_8&=\mathcal P_J[(U_\rho V_\sigma+V_\rho U_\sigma)V_\mu U_\nu],\\
+ K_9&=\mathcal P_J[(U_\rho V_\sigma+V_\rho U_\sigma)V_\mu V_\nu],&
+ K_{10}&=\mathcal P_J[V_\rho V_\sigma\delta_{\mu\nu}],\\
+ K_{11}&=\mathcal P_J[V_\rho V_\sigma U_\mu V_\nu],&
+ K_{12}&=\mathcal P_J[V_\rho V_\sigma V_\mu U_\nu],\\
+ K_{13}&=\mathcal P_J[V_\rho V_\sigma V_\mu V_\nu],&
+ K_{14}&=\mathcal P_J[(\delta_{\rho\mu}U_\sigma+\delta_{\sigma\mu}U_\rho)U_\nu],\\
+ K_{15}&=\mathcal P_J[(\delta_{\rho\mu}U_\sigma+\delta_{\sigma\mu}U_\rho)V_\nu],&
+ K_{16}&=\mathcal P_J[(\delta_{\rho\mu}V_\sigma+\delta_{\sigma\mu}V_\rho)U_\nu],\\
+ K_{17}&=\mathcal P_J[(\delta_{\rho\mu}V_\sigma+\delta_{\sigma\mu}V_\rho)V_\nu],&
+ K_{18}&=\mathcal P_J[(\delta_{\rho\nu}U_\sigma+\delta_{\sigma\nu}U_\rho)U_\mu],\\
+ K_{19}&=\mathcal P_J[(\delta_{\rho\nu}U_\sigma+\delta_{\sigma\nu}U_\rho)V_\mu],&
+ K_{20}&=\mathcal P_J[(\delta_{\rho\nu}V_\sigma+\delta_{\sigma\nu}V_\rho)U_\mu],\\
+ K_{21}&=\mathcal P_J[(\delta_{\rho\nu}V_\sigma+\delta_{\sigma\nu}V_\rho)V_\mu],&
+ K_{22}&=\mathcal P_J[\delta_{\rho\mu}\delta_{\sigma\nu}
+ +\delta_{\rho\nu}\delta_{\sigma\mu}].
+ \label{eq:k-basis}
+\end{align}
+Under $\mu\leftrightarrow\nu$, the pairs
+$(K_3,K_4)$, $(K_7,K_8)$, $(K_{11},K_{12})$, $(K_{14},K_{18})$,
+$(K_{15},K_{19})$, $(K_{16},K_{20})$, and $(K_{17},K_{21})$ exchange.
+The remaining tensors are invariant.
+
+The structures in section~\ref{sec:tjj} are
+\begin{align}
+ \HJ={}&K_{10}+K_{13}-K_{17}-K_{21}+K_{22},\label{eq:tjj-hard-structure}\\
+ \SJ={}&K_1+K_2+K_7+K_8-K_{14}-K_{17}-K_{18}-K_{21}+K_{22}
+ \nonumber\\
+ &-W(K_3+K_4-K_{15}-K_{19})+(W^2-1)K_5-2WK_9+2K_{13},\\
+ \FJ={}&\SJ+(1+W^2)(K_1-K_5)-2W(K_6-K_9)+2(K_{10}-K_{13}).
+ \label{eq:tjj-structures}
+\end{align}
+
+\section{Momentum-space tensor basis for \texorpdfstring{$\TTT$}{TTT}}\label{app:ttt-basis}
+
+For three stress pairs let
+\begin{equation}
+ \mathcal P[X_{abcdef}]
+ =P_{\alpha\beta}^{ab}P_{\mu\nu}^{cd}P_{\rho\sigma}^{ef}X_{abcdef}.
+\end{equation}
+Every entry below includes this common projection:
+\begin{align}
+ L_1&=\mathcal P[V_cV_dV_eV_fV_aV_b],&L_2&=\mathcal P[V_dV_fV_aV_b\delta_{ce}],\\
+ L_3&=\mathcal P[V_dV_eV_fV_b\delta_{ca}],&L_4&=\mathcal P[V_aV_b\delta_{cf}\delta_{de}],\\
+ L_5&=\mathcal P[V_fV_b\delta_{ca}\delta_{de}],&L_6&=\mathcal P[V_eV_f\delta_{cb}\delta_{da}],\\
+ L_7&=\mathcal P[V_cV_dV_fV_b\delta_{ea}],&L_8&=\mathcal P[V_dV_b\delta_{cf}\delta_{ea}],\\
+ L_9&=\mathcal P[V_dV_f\delta_{cb}\delta_{ea}],&L_{10}&=\mathcal P[\delta_{cb}\delta_{df}\delta_{ea}],\\
+ L_{11}&=\mathcal P[V_cV_d\delta_{eb}\delta_{fa}],&L_{12}&=\mathcal P[V_cV_dV_eV_fV_bU_a],\\
+ L_{13}&=\mathcal P[V_dV_eV_fV_bU_cU_a],&L_{14}&=\mathcal P[V_cV_dV_fV_bU_eU_a],\\
+ L_{15}&=\mathcal P[V_cV_dV_eV_fU_aU_b],&L_{16}&=\mathcal P[V_dV_eV_fU_cU_aU_b],\\
+ L_{17}&=\mathcal P[V_eV_fU_cU_dU_aU_b],&L_{18}&=\mathcal P[V_cV_dV_fU_eU_aU_b],\\
+ L_{19}&=\mathcal P[V_dV_fU_cU_eU_aU_b],&L_{20}&=\mathcal P[V_cV_dU_eU_fU_aU_b],\\
+ L_{21}&=\mathcal P[V_dV_fV_bU_a\delta_{ce}],&L_{22}&=\mathcal P[V_fV_bU_dU_a\delta_{ce}],\\
+ L_{23}&=\mathcal P[V_dV_bU_fU_a\delta_{ce}],&L_{24}&=\mathcal P[V_dV_fU_aU_b\delta_{ce}],\\
+ L_{25}&=\mathcal P[V_fU_dU_aU_b\delta_{ce}],&L_{26}&=\mathcal P[V_dU_fU_aU_b\delta_{ce}],\\
+ L_{27}&=\mathcal P[U_dU_fU_aU_b\delta_{ce}],&L_{28}&=\mathcal P[V_dV_eV_fU_b\delta_{ca}],\\
+ L_{29}&=\mathcal P[V_eV_fU_dU_b\delta_{ca}],&L_{30}&=\mathcal P[V_dV_fU_eU_b\delta_{ca}],\\
+ L_{31}&=\mathcal P[V_bU_a\delta_{cf}\delta_{de}],&L_{32}&=\mathcal P[U_aU_b\delta_{cf}\delta_{de}],\\
+ L_{33}&=\mathcal P[V_fU_b\delta_{ca}\delta_{de}],&L_{34}&=\mathcal P[U_fU_b\delta_{ca}\delta_{de}],\\
+ L_{35}&=\mathcal P[V_cV_dV_fU_b\delta_{ea}],&L_{36}&=\mathcal P[V_dV_fU_cU_b\delta_{ea}],\\
+ L_{37}&=\mathcal P[V_cV_dU_fU_b\delta_{ea}],&L_{38}&=\mathcal P[V_dU_b\delta_{cf}\delta_{ea}],\\
+ L_{39}&=\mathcal P[U_dU_b\delta_{cf}\delta_{ea}].&&
+ \label{eq:l-basis}
+\end{align}
+The structures in section~\ref{sec:ttt} are
+\begin{align}
+ \HT={}&L_1+4L_2-4L_3-6L_4+8L_5-2L_6-4L_7+8L_8+8L_9-8L_{10}-2L_{11},\label{eq:ttt-hard-structure}\\
+ \ST={}&2L_1-8L_3+4L_6-8L_7+32L_9-32L_{10}+4L_{11}
+ \nonumber\\
+ &-4WL_{12}+8L_{13}+8L_{14}+(W^2-7)L_{15}-4WL_{16}+2L_{17}
+ \nonumber\\
+ &-4WL_{18}+16L_{19}+2L_{20}+16L_{24}-16L_{27}+8WL_{28}-8L_{29}
+ \nonumber\\
+ &-32L_{30}-16L_{32}+32L_{34}+8WL_{35}-32L_{36}-8L_{37}+32L_{39},\\
+ \FT={}&4\big[2L_2-2L_3-2L_5+2L_6-2L_7-2L_8+6L_9-6L_{10}
+ +2L_{11}+2L_{13}+2L_{14}
+ \nonumber\\
+ &-2L_{15}-WL_{16}+L_{17}-WL_{18}+3L_{19}+L_{20}
+ -4WL_{21}+2L_{22}+2L_{23}
+ \nonumber\\
+ &+(W^2+2)L_{24}-WL_{25}-WL_{26}-3L_{27}+2WL_{28}-4L_{29}
+ -6L_{30}-3L_{32}
+ \nonumber\\
+ &+2WL_{33}+6L_{34}+2WL_{35}-6L_{36}-4L_{37}+2WL_{38}+6L_{39}\big].
+ \label{eq:ttt-structures}
+\end{align}
+The projected tensors form a spanning set. Matching must respect any
+dimension-specific identities among their products.
+
+\section{Integral formulas and individual diagram results}\label{app:diagrams}
+
+\subsection{Tensor integrals}
+
+The scalar convolution integral is
+\begin{equation}
+ \intk\frac1{(k^2)^\alpha((p-k)^2)^\beta}
+ =\frac{(p^2)^{3/2-\alpha-\beta}}{(4\pi)^{3/2}}
+ \frac{\Gamma(\alpha+\beta-3/2)\Gamma(3/2-\alpha)\Gamma(3/2-\beta)}
+ {\Gamma(\alpha)\Gamma(\beta)\Gamma(3-\alpha-\beta)}.
+ \label{eq:scalar-master}
+\end{equation}
+After Feynman parameterization, tensor numerators reduce to rotational
+averages. A useful moment, including $n$ powers of the shifted numerator
+weight, is
+\begin{equation}
+ J_{m,n}(\alpha,\beta)=
+ \frac{(p^2)^{3/2+m-\alpha-\beta}
+ \Gamma(\alpha+\beta-3/2-m)\Gamma(3/2+m-\beta)
+ \Gamma(3/2+m-\alpha+n)}
+ {(4\pi)^{3/2}2^m\Gamma(\alpha)\Gamma(\beta)
+ \Gamma(3+2m-\alpha-\beta+n)}.
+ \label{eq:tensor-moment}
+\end{equation}
+Gamma functions specify analytic continuation outside the initial
+convergence domain. In the source calculation below, $m=0,1$ and
+$n=0,1,2$ suffice.
+
+The following subsections give the individual diagrams for both models.
+Their labels follow figures~\ref{fig:tjj} and~\ref{fig:ttt} for the critical $O(N)$ vector model,
+and figures~\ref{fig:gny-tjj} and~\ref{fig:gny-ttt} for the GNY model.
+The solid lines represent propagators of the fundamental fields: $\phi_i$ in the critical $O(N)$ vector model and $\psi_i$ in the GNY model.
+The tensors $K_i$ and $L_i$ are listed in appendices~\ref{app:tjj-basis} and~\ref{app:ttt-basis}.
+
+All integrals use the measure $\dd^3k/(2\pi)^3$ and the propagators in
+eq.~\eqref{eq:regulated-propagators}, with regulator scale $\mu=1$.
+The results include the pole and finite terms as $\Delta\to0$.
+They include graph symmetry factors but exclude operator counterterms and source contacts.
+The contact diagrams are listed separately.
+The $TJJ$ results include the flavor factor $\tau^{ab}$ used in section~\ref{sec:tjj}.
+The $TTT$ results include the flavor trace, so $D_0$ is of order $N$ and the first correction is of order $N^0$.
+
+We denote the $q$-independent contribution from the hard momentum region by $D_i^{(0)}$.
+The contribution from all soft momentum regions at order $\lambda^j$ under
+$q\mapsto\lambda q$ is denoted by $D_i^{\mathrm{soft},(j)}$.
+Logarithms are grouped with the power of $\lambda$ that multiplies them.
+For the GNY model, the listed contributions from soft momentum regions also include
+polynomials in the components of $q$.
+These polynomials are omitted when extracting the nonanalytic terms in the summed correlator.
+
+\subsection{\texorpdfstring{$O(N)$ model: $\TJJ$}{O(N) model: TJJ}}
+\label{app:tjj-results}
+
+\subsubsection{Terms independent of the soft momentum}
+
+At fixed nonzero $p$, the terms independent of $q$ use only
+$K_{10},K_{13},K_{17},K_{21},K_{22}$.
+These tensors are independent of the direction of the soft momentum $U$.
+
+The results for Fig.~\ref{fig:tjj} are
+\begingroup
+\allowdisplaybreaks
+\begin{adjustwidth}{-5mm}{-5mm}
+\small
+\begin{align}
+&D_0^{(0)} =\frac{\tau^{ab}|p|}{32}(K_{10}+K_{13}-K_{22})\,,\label{eq:tjj-leading-triangle}\\
+&D_1^{(0)}=D_3^{(0)} =-\frac{4\left(\frac1\Delta-\log p^2\right)}{3\pi^2N}D_0^{(0)}+\frac{\tau^{ab}|p|}{144\pi^2N} \Bigl[7K_{10}-3K_{13}+9K_{22}+2(K_{17}+K_{21})\Bigr]\,,\\
+&D_2^{(0)} =-\frac{4\left(\frac1\Delta-\log p^2\right)}{3\pi^2N}D_0^{(0)}+\frac{\tau^{ab}|p|}{144\pi^2N} \Bigl[-3K_{10}-29K_{13}+11K_{22}-2(K_{17}+K_{21})\Bigr]\,,\\
+&D_4^{(0)} =\frac{4\left(\frac1\Delta-\log p^2\right)}{15\pi^2N}D_0^{(0)}+\frac{\tau^{ab}|p|}{3600\pi^2N} \Bigl[-53K_{10}-3K_{13}-27K_{22}-10(K_{17}+K_{21})\Bigr]\,,\\
+&D_5^{(0)} =\frac{4\left(\frac1\Delta-\log p^2\right)}{3\pi^2N}D_0^{(0)}+\frac{\tau^{ab}|p|}{\pi^2N} \Bigl[-\frac{77}{720}K_{10}+\frac{41}{720}K_{13}+\frac{197}{3600}K_{22}-\frac{161}{1800}K_{21}-\frac1{360}K_{17}\notag\\
+&\quad{}+\frac{\left(\frac1\Delta-\log p^2\right)}{30}(K_{21}-K_{22})\Bigr]\,,\\
+&D_6^{(0)} =\left.D_5^{(0)}\right|_{K_{21}\leftrightarrow K_{17}}\,,\\
+&D_7^{(0)} =\frac8{15\pi^2N} \left(\frac1\Delta-2\log p^2\right)D_0^{(0)}+\frac{\tau^{ab}|p|}{\pi^2N} \Bigl[-\frac2{225}K_{10}+\frac7{150}K_{13}-\frac2{25}K_{22}-\frac1{90}(K_{21}+K_{17})\Bigr]\,,\\
+&D_8^{(0)} =\frac{\tau^{ab}|p|}{\pi^2N} \Bigl[\frac1{180}K_{10}-\frac{13}{180}K_{13}+\frac{59}{900}K_{22}+\frac{23}{900}(K_{21}+K_{17})\notag\\
+&\quad{}+\frac1{60}\left(\frac1\Delta-2\log p^2\right)(2K_{22}-K_{21}-K_{17})\Bigr]\,,\label{eq:tjj-hard-diagrams}\\
+&D_i^{(0)}=0\,,\qquad i=9,10,11\,.
+\end{align}
+\end{adjustwidth}
+\endgroup
+The equality between $D_1^{(0)}$ and $D_3^{(0)}$ holds at $q=0$.
+At nonzero $q$, the crossed placements instead exchange
+$(a,\mu,p)$ with $(b,\nu,-p-q)$.
+This exchange also relates $D_5$ and $D_6$.
+
+\subsubsection{Contributions from soft momentum regions}
+
+
+The linear terms are
+\begingroup\allowdisplaybreaks
+\begin{adjustwidth}{-5mm}{-5mm}
+\small
+\begin{align}
+&D_1^{\mathrm{soft},(1)}=D_3^{\mathrm{soft},(1)} =-\frac{\tau^{ab}|q|}{48\pi^2N}K_{5}\,,\\
+&D_4^{\mathrm{soft},(1)} =\frac{\tau^{ab}|q|}{120\pi^2N}K_{5}\,,\\
+&D_7^{\mathrm{soft},(1)} =\frac{\tau^{ab}|q|}{60\pi^2N}K_{5}\,,\\
+&D_9^{\mathrm{soft},(1)} =\frac{\tau^{ab}|q|}{24\pi^2N}K_{5}\,,\\
+&D_{10}^{\mathrm{soft},(1)} =-\frac{\tau^{ab}|q|}{120\pi^2N}K_{5}\,,\\
+&D_{11}^{\mathrm{soft},(1)} =-\frac{\tau^{ab}|q|}{60\pi^2N}K_{5}\,,\\
+&D_i^{\mathrm{soft},(1)}=0\,,\qquad i=0,2,5,6,8\,.
+\end{align}
+\end{adjustwidth}
+\endgroup
+The quadratic terms distinguish the two self-energy placements adjacent to $T$:
+\begingroup\allowdisplaybreaks
+\begin{adjustwidth}{-5mm}{-5mm}
+\small
+\begin{align}
+&D_1^{\mathrm{soft},(2)} =\frac{\tau^{ab}|q|^2}{144\pi^2N|p|} \left(K_{3}+4K_{4}-WK_{5}+2K_{9}-2K_{15}-2K_{19}\right)\,,\\
+&D_3^{\mathrm{soft},(2)} =\frac{\tau^{ab}|q|^2}{144\pi^2N|p|} \left(-7K_{3}-4K_{4}+7WK_{5}-2K_{9}+2K_{15}+2K_{19}\right)\,,\\
+&D_4^{\mathrm{soft},(2)} =\frac{\tau^{ab}|q|^2}{120\pi^2N|p|}(K_{3}-WK_{5})\,,\\
+&D_7^{\mathrm{soft},(2)} =\frac{\tau^{ab}|q|^2}{60\pi^2N|p|}(K_{3}-WK_{5})\,,\\
+&D_9^{\mathrm{soft},(2)} =\frac{\tau^{ab}|q|^2}{24\pi^2N|p|}(K_{3}-WK_{5})\,,\\
+&D_{10}^{\mathrm{soft},(2)} =-\frac{\tau^{ab}|q|^2}{120\pi^2N|p|}(K_{3}-WK_{5})\,,\\
+&D_{11}^{\mathrm{soft},(2)} =-\frac{\tau^{ab}|q|^2}{60\pi^2N|p|}(K_{3}-WK_{5})\,,\\
+&D_i^{\mathrm{soft},(2)}=0\,,\qquad i=0,2,5,6,8\,.
+\end{align}
+\end{adjustwidth}
+\endgroup
+The difference between $D_1$ and $D_3$ follows from exchanging the complete
+current momenta, including the shift $p\mapsto-p-q$.
+This shift also enters their cubic terms.
+
+The results for Fig.~\ref{fig:tjj} are
+\begingroup\allowdisplaybreaks
+\begin{adjustwidth}{-5mm}{-5mm}
+\small
+\begin{align}
+&D_0^{\mathrm{soft},(3)} =\frac{\tau^{ab}|q|^3}{128|p|^2}\Bigl[\bigl(K_{1}+K_{2}+K_{7}+K_{8}-K_{14}\bigr)\notag\\
+&\quad{}-\bigl(K_{17}+K_{18}+K_{21}-K_{22}\bigr)-W\,\bigl(K_{3}+K_{4}-K_{15}-K_{19}\bigr)\notag\\
+&\quad{}+\bigl(W^{2} - 1\bigr)\,K_{5}-2 W\,K_{9}+2\,K_{13}\Bigr]\,,\\[4pt]
+&D_1^{\mathrm{soft},(3)} =\frac{\tau^{ab}|q|^3}{1152\pi^2N|p|^2}\Bigl[\bigl(-\frac{12}{\Delta} +12\log q^2 -23\bigr)\,K_{1}\notag\\
+&\quad{}+3\bigl(-\frac{4}{\Delta} +4\log q^2 +3\bigr)\,K_{2}+W\bigl(\frac{12}{\Delta} -12\log q^2 -17\bigr)\,K_{3}\notag\\
+&\quad{}+3 W\bigl(\frac{4}{\Delta} -4\log q^2 -3\bigr)\,K_{4}+\bigl(\frac{12 \left(1 - W^{2}\right)}{\Delta} +12 \left(W^{2} - 1\right)\log q^2 +17 W^{2} + 23\bigr)\,K_{5}\notag\\
+&\quad{}+\bigl(-\frac{12}{\Delta} +12\log q^2 -13\bigr)\,\bigl(K_{7}-K_{18}\bigr)\notag\\
+&\quad{}+\bigl(-\frac{12}{\Delta} +12\log q^2 -29\bigr)\,\bigl(K_{8}-K_{14}\bigr)+2 W\bigl(\frac{12}{\Delta} -12\log q^2 +13\bigr)\,K_{9}\notag\\
+&\quad{}+6\bigl(-\frac{4}{\Delta} +4\log q^2 -11\bigr)\,K_{13}+W\bigl(-\frac{12}{\Delta} +12\log q^2 -13\bigr)\,\bigl(K_{15}+K_{19}\bigr)\notag\\
+&\quad{}+3\bigl(\frac{4}{\Delta} -4\log q^2 +11\bigr)\,\bigl(K_{17}+K_{21}-K_{22}\bigr)\Bigr]\,,\\[4pt]
+&D_2^{\mathrm{soft},(3)} =\frac{\tau^{ab}|q|^3}{576\pi^2N|p|^2}\Bigl[2\bigl(-\frac{3}{\Delta} +3\log p^2 -2\bigr)\,\bigl(K_{1}+K_{2}-K_{14}-K_{18}+K_{22}\bigr)\notag\\
+&\quad{}+2 W\bigl(\frac{3}{\Delta} -3\log p^2 +5\bigr)\,\bigl(K_{3}+K_{4}-K_{15}-K_{19}\bigr)+\bigl(\frac{6 \left(1 - W^{2}\right)}{\Delta} +6 \left(W^{2} - 1\right)\log p^2 +7 - 13 W^{2}\bigr)\,K_{5}\notag\\
+&\quad{}+2\bigl(-\frac{3}{\Delta} +3\log p^2 -5\bigr)\,\bigl(K_{7}+K_{8}-K_{17}-K_{21}\bigr)+2 W\bigl(\frac{6}{\Delta} -6\log p^2 +13\bigr)\,K_{9}\notag\\
+&\quad{}+2\bigl(-\frac{6}{\Delta} +6\log p^2 -13\bigr)\,K_{13}\Bigr]\,,\\[4pt]
+&D_3^{\mathrm{soft},(3)} =\frac{\tau^{ab}|q|^3}{1152\pi^2N|p|^2}\Bigl[\bigl(-\frac{12}{\Delta} +12\log q^2 -23\bigr)\,K_{1}\notag\\
+&\quad{}+\bigl(-\frac{12}{\Delta} +12\log q^2 -55\bigr)\,K_{2}+3 W\bigl(\frac{4}{\Delta} -4\log q^2 +37\bigr)\,K_{3}\notag\\
+&\quad{}+W\bigl(\frac{12}{\Delta} -12\log q^2 +55\bigr)\,K_{4}+\bigl(\frac{12 \left(1 - W^{2}\right)}{\Delta} +12 \left(W^{2} - 1\right)\log q^2 +23 - 111 W^{2}\bigr)\,K_{5}\notag\\
+&\quad{}+3\bigl(-\frac{4}{\Delta} +4\log q^2 -15\bigr)\,\bigl(K_{7}-K_{18}\bigr)\notag\\
+&\quad{}+\bigl(-\frac{12}{\Delta} +12\log q^2 -29\bigr)\,\bigl(K_{8}-K_{14}\bigr)+6 W\bigl(\frac{4}{\Delta} -4\log q^2 +15\bigr)\,K_{9}\notag\\
+&\quad{}+6\bigl(-\frac{4}{\Delta} +4\log q^2 -11\bigr)\,K_{13}+3 W\bigl(-\frac{4}{\Delta} +4\log q^2 -15\bigr)\,\bigl(K_{15}+K_{19}\bigr)\notag\\
+&\quad{}+3\bigl(\frac{4}{\Delta} -4\log q^2 +11\bigr)\,\bigl(K_{17}+K_{21}-K_{22}\bigr)\Bigr]\,,\\[4pt]
+&D_4^{\mathrm{soft},(3)} =\frac{\tau^{ab}|q|^3}{14400\pi^2N|p|^2}\Bigl[\bigl(\frac{30}{\Delta} +30\log p^2 -60\log q^2 +20 W^{2} + 107\bigr)\,K_{1}\notag\\
+&\quad{}+3\bigl(\frac{10}{\Delta} +10\log p^2 -20\log q^2 +29\bigr)\,\bigl(K_{2}-K_{17}-K_{21}\bigr)+W\bigl(-\frac{30}{\Delta} -30\log p^2 +60\log q^2 -157\bigr)\,K_{3}\notag\\
+&\quad{}+W\bigl(-\frac{30}{\Delta} -30\log p^2 +60\log q^2 -37\bigr)\,K_{4}\notag\\
+&\quad{}+2\bigl(\frac{15 \left(W^{2} - 1\right)}{\Delta} +15 \left(W^{2} - 1\right)\log p^2 +30 \left(1 - W^{2}\right)\log q^2 +81 W^{2} - 16\bigr)\,K_{5}-40 W\,K_{6}\notag\\
+&\quad{}+\bigl(\frac{30}{\Delta} +30\log p^2 -60\log q^2 +67\bigr)\,\bigl(K_{7}+K_{8}\bigr)+12 W\bigl(-\frac{5}{\Delta} -5\log p^2 +10\log q^2 -12\bigr)\,K_{9}+40\,K_{10}\notag\\
+&\quad{}+4\bigl(\frac{15}{\Delta} +15\log p^2 -30\log q^2 +46\bigr)\,K_{13}+3\bigl(-\frac{10}{\Delta} -10\log p^2 +20\log q^2 -39\bigr)\,\bigl(K_{14}+K_{18}\bigr)\notag\\
+&\quad{}+W\bigl(\frac{30}{\Delta} +30\log p^2 -60\log q^2 +67\bigr)\,\bigl(K_{15}+K_{19}\bigr)+\bigl(\frac{30}{\Delta} +30\log p^2 -60\log q^2 +137\bigr)\,K_{22}\Bigr]\,,\\[4pt]
+&D_5^{\mathrm{soft},(3)} =\frac{\tau^{ab}|q|^3}{576\pi^2N|p|^2}\Bigl[2\bigl(\frac{3}{\Delta} -3\log p^2 -4\bigr)\,\bigl(K_{1}+K_{2}-K_{14}-K_{18}+K_{22}\bigr)\notag\\
+&\quad{}+6 W\bigl(-\frac{1}{\Delta} +\log p^2 +1\bigr)\,\bigl(K_{3}-K_{15}\bigr)+2 W\bigl(-\frac{3}{\Delta} +3\log p^2 +1\bigr)\,\bigl(K_{4}-K_{19}\bigr)\notag\\
+&\quad{}+\bigl(\frac{6 \left(W^{2} - 1\right)}{\Delta} +6 \left(1 - W^{2}\right)\log p^2 +5 - 3 W^{2}\bigr)\,K_{5}+6\bigl(\frac{1}{\Delta} -\log p^2 -1\bigr)\,\bigl(K_{7}-K_{17}\bigr)\notag\\
+&\quad{}+2\bigl(\frac{3}{\Delta} -3\log p^2 -1\bigr)\,\bigl(K_{8}-K_{21}\bigr)+6 W\bigl(-\frac{2}{\Delta} +2\log p^2 +1\bigr)\,K_{9}+6\bigl(\frac{2}{\Delta} -2\log p^2 -1\bigr)\,K_{13}\Bigr]\,,\\[4pt]
+&D_6^{\mathrm{soft},(3)}=\left.D_5^{\mathrm{soft},(3)}\right|_{\mu\leftrightarrow\nu}\,,\\[4pt]
+&D_7^{\mathrm{soft},(3)} =\frac{\tau^{ab}|q|^3}{3600\pi^2N|p|^2}\Bigl[\bigl(\frac{15}{\Delta} +30\log p^2 -60\log q^2 +20 W^{2} + 182\bigr)\,K_{1}\notag\\
+&\quad{}+3\bigl(\frac{5}{\Delta} +10\log p^2 -20\log q^2 +34\bigr)\,K_{2}\notag\\
+&\quad{}+W\bigl(-\frac{15}{\Delta} -30\log p^2 +60\log q^2 -112\bigr)\,\bigl(K_{3}-K_{15}-K_{19}\bigr)+W\bigl(-\frac{15}{\Delta} -30\log p^2 +60\log q^2 -52\bigr)\,K_{4}\notag\\
+&\quad{}+\bigl(\frac{15 \left(W^{2} - 1\right)}{\Delta} +30 \left(W^{2} - 1\right)\log p^2 +60 \left(1 - W^{2}\right)\log q^2 +117 W^{2} - 107\bigr)\,K_{5}-40 W K_{6}\notag\\
+&\quad{}+\bigl(\frac{15}{\Delta} +30\log p^2 -60\log q^2 +112\bigr)\,\bigl(K_{7}+K_{8}\bigr)+6 W\bigl(-\frac{5}{\Delta} -10\log p^2 +20\log q^2 -39\bigr)\,K_{9}+40\,K_{10}\notag\\
+&\quad{}+2\bigl(\frac{15}{\Delta} +30\log p^2 -60\log q^2 +137\bigr)\,K_{13}+3\bigl(-\frac{5}{\Delta} -10\log p^2 +20\log q^2 -54\bigr)\,\bigl(K_{14}+K_{18}\bigr)\notag\\
+&\quad{}+3\bigl(-\frac{5}{\Delta} -10\log p^2 +20\log q^2 -44\bigr)\,\bigl(K_{17}+K_{21}\bigr)+\bigl(\frac{15}{\Delta} +30\log p^2 -60\log q^2 +182\bigr)\,K_{22}\Bigr]\,,\\[4pt]
+&D_8^{\mathrm{soft},(3)} =\frac{\tau^{ab}|q|^3}{1152\pi^2N|p|^2}\Bigl[-\bigl(- 9 \pi^{2} W^{2} + 88 W^{2} - 9 \pi^{2} + 96\bigr)\,K_{1}-8\,\bigl(K_{2}-K_{7}-K_{8}-K_{14}+K_{17}\bigr)\notag\\
+&\quad{}+8\,\bigl(K_{18}-K_{21}-K_{22}\bigr)-8 W\,\bigl(K_{3}+K_{4}-K_{15}-K_{19}\bigr)+\bigl(- 9 \pi^{2} W^{2} + 88 W^{2} - 9 \pi^{2} + 72\bigr)\,K_{5}\notag\\
+&\quad{}+\bigl(- 18 \pi^{2} W + 176 W\bigr)\,\bigl(K_{6}-K_{9}\bigr)-\bigl(176 - 18 \pi^{2}\bigr)\,\bigl(K_{10}-K_{13}\bigr)\Bigr]\,,\\[4pt]
+&D_9^{\mathrm{soft},(3)} =\frac{\tau^{ab}|q|^3}{48\pi^2N|p|^2} \Bigl[-K_{1}+K_{2}-3WK_{3}-WK_{4}+(1+3W^2)K_{5}\Bigr]\,,\\[4pt]
+&D_{10}^{\mathrm{soft},(3)} =-\frac{\tau^{ab}|q|^3}{240\pi^2N|p|^2} \Bigl[-K_{1}+K_{2}-3WK_{3}-WK_{4}+(1+3W^2)K_{5}\Bigr]\,,\\[4pt]
+&D_{11}^{\mathrm{soft},(3)} =-\frac{\tau^{ab}|q|^3}{120\pi^2N|p|^2} \Bigl[-K_{1}+K_{2}-3WK_{3}-WK_{4}+(1+3W^2)K_{5}\Bigr]\,.
+\end{align}
+\end{adjustwidth}
+\endgroup
+The linear and quadratic contributions cancel in the sum of the diagrams.
+Adding the stress-tensor counterterm to the cubic contributions gives eq.~\eqref{eq:on-tjj-soft}.
+
+\subsubsection{Contact diagrams}
+\label{app:contact-results}
+
+The results for $C_1$ and $C_3$ include both self-energy placements.
+
+The current diagrams carry flavor indices $a,b$ and spacetime indices $\mu,\nu$.
+With these indices suppressed on $C_i$, their contributions are
+\begin{align}
+C_0
+&=-\frac{\tau^{ab}|p|}{32}
+\left(\delta_{\mu\nu}-\frac{p_\mu p_\nu}{p^2}\right)\,,\\
+C_1
+&=\frac{\tau^{ab}|p|}{12\pi^2N}
+\left[\left(\frac1\Delta-\log p^2+\frac{13}{6}\right)\delta_{\mu\nu}
+-\left(\frac1\Delta-\log p^2+\frac76\right)\frac{p_\mu p_\nu}{p^2}\right]\,,\\
+C_2
+&=\frac{\tau^{ab}|p|}{12\pi^2N}
+\left[-\left(\frac1\Delta-\log p^2-\frac12\right)\delta_{\mu\nu}
++\left(\frac1\Delta-\log p^2-\frac32\right)\frac{p_\mu p_\nu}{p^2}\right]\,.
+\label{eq:contact-current-diagrams}
+\end{align}
+The poles and logarithms cancel between $C_1$ and $C_2$.
+Their sum is transverse. Adding $C_0$ gives
+\begin{equation}
+\langle J_\mu^a(p)J_\nu^b(-p)\rangle
+=-\frac{\tau^{ab}|p|}{32}
+\left(1-\frac{64}{9\pi^2N}\right)
+\left(\delta_{\mu\nu}-\frac{p_\mu p_\nu}{p^2}\right)
++O(1/N^2)\,.
+\end{equation}
+The second mixed contact uses these results with $p\mapsto p+q$.
+
+The insertion $\phi_i\phi_i$ includes the sum over all $N$ scalar components.
+We include this flavor trace in $C_3,C_4,C_5$, so their first nonzero terms are of order $N^0$.
+With the stress-tensor indices $\alpha,\beta$ suppressed on $C_i$, these terms are
+\begin{align}
+C_3
+&=-\frac{1}{24\pi^2|q|}
+\left(q_\alpha q_\beta-\frac{q^2}{3}\delta_{\alpha\beta}\right)\,,\\
+C_4
+&=\frac{1}{120\pi^2|q|}
+\left(q_\alpha q_\beta-\frac{q^2}{3}\delta_{\alpha\beta}\right)\,,\\
+C_5
+&=\frac{1}{60\pi^2|q|}
+\left(q_\alpha q_\beta-\frac{q^2}{3}\delta_{\alpha\beta}\right)\,.
+\label{eq:contact-scalar-diagrams}
+\end{align}
+These terms are finite and traceless in $\alpha,\beta$.
+Their sum is
+\begin{equation}
+C_3+C_4+C_5
+=-\frac{1}{60\pi^2|q|}
+\left(q_\alpha q_\beta-\frac{q^2}{3}\delta_{\alpha\beta}\right)\,.
+\end{equation}
+The diagrams $C_6,C_7,C_8$ in the lower row of
+figure~\ref{fig:tjj-contacts} complete this partial sum.
+For $O=\phi_i\phi_i$, the leading free bilinear bubble is
+\begin{equation}
+\langle O(q)O(-q)\rangle_0'=\frac{N}{4|q|}.
+\end{equation}
+To obtain $C_{i+3}$ from $C_i$, $i=3,4,5$, replace its external $O$
+insertion by a $\sigma\phi\phi$ vertex and connect this vertex through
+one auxiliary-field propagator to a free matter bubble carrying $O$.
+The factor $-1/2$ replaces an $O$ insertion by the interaction vertex
+from $\exp(-S_{\ON})$. Using the propagator in eq.~\eqref{eq:on-rules},
+the finite nonlocal terms at the displayed order give
+\begin{equation}
+ C_{i+3}
+ =\left(-\frac12 C_i\right)
+  \left(-\frac{16|q|}{N}\right)
+  \left(-\frac{N}{8|q|}\right)
+ =-C_i,\qquad i=3,4,5.
+ \label{eq:on-tjj-mixed-contact-pairs}
+\end{equation}
+The last factor is the free bilinear bubble with one $O$ insertion
+replaced by the interaction vertex. The self-energy placements included
+in $C_3$ are also included in $C_6$.
+The local contributions of the mixed subgraphs are kept until the
+complete graphs are assembled and the regulator is removed.
+Consequently,
+\begin{equation}
+ \sum_{i=3}^{8}C_i=0,\qquad
+ -\frac{\tau^{ab}}{N}\delta_{\mu\nu}\sum_{i=3}^{8}C_i=0.
+ \label{eq:on-tjj-mixed-contact-cancellation}
+\end{equation}
+These equalities concern the nonlocal terms at order $N^0$ in the
+mixed kernels, or order $1/N$ after the singlet contact attachment.
+Local contact terms follow the common prescription of
+section~\ref{sec:background}.
+
+\subsection{\texorpdfstring{$O(N)$ model: $\TTT$}{O(N) model: TTT}}
+\label{app:ttt-results}
+The formulas below give the individual contributions.
+At order $q^0$, they include $D_0,\ldots,D_{12}$ and the additional cyclic
+assignments of $D_7,D_8$.
+The contributions from soft momentum regions are listed through cubic order.
+At cubic order in the soft contribution, the two additional cyclic
+assignments of $D_7$ and $D_8$ are given as a combined sum.
+\subsubsection{Terms independent of the soft momentum}
+
+The terms independent of $q$ depend only on $V$ and use $L_1,\ldots,L_{11}$.
+The results for
+Fig.~\ref{fig:ttt} are
+\begingroup\allowdisplaybreaks
+\begin{adjustwidth}{-5mm}{-5mm}
+\small
+\begin{align}
+&D_{0}^{(0)}=\frac{N|p|^3}{512}\Bigl[L_{1}+4L_{2}-6L_{4}+2L_{6}-8L_{9}+8L_{10}+2L_{11}\Bigr]\,.\\[3pt]
+&D_{1}^{(0)}=D_3^{(0)}=-\frac{|p|^3}{23040 \pi^2}\Biggl[\Bigl(\frac{60}{\Delta}-60\log p^2+39\Bigr)L_{1}+\Bigl(\frac{240}{\Delta}-240\log p^2-316\Bigr)L_{2}-16L_{3}\notag\\
+&\quad{}+\Bigl(-\frac{360}{\Delta}+360\log p^2-318\Bigr)L_{4}+288L_{5}+\Bigl(\frac{120}{\Delta}-120\log p^2+102\Bigr)L_{6}-16L_{7}+288L_{8}\notag\\
+&\quad{}+\Bigl(-\frac{480}{\Delta}+480\log p^2-1032\Bigr)L_{9}+\Bigl(\frac{480}{\Delta}-480\log p^2+936\Bigr)L_{10}+\Bigl(\frac{120}{\Delta}-120\log p^2+102\Bigr)L_{11}\Biggr]\,.\\[3pt]
+&D_{2}^{(0)}=-\frac{|p|^3}{23040 \pi^2}\Biggl[\Bigl(\frac{60}{\Delta}-60\log p^2+251\Bigr)L_{1}+\Bigl(\frac{240}{\Delta}-240\log p^2+276\Bigr)L_{2}+16L_{3}\notag\\
+&\quad{}+\Bigl(-\frac{360}{\Delta}+360\log p^2-822\Bigr)L_{4}-288L_{5}+\Bigl(\frac{120}{\Delta}-120\log p^2+238\Bigr)L_{6}+16L_{7}-288L_{8}\notag\\
+&\quad{}+\Bigl(-\frac{480}{\Delta}+480\log p^2-808\Bigr)L_{9}+\Bigl(\frac{480}{\Delta}-480\log p^2+1224\Bigr)L_{10}+\Bigl(\frac{120}{\Delta}-120\log p^2+238\Bigr)L_{11}\Biggr]\,.\\[3pt]
+&D_{4}^{(0)}=\frac{|p|^3}{115200 \pi^2}\Biggl[\Bigl(\frac{60}{\Delta}-60\log p^2+3\Bigr)L_{1}+\Bigl(\frac{240}{\Delta}-240\log p^2-460\Bigr)L_{2}-16L_{3}\notag\\
+&\quad{}+\Bigl(-\frac{360}{\Delta}+360\log p^2-102\Bigr)L_{4}+288L_{5}+\Bigl(\frac{120}{\Delta}-120\log p^2+30\Bigr)L_{6}-16L_{7}+288L_{8}\notag\\
+&\quad{}+\Bigl(-\frac{480}{\Delta}+480\log p^2-744\Bigr)L_{9}+\Bigl(\frac{480}{\Delta}-480\log p^2+648\Bigr)L_{10}+\Bigl(\frac{120}{\Delta}-120\log p^2+30\Bigr)L_{11}\Biggr]\,.\\[3pt]
+&D_{5}^{(0)}=\frac{|p|^3}{5644800 \pi^2}\Biggl[\Bigl(\frac{2940}{\Delta}-2940\log p^2+7819\Bigr)L_{1}+\Bigl(\frac{11760}{\Delta}-11760\log p^2-1036\Bigr)L_{2}-5936L_{3}\notag\\
+&\quad{}+\Bigl(-\frac{17640}{\Delta}+17640\log p^2-23478\Bigr)L_{4}+6048L_{5}+\Bigl(\frac{5880}{\Delta}-5880\log p^2+8078\Bigr)L_{6}\notag\\
+&\quad{}+\Bigl(\frac{6720}{\Delta}-6720\log p^2-1664\Bigr)L_{7}+\Bigl(-\frac{13440}{\Delta}+13440\log p^2-23552\Bigr)L_{8}\notag\\
+&\quad{}+\Bigl(-\frac{36960}{\Delta}+36960\log p^2-58440\Bigr)L_{9}+\Bigl(\frac{36960}{\Delta}-36960\log p^2+69416\Bigr)L_{10}\notag\\
+&\quad{}+\Bigl(\frac{12600}{\Delta}-12600\log p^2+16382\Bigr)L_{11}\Biggr]\,.\\[3pt]
+&D_{7}^{(0)}=\frac{|p|^3}{28800 \pi^2}\Biggl[\Bigl(\frac{30}{\Delta}-60\log p^2+93\Bigr)L_{1}+\Bigl(\frac{120}{\Delta}-240\log p^2-100\Bigr)L_{2}-16L_{3}\notag\\
+&\quad{}+\Bigl(-\frac{180}{\Delta}+360\log p^2-642\Bigr)L_{4}+288L_{5}+\Bigl(\frac{60}{\Delta}-120\log p^2+210\Bigr)L_{6}-16L_{7}+288L_{8}\notag\\
+&\quad{}+\Bigl(-\frac{240}{\Delta}+480\log p^2-1464\Bigr)L_{9}+\Bigl(\frac{240}{\Delta}-480\log p^2+1368\Bigr)L_{10}+\Bigl(\frac{60}{\Delta}-120\log p^2+210\Bigr)L_{11}\Biggr]\,.\\[3pt]
+&D_{8}^{(0)}=-\frac{|p|^3}{705600 \pi^2}\Biggl[301L_{1}+476L_{2}+\Bigl(\frac{420}{\Delta}-840\log p^2+730\Bigr)L_{3}\notag\\
+&\quad{}+378L_{4}+\Bigl(-\frac{840}{\Delta}+1680\log p^2-5548\Bigr)L_{5}\notag\\
+&\quad{}+\Bigl(\frac{420}{\Delta}-840\log p^2+2900\Bigr)L_{6}+\Bigl(\frac{420}{\Delta}-840\log p^2+730\Bigr)L_{7}+\Bigl(-\frac{840}{\Delta}+1680\log p^2-5548\Bigr)L_{8}\notag\\
+&\quad{}+\Bigl(-\frac{1680}{\Delta}+3360\log p^2-11040\Bigr)L_{9}+\Bigl(\frac{1680}{\Delta}-3360\log p^2+11824\Bigr)L_{10}\notag\\
+&\quad{}+\Bigl(\frac{420}{\Delta}-840\log p^2+2900\Bigr)L_{11}\Biggr]\,.
+\end{align}
+\end{adjustwidth}
+\endgroup
+
+The remaining reflected vertex correction is
+\begin{adjustwidth}{-5mm}{-5mm}
+\small
+\begin{equation}
+D_6^{(0)}
+=\left.D_5^{(0)}\right|_{\mu\leftrightarrow\rho,\,\nu\leftrightarrow\sigma}\,.
+\end{equation}
+\end{adjustwidth}
+The formulas for $D_7$ and $D_8$ refer to the displayed assignment with $T(q)$ on the triangle.
+Their other cyclic assignments are given below.
+
+The bridge diagrams have the finite hard coefficients
+\begin{equation}
+ D_9^{(0)}=-\frac{|p|^3}{96\pi^2}(L_6+L_{11}),\qquad
+ D_{10}^{(0)}=-\frac15D_9^{(0)},\qquad
+ D_{11}^{(0)}=-\frac25D_9^{(0)}.
+ \label{eq:on-ttt-hard-bridges}
+\end{equation}
+These expressions include all external assignments.
+The assignment with the corrected mixed two-point function on the soft
+stress-tensor leg has no term independent of $q$ from the hard momentum region.
+The two hard-leg assignments give the displayed coefficients.
+Their relative factors follow from the three mixed two-point diagrams in
+eq.~\eqref{eq:on-contact-mixed-diagrams}.
+
+The diagram $D_{12}$, which contains three scalar loops, gives
+\begingroup\small\allowdisplaybreaks[0]
+\begin{align}
+ D_{12}^{(0)}&=\frac{|p|^3}{705600\pi^2}\Bigl[\notag\\
+ &\quad{}-2807L_{1}-9772L_{2}\notag\\
+ &\quad{}+\Bigl(-\frac{560}{\Delta }+1680 \log p^2+2320\Bigr)\bigl(L_{3}+L_{7}\bigr)+12474L_{4}\notag\\
+ &\quad{}+\Bigl(\frac{1120}{\Delta }-3360 \log p^2+3536\Bigr)\bigl(L_{5}+L_{8}\bigr)+\Bigl(-\frac{560}{\Delta }+1680 \log p^2-6430\Bigr)\bigl(L_{6}+L_{11}\bigr)\notag\\
+ &\quad{}+\Bigl(\frac{2240}{\Delta }-6720 \log p^2+24600\Bigr)L_{9}+\Bigl(-\frac{2240}{\Delta }+6720 \log p^2-26168\Bigr)L_{10}\Bigr].
+ \label{eq:on-ttt-hard-ring}
+\end{align}
+\endgroup
+
+\begin{samepage}
+The additional cyclic assignments place the hard stress tensor on the
+triangle of $D_7$ or $D_8$.
+Expanding these assignments before taking $q\to0$ gives
+\begingroup\small\allowdisplaybreaks[0]
+\begin{align}
+ (D_7)_{\mathrm{cyc}}^{(0)}&=-\frac{|p|^3}{705600\pi^2}\Bigl[\notag\\
+ &\quad{}\Bigl(-\frac{1470}{\Delta }+2940 \log p^2-12229\Bigr)L_{1}+\Bigl(-\frac{5880}{\Delta }+11760 \log p^2-16604\Bigr)L_{2}\notag\\
+ &\quad{}+\Bigl(-\frac{1680}{\Delta }+3360 \log p^2+3800\Bigr)\bigl(L_{3}+L_{7}\bigr)+\Bigl(\frac{8820}{\Delta }-17640 \log p^2+49938\Bigr)L_{4}\notag\\
+ &\quad{}+\Bigl(\frac{3360}{\Delta }-6720 \log p^2+8752\Bigr)\bigl(L_{5}+L_{8}\bigr)+\Bigl(-\frac{4620}{\Delta }+9240 \log p^2-23990\Bigr)\bigl(L_{6}+L_{11}\bigr)\notag\\
+ &\quad{}+\Bigl(\frac{18480}{\Delta }-36960 \log p^2+93720\Bigr)L_{9}+\Bigl(-\frac{18480}{\Delta }+36960 \log p^2-104696\Bigr)L_{10}\Bigr].
+ \label{eq:on-ttt-hard-cyclic-seven}
+\end{align}
+\begin{align}
+ (D_8)_{\mathrm{cyc}}^{(0)}&=\frac{|p|^3}{352800\pi^2}\Bigl[\notag\\
+ &\quad{}-301L_{1}-476L_{2}\notag\\
+ &\quad{}+\Bigl(-\frac{420}{\Delta }+840 \log p^2-100\Bigr)\bigl(L_{3}+L_{7}\bigr)-378L_{4}\notag\\
+ &\quad{}+\Bigl(\frac{840}{\Delta }-1680 \log p^2+4288\Bigr)\bigl(L_{5}+L_{8}\bigr)+\Bigl(-\frac{420}{\Delta }+840 \log p^2-2270\Bigr)\bigl(L_{6}+L_{11}\bigr)\notag\\
+ &\quad{}+\Bigl(\frac{1680}{\Delta }-3360 \log p^2+8520\Bigr)L_{9}+\Bigl(-\frac{1680}{\Delta }+3360 \log p^2-9304\Bigr)L_{10}\Bigr].
+ \label{eq:on-ttt-hard-cyclic-eight}
+\end{align}
+\endgroup
+\end{samepage}
+Each cyclic coefficient includes the two assignments beyond the one
+displayed in figure~\ref{fig:ttt}.
+The formulas give the pole and finite terms as $\Delta\to0$.
+The finite terms include the products of regulator poles with the
+regulator-dependent factors from the auxiliary-field propagators.
+Together with the preceding diagrams, the contact terms in
+appendix~\ref{app:on-ttt-contacts}, and the source correction in
+eq.~\eqref{eq:scalar-source-correction}, these coefficients reproduce
+eq.~\eqref{eq:on-ttt-hard}.
+All regulator poles and logarithms cancel in that sum.
+
+
+\subsubsection{Contributions from soft momentum regions}
+
+The bridge results $D_9,D_{10},D_{11}$ include all three external assignments.
+The results for $D_7,D_8$ initially refer to the displayed assignment with $T(q)$ on the triangle.
+Their additional cyclic terms are given together below.
+
+The linear terms are
+\begingroup\allowdisplaybreaks
+\begin{adjustwidth}{-5mm}{-5mm}
+\small
+\begin{align}
+&D_{1}^{\mathrm{soft},(1)}=-\frac{|q||p|^2}{768 \pi^2}L_{15}\,.\\[3pt]
+&D_{3}^{\mathrm{soft},(1)}=-\frac{|q||p|^2}{768 \pi^2}L_{15}\,.\\[3pt]
+&D_{4}^{\mathrm{soft},(1)}=\frac{|q||p|^2}{1920 \pi^2}L_{15}\,.\\[3pt]
+&D_{7}^{\mathrm{soft},(1)}=\frac{|q||p|^2}{960 \pi^2}L_{15}\,.\\[3pt]
+&D_{9}^{\mathrm{soft},(1)}=\frac{|q||p|^2}{384 \pi^2}L_{15}\,.\\[3pt]
+&D_i^{\mathrm{soft},(1)}=0\,,\qquad i=0,2,5,6,8,12\,.
+\end{align}
+\end{adjustwidth}
+\endgroup
+\begin{adjustwidth}{-5mm}{-5mm}
+\small
+\begin{equation}
+D_{10}^{\mathrm{soft},(1)}=-\frac15D_9^{\mathrm{soft},(1)}\,,\qquad
+D_{11}^{\mathrm{soft},(1)}=-\frac25D_9^{\mathrm{soft},(1)}\,.
+\end{equation}
+\end{adjustwidth}
+
+The quadratic terms are
+\begingroup\allowdisplaybreaks
+\begin{adjustwidth}{-5mm}{-5mm}
+\small
+\begin{align}
+&D_{1}^{\mathrm{soft},(2)}=-\frac{|q|^2|p|}{2304 \pi^2}\Bigl[-4L_{12}+WL_{15}-4L_{16}-22L_{18}+16L_{28}+16L_{35}\Bigr]\,.\\[3pt]
+&D_{3}^{\mathrm{soft},(2)}=\frac{|q|^2|p|}{2304 \pi^2}\Bigl[-4L_{12}+7 WL_{15}-28L_{16}-10L_{18}+16L_{28}+16L_{35}\Bigr]\,.\\[3pt]
+&D_{4}^{\mathrm{soft},(2)}=-\frac{|q|^2|p|}{1920 \pi^2}\Bigl[WL_{15}-4L_{16}+2L_{18}\Bigr]\,.\\[3pt]
+&D_{7}^{\mathrm{soft},(2)}=-\frac{|q|^2|p|}{960 \pi^2}\Bigl[WL_{15}-4L_{16}+2L_{18}\Bigr]\,.\\[3pt]
+&D_{9}^{\mathrm{soft},(2)}=-\frac{|q|^2|p|}{384 \pi^2}\Bigl[WL_{15}-4L_{16}+2L_{18}\Bigr]\,.\\[3pt]
+&D_i^{\mathrm{soft},(2)}=0\,,\qquad i=0,2,5,6,8,12\,.
+\end{align}
+\end{adjustwidth}
+\endgroup
+\begin{adjustwidth}{-5mm}{-5mm}
+\small
+\begin{equation}
+D_{10}^{\mathrm{soft},(2)}=-\frac15D_9^{\mathrm{soft},(2)}\,,\qquad
+D_{11}^{\mathrm{soft},(2)}=-\frac25D_9^{\mathrm{soft},(2)}\,.
+\end{equation}
+\end{adjustwidth}
+
+The linear and quadratic terms cancel in the diagram sum:
+\begin{equation}
+\sum_{i=0}^{12}D_i^{\mathrm{soft},(1)}
+=\sum_{i=0}^{12}D_i^{\mathrm{soft},(2)}=0\,.
+\end{equation}
+
+The cubic terms are
+\begingroup\allowdisplaybreaks
+\begin{adjustwidth}{-5mm}{-5mm}
+\small
+\begin{align}
+&D_{0}^{\mathrm{soft},(3)}=\frac{N|q|^3}{2048}\Bigl[2L_{1}-8L_{3}+4L_{6}-8L_{7}\notag\\
+&\quad{}+32L_{9}+4L_{11}-4 WL_{12}+8L_{13}+8L_{14}+(W^2-7)L_{15}-4 WL_{16}\notag\\
+&\quad{}+2L_{17}-4 WL_{18}+16L_{19}+2L_{20}+16L_{24}+8 WL_{28}-8L_{29}-32L_{30}+8 WL_{35}-32L_{36}-8L_{37}\Bigr]\,.\\[3pt]
+&D_{1}^{\mathrm{soft},(3)}=-\frac{|q|^3}{18432 \pi^2}\Biggl[\Bigl(\frac{24}{\Delta}-24\log q^2+66\Bigr)L_{1}\notag\\
+&\quad{}+\Bigl(-\frac{96}{\Delta}+96\log q^2-264\Bigr)L_{3}+\Bigl(\frac{48}{\Delta}-48\log q^2+132\Bigr)L_{6}\notag\\
+&\quad{}+\Bigl(-\frac{96}{\Delta}+96\log q^2-264\Bigr)L_{7}+\Bigl(\frac{384}{\Delta}-384\log q^2+1056\Bigr)L_{9}+\Bigl(\frac{48}{\Delta}-48\log q^2+132\Bigr)L_{11}\notag\\
+&\quad{}+W \Bigl(-\frac{48}{\Delta}+48\log q^2-52\Bigr)L_{12}+\Bigl(\frac{96}{\Delta}-96\log q^2+104\Bigr)L_{13}+\Bigl(\frac{96}{\Delta}-96\log q^2+296\Bigr)L_{14}\notag\\
+&\quad{}+\biggl(-\frac{84}{\Delta}+W^2 \Bigl(\frac{12}{\Delta}-12\log q^2-17\Bigr)+84\log q^2-161\biggr)L_{15}+W \Bigl(-\frac{48}{\Delta}+48\log q^2+68\Bigr)L_{16}\notag\\
+&\quad{}+\Bigl(\frac{24}{\Delta}-24\log q^2-34\Bigr)L_{17}+W \Bigl(-\frac{48}{\Delta}+48\log q^2+20\Bigr)L_{18}+\Bigl(\frac{192}{\Delta}-192\log q^2-80\Bigr)L_{19}\notag\\
+&\quad{}+\Bigl(\frac{24}{\Delta}-24\log q^2+22\Bigr)L_{20}+\Bigl(\frac{192}{\Delta}-192\log q^2+368\Bigr)L_{24}+W \Bigl(\frac{96}{\Delta}-96\log q^2+104\Bigr)L_{28}\notag\\
+&\quad{}+\Bigl(-\frac{96}{\Delta}+96\log q^2-104\Bigr)L_{29}+\Bigl(-\frac{384}{\Delta}+384\log q^2-1184\Bigr)L_{30}+W \Bigl(\frac{96}{\Delta}-96\log q^2+104\Bigr)L_{35}\notag\\
+&\quad{}+\Bigl(-\frac{384}{\Delta}+384\log q^2-416\Bigr)L_{36}+\Bigl(-\frac{96}{\Delta}+96\log q^2-232\Bigr)L_{37}\Biggr]\,.\\[3pt]
+&D_{2}^{\mathrm{soft},(3)}=-\frac{|q|^3}{9216 \pi^2}\Biggl[\Bigl(\frac{12}{\Delta}-12\log p^2+26\Bigr)L_{1}+\Bigl(-\frac{48}{\Delta}+48\log p^2-80\Bigr)L_{3}+\Bigl(\frac{24}{\Delta}-24\log p^2+16\Bigr)L_{6}\notag\\
+&\quad{}+\Bigl(-\frac{48}{\Delta}+48\log p^2-80\Bigr)L_{7}+\Bigl(\frac{192}{\Delta}-192\log p^2+128\Bigr)L_{9}+\Bigl(\frac{24}{\Delta}-24\log p^2+16\Bigr)L_{11}\notag\\
+&\quad{}+W \Bigl(-\frac{24}{\Delta}+24\log p^2-52\Bigr)L_{12}+\Bigl(\frac{48}{\Delta}-48\log p^2+80\Bigr)L_{13}+\Bigl(\frac{48}{\Delta}-48\log p^2+80\Bigr)L_{14}\notag\\
+&\quad{}+\biggl(-\frac{42}{\Delta}+W^2 \Bigl(\frac{6}{\Delta}-6\log p^2+13\Bigr)+42\log p^2-67\biggr)L_{15}+W \Bigl(-\frac{24}{\Delta}+24\log p^2-40\Bigr)L_{16}\notag\\
+&\quad{}+\Bigl(\frac{12}{\Delta}-12\log p^2+8\Bigr)L_{17}+W \Bigl(-\frac{24}{\Delta}+24\log p^2-40\Bigr)L_{18}+\Bigl(\frac{96}{\Delta}-96\log p^2+64\Bigr)L_{19}\notag\\
+&\quad{}+\Bigl(\frac{12}{\Delta}-12\log p^2+8\Bigr)L_{20}+\Bigl(\frac{96}{\Delta}-96\log p^2+64\Bigr)L_{24}+W \Bigl(\frac{48}{\Delta}-48\log p^2+80\Bigr)L_{28}\notag\\
+&\quad{}+\Bigl(-\frac{48}{\Delta}+48\log p^2-32\Bigr)L_{29}+\Bigl(-\frac{192}{\Delta}+192\log p^2-128\Bigr)L_{30}+W \Bigl(\frac{48}{\Delta}-48\log p^2+80\Bigr)L_{35}\notag\\
+&\quad{}+\Bigl(-\frac{192}{\Delta}+192\log p^2-128\Bigr)L_{36}+\Bigl(-\frac{48}{\Delta}+48\log p^2-32\Bigr)L_{37}\Biggr]\,.\\[3pt]
+&D_{3}^{\mathrm{soft},(3)}=-\frac{|q|^3}{18432 \pi^2}\Biggl[\Bigl(\frac{24}{\Delta}-24\log q^2+66\Bigr)L_{1}\notag\\
+&\quad{}+\Bigl(-\frac{96}{\Delta}+96\log q^2-264\Bigr)L_{3}+\Bigl(\frac{48}{\Delta}-48\log q^2+132\Bigr)L_{6}\notag\\
+&\quad{}+\Bigl(-\frac{96}{\Delta}+96\log q^2-264\Bigr)L_{7}+\Bigl(\frac{384}{\Delta}-384\log q^2+1056\Bigr)L_{9}+\Bigl(\frac{48}{\Delta}-48\log q^2+132\Bigr)L_{11}\notag\\
+&\quad{}+W \Bigl(-\frac{48}{\Delta}+48\log q^2-180\Bigr)L_{12}+\Bigl(\frac{96}{\Delta}-96\log q^2+360\Bigr)L_{13}+\Bigl(\frac{96}{\Delta}-96\log q^2+168\Bigr)L_{14}\notag\\
+&\quad{}+\biggl(-\frac{84}{\Delta}+W^2 \Bigl(\frac{12}{\Delta}-12\log q^2+111\Bigr)+84\log q^2-161\biggr)L_{15}+W \Bigl(-\frac{48}{\Delta}+48\log q^2-444\Bigr)L_{16}\notag\\
+&\quad{}+\Bigl(\frac{24}{\Delta}-24\log q^2+222\Bigr)L_{17}+W \Bigl(-\frac{48}{\Delta}+48\log q^2-108\Bigr)L_{18}+\Bigl(\frac{192}{\Delta}-192\log q^2+432\Bigr)L_{19}\notag\\
+&\quad{}+\Bigl(\frac{24}{\Delta}-24\log q^2+22\Bigr)L_{20}+\Bigl(\frac{192}{\Delta}-192\log q^2+368\Bigr)L_{24}+W \Bigl(\frac{96}{\Delta}-96\log q^2+360\Bigr)L_{28}\notag\\
+&\quad{}+\Bigl(-\frac{96}{\Delta}+96\log q^2-360\Bigr)L_{29}+\Bigl(-\frac{384}{\Delta}+384\log q^2-672\Bigr)L_{30}+W \Bigl(\frac{96}{\Delta}-96\log q^2+360\Bigr)L_{35}\notag\\
+&\quad{}+\Bigl(-\frac{384}{\Delta}+384\log q^2-1440\Bigr)L_{36}+\Bigl(-\frac{96}{\Delta}+96\log q^2-232\Bigr)L_{37}\Biggr]\,.\\[3pt]
+&D_{4}^{\mathrm{soft},(3)}=\frac{|q|^3}{5644800 \pi^2}\Biggl[\Bigl(\frac{1470}{\Delta}+1470\log p^2-2940\log q^2+3500\Bigr)L_{1}+4928L_{2}\notag\\
+&\quad{}+\Bigl(-\frac{5880}{\Delta}-5880\log p^2+11760\log q^2-8988\Bigr)L_{3}+2688L_{4}-8064L_{5}\notag\\
+&\quad{}+\Bigl(\frac{2940}{\Delta}+2940\log p^2-5880\log q^2+6706\Bigr)L_{6}\notag\\
+&\quad{}+\Bigl(-\frac{5880}{\Delta}-5880\log p^2+11760\log q^2-8988\Bigr)L_{7}-8064L_{8}\notag\\
+&\quad{}+\Bigl(\frac{23520}{\Delta}+23520\log p^2-47040\log q^2+80528\Bigr)L_{9}+\Bigl(\frac{13440}{\Delta}-13440\log p^2+3840\Bigr)L_{10}\notag\\
+&\quad{}+\Bigl(\frac{2940}{\Delta}+2940\log p^2-5880\log q^2+6706\Bigr)L_{11}+W \Bigl(-\frac{2940}{\Delta}-2940\log p^2+5880\log q^2-5040\Bigr)L_{12}\notag\\
+&\quad{}+\Bigl(\frac{5880}{\Delta}+5880\log p^2-11760\log q^2+5068\Bigr)L_{13}+\Bigl(\frac{5880}{\Delta}+5880\log p^2-11760\log q^2+5068\Bigr)L_{14}\notag\\
+&\quad{}-\frac{5145}{\Delta}L_{15}+W^2 \Bigl(\frac{735}{\Delta}+735\log p^2-1470\log q^2+3465\Bigr)L_{15}\notag\\
+&\quad{}+(-5145\log p^2+10290\log q^2+1337)L_{15}\notag\\
+&\quad{}+W \Bigl(-\frac{2940}{\Delta}-2940\log p^2+5880\log q^2-11354\Bigr)L_{16}+\Bigl(\frac{1470}{\Delta}+1470\log p^2-2940\log q^2+6783\Bigr)L_{17}\notag\\
+&\quad{}+W \Bigl(-\frac{2940}{\Delta}-2940\log p^2+5880\log q^2+6286\Bigr)L_{18}\notag\\
+&\quad{}+\Bigl(\frac{11760}{\Delta}+11760\log p^2-23520\log q^2-2856\Bigr)L_{19}\notag\\
+&\quad{}+\Bigl(\frac{1470}{\Delta}+1470\log p^2-2940\log q^2-2037\Bigr)L_{20}-9856 WL_{21}+8064L_{22}+8064L_{23}\notag\\
+&\quad{}+\Bigl(\frac{11760}{\Delta}+11760\log p^2-23520\log q^2+2464 W^2+15064\Bigr)L_{24}-4032 WL_{25}-4032 WL_{26}\notag\\
+&\quad{}+\Bigl(\frac{6720}{\Delta}-6720\log p^2+1920\Bigr)L_{27}+W \Bigl(\frac{5880}{\Delta}+5880\log p^2-11760\log q^2+5068\Bigr)L_{28}\notag\\
+&\quad{}+\Bigl(-\frac{5880}{\Delta}-5880\log p^2+11760\log q^2-9492\Bigr)L_{29}\notag\\
+&\quad{}+\Bigl(-\frac{23520}{\Delta}-23520\log p^2+47040\log q^2-64848\Bigr)L_{30}\notag\\
+&\quad{}-5376 WL_{31}+\Bigl(\frac{6720}{\Delta}-6720\log p^2+1344 W^2+3264\Bigr)L_{32}+8064 WL_{33}\notag\\
+&\quad{}+\Bigl(-\frac{13440}{\Delta}+13440\log p^2-3840\Bigr)L_{34}+W \Bigl(\frac{5880}{\Delta}+5880\log p^2-11760\log q^2+5068\Bigr)L_{35}\notag\\
+&\quad{}+\Bigl(-\frac{23520}{\Delta}-23520\log p^2+47040\log q^2-64848\Bigr)L_{36}\notag\\
+&\quad{}+\Bigl(-\frac{5880}{\Delta}-5880\log p^2+11760\log q^2-9492\Bigr)L_{37}\notag\\
+&\quad{}+8064 WL_{38}+\Bigl(-\frac{13440}{\Delta}+13440\log p^2-3840\Bigr)L_{39}\Biggr]\,.\\[3pt]
+&D_{5}^{\mathrm{soft},(3)}=\frac{|q|^3}{230400 \pi^2}\Biggl[\Bigl(\frac{60}{\Delta}-60\log p^2+114\Bigr)L_{1}\notag\\
+&\quad{}+\Bigl(-\frac{240}{\Delta}+240\log p^2-336\Bigr)L_{3}+\Bigl(\frac{120}{\Delta}-120\log p^2+48\Bigr)L_{6}\notag\\
+&\quad{}+\Bigl(-\frac{240}{\Delta}+240\log p^2-496\Bigr)L_{7}+\Bigl(\frac{960}{\Delta}-960\log p^2+1024\Bigr)L_{9}+\Bigl(\frac{120}{\Delta}-120\log p^2+368\Bigr)L_{11}\notag\\
+&\quad{}+W \Bigl(-\frac{120}{\Delta}+120\log p^2-228\Bigr)L_{12}+\Bigl(\frac{240}{\Delta}-240\log p^2+336\Bigr)L_{13}+\Bigl(\frac{240}{\Delta}-240\log p^2+496\Bigr)L_{14}\notag\\
+&\quad{}+\biggl(-\frac{210}{\Delta}+W^2 \Bigl(\frac{30}{\Delta}-30\log p^2+57\Bigr)+210\log p^2-359\biggr)L_{15}+W \Bigl(-\frac{120}{\Delta}+120\log p^2-168\Bigr)L_{16}\notag\\
+&\quad{}+\Bigl(\frac{60}{\Delta}-60\log p^2+24\Bigr)L_{17}+W \Bigl(-\frac{120}{\Delta}+120\log p^2-248\Bigr)L_{18}+\Bigl(\frac{480}{\Delta}-480\log p^2+512\Bigr)L_{19}\notag\\
+&\quad{}+\Bigl(\frac{60}{\Delta}-60\log p^2+184\Bigr)L_{20}+\Bigl(\frac{480}{\Delta}-480\log p^2+512\Bigr)L_{24}+W \Bigl(\frac{240}{\Delta}-240\log p^2+336\Bigr)L_{28}\notag\\
+&\quad{}+\Bigl(-\frac{240}{\Delta}+240\log p^2-96\Bigr)L_{29}+\Bigl(-\frac{960}{\Delta}+960\log p^2-1024\Bigr)L_{30}+W \Bigl(\frac{240}{\Delta}-240\log p^2+496\Bigr)L_{35}\notag\\
+&\quad{}+\Bigl(-\frac{960}{\Delta}+960\log p^2-1024\Bigr)L_{36}+\Bigl(-\frac{240}{\Delta}+240\log p^2-736\Bigr)L_{37}\Biggr]\,.\\[3pt]
+&D_{6}^{\mathrm{soft},(3)}=\frac{|q|^3}{230400 \pi^2}\Biggl[\Bigl(\frac{60}{\Delta}-60\log p^2+114\Bigr)L_{1}\notag\\
+&\quad{}+\Bigl(-\frac{240}{\Delta}+240\log p^2-496\Bigr)L_{3}+\Bigl(\frac{120}{\Delta}-120\log p^2+368\Bigr)L_{6}\notag\\
+&\quad{}+\Bigl(-\frac{240}{\Delta}+240\log p^2-336\Bigr)L_{7}+\Bigl(\frac{960}{\Delta}-960\log p^2+1024\Bigr)L_{9}+\Bigl(\frac{120}{\Delta}-120\log p^2+48\Bigr)L_{11}\notag\\
+&\quad{}+W \Bigl(-\frac{120}{\Delta}+120\log p^2-228\Bigr)L_{12}+\Bigl(\frac{240}{\Delta}-240\log p^2+496\Bigr)L_{13}+\Bigl(\frac{240}{\Delta}-240\log p^2+336\Bigr)L_{14}\notag\\
+&\quad{}+\biggl(-\frac{210}{\Delta}+W^2 \Bigl(\frac{30}{\Delta}-30\log p^2+57\Bigr)+210\log p^2-359\biggr)L_{15}+W \Bigl(-\frac{120}{\Delta}+120\log p^2-248\Bigr)L_{16}\notag\\
+&\quad{}+\Bigl(\frac{60}{\Delta}-60\log p^2+184\Bigr)L_{17}+W \Bigl(-\frac{120}{\Delta}+120\log p^2-168\Bigr)L_{18}+\Bigl(\frac{480}{\Delta}-480\log p^2+512\Bigr)L_{19}\notag\\
+&\quad{}+\Bigl(\frac{60}{\Delta}-60\log p^2+24\Bigr)L_{20}+\Bigl(\frac{480}{\Delta}-480\log p^2+512\Bigr)L_{24}+W \Bigl(\frac{240}{\Delta}-240\log p^2+496\Bigr)L_{28}\notag\\
+&\quad{}+\Bigl(-\frac{240}{\Delta}+240\log p^2-736\Bigr)L_{29}+\Bigl(-\frac{960}{\Delta}+960\log p^2-1024\Bigr)L_{30}+W \Bigl(\frac{240}{\Delta}-240\log p^2+336\Bigr)L_{35}\notag\\
+&\quad{}+\Bigl(-\frac{960}{\Delta}+960\log p^2-1024\Bigr)L_{36}+\Bigl(-\frac{240}{\Delta}+240\log p^2-96\Bigr)L_{37}\Biggr]\,.\\[3pt]
+&D_{7}^{\mathrm{soft},(3)}=\frac{|q|^3}{2822400 \pi^2}\Biggl[\Bigl(\frac{1470}{\Delta}+2940\log p^2-5880\log q^2+11410\Bigr)L_{1}+9856L_{2}\notag\\
+&\quad{}+\Bigl(-\frac{5880}{\Delta}-11760\log p^2+23520\log q^2-35616\Bigr)L_{3}+5376L_{4}-16128L_{5}\notag\\
+&\quad{}+\Bigl(\frac{2940}{\Delta}+5880\log p^2-11760\log q^2+22232\Bigr)L_{6}+\Bigl(-\frac{5880}{\Delta}-11760\log p^2+23520\log q^2-35616\Bigr)L_{7}\notag\\
+&\quad{}-16128L_{8}+\Bigl(\frac{23520}{\Delta}+47040\log p^2-94080\log q^2+231616\Bigr)L_{9}+\Bigl(\frac{13440}{\Delta}-26880\log p^2+7680\Bigr)L_{10}\notag\\
+&\quad{}+\Bigl(\frac{2940}{\Delta}+5880\log p^2-11760\log q^2+22232\Bigr)L_{11}\notag\\
+&\quad{}+W \Bigl(-\frac{2940}{\Delta}-5880\log p^2+11760\log q^2-18900\Bigr)L_{12}\notag\\
+&\quad{}+\Bigl(\frac{5880}{\Delta}+11760\log p^2-23520\log q^2+27776\Bigr)L_{13}\notag\\
+&\quad{}+\Bigl(\frac{5880}{\Delta}+11760\log p^2-23520\log q^2+27776\Bigr)L_{14}\notag\\
+&\quad{}-\frac{5145}{\Delta}L_{15}+W^2 \Bigl(\frac{735}{\Delta}+1470\log p^2-2940\log q^2+4725\Bigr)L_{15}\notag\\
+&\quad{}+(-10290\log p^2+20580\log q^2-23051)L_{15}\notag\\
+&\quad{}+W \Bigl(-\frac{2940}{\Delta}-5880\log p^2+11760\log q^2-13888\Bigr)L_{16}\notag\\
+&\quad{}+\Bigl(\frac{1470}{\Delta}+2940\log p^2-5880\log q^2+9156\Bigr)L_{17}\notag\\
+&\quad{}+W \Bigl(-\frac{2940}{\Delta}-5880\log p^2+11760\log q^2+3752\Bigr)L_{18}\notag\\
+&\quad{}+\Bigl(\frac{11760}{\Delta}+23520\log p^2-47040\log q^2+29568\Bigr)L_{19}\notag\\
+&\quad{}+\Bigl(\frac{1470}{\Delta}+2940\log p^2-5880\log q^2+336\Bigr)L_{20}-19712 WL_{21}+16128L_{22}+16128L_{23}\notag\\
+&\quad{}+\Bigl(\frac{11760}{\Delta}+23520\log p^2-47040\log q^2+4928 W^2+88928\Bigr)L_{24}-8064 WL_{25}-8064 WL_{26}\notag\\
+&\quad{}+\Bigl(\frac{6720}{\Delta}-13440\log p^2+3840\Bigr)L_{27}+W \Bigl(\frac{5880}{\Delta}+11760\log p^2-23520\log q^2+27776\Bigr)L_{28}\notag\\
+&\quad{}+\Bigl(-\frac{5880}{\Delta}-11760\log p^2+23520\log q^2-36624\Bigr)L_{29}\notag\\
+&\quad{}+\Bigl(-\frac{23520}{\Delta}-47040\log p^2+94080\log q^2-200256\Bigr)L_{30}\notag\\
+&\quad{}-10752 WL_{31}+\Bigl(\frac{6720}{\Delta}-13440\log p^2+2688 W^2+6528\Bigr)L_{32}+16128 WL_{33}\notag\\
+&\quad{}+\Bigl(-\frac{13440}{\Delta}+26880\log p^2-7680\Bigr)L_{34}+W \Bigl(\frac{5880}{\Delta}+11760\log p^2-23520\log q^2+27776\Bigr)L_{35}\notag\\
+&\quad{}+\Bigl(-\frac{23520}{\Delta}-47040\log p^2+94080\log q^2-200256\Bigr)L_{36}\notag\\
+&\quad{}+\Bigl(-\frac{5880}{\Delta}-11760\log p^2+23520\log q^2-36624\Bigr)L_{37}\notag\\
+&\quad{}+16128 WL_{38}+\Bigl(-\frac{13440}{\Delta}+26880\log p^2-7680\Bigr)L_{39}\Biggr]\,.\\[3pt]
+&D_{8}^{\mathrm{soft},(3)}=\frac{|q|^3}{11289600 \pi^2}\Biggl[-70 (315 \pi^2-3092)L_{1}+280 (315 \pi^2-3104)L_{2}-14560L_{3}-2100 (21 \pi^2-208)L_{4}\notag\\
+&\quad{}-8960L_{5}+9520L_{6}-14560L_{7}-8960L_{8}-40320L_{9}+\Bigl(-\frac{13440}{\Delta}+26880\log p^2+3968\Bigr)L_{10}+9520L_{11}\notag\\
+&\quad{}+140 (315 \pi^2-3092) WL_{12}+14560L_{13}+14560L_{14}+\bigl(-35 (315 \pi^2-3092) W^2-105 (105 \pi^2-892)\bigr)L_{15}\notag\\
+&\quad{}-7280 WL_{16}+4760L_{17}-7280 WL_{18}-20160L_{19}+4760L_{20}-560 (315 \pi^2-3104) WL_{21}+8960L_{22}\notag\\
+&\quad{}+8960L_{23}+\bigl(140 (315 \pi^2-3104) W^2+1260 (35 \pi^2-368)\bigr)L_{24}-4480 WL_{25}-4480 WL_{26}\notag\\
+&\quad{}+\Bigl(-\frac{6720}{\Delta}+13440\log p^2+1984\Bigr)L_{27}+14560 WL_{28}-19040L_{29}+40320L_{30}+4200 (21 \pi^2-208) WL_{31}\notag\\
+&\quad{}+\Bigl(-\frac{6720}{\Delta}+13440\log p^2-1050 (21 \pi^2-208) W^2-2 (11025 \pi^2-110192)\Bigr)L_{32}+8960 WL_{33}\notag\\
+&\quad{}+\Bigl(\frac{13440}{\Delta}-26880\log p^2-3968\Bigr)L_{34}+14560 WL_{35}+40320L_{36}-19040L_{37}+8960 WL_{38}\notag\\
+&\quad{}+\Bigl(\frac{13440}{\Delta}-26880\log p^2-3968\Bigr)L_{39}\Biggr]\,.\\[3pt]
+&D_{9}^{\mathrm{soft},(3)}=\frac{|q|^3}{768 \pi^2}\Bigl[2L_{1}-4L_{3}+2L_{6}-4L_{7}\notag\\
+&\quad{}+2L_{11}-4 WL_{12}+4L_{13}+4L_{14}+(4 W^2+4)L_{15}-14 WL_{16}+7L_{17}\notag\\
+&\quad{}-2 WL_{18}+L_{20}-16L_{24}+4 WL_{28}-4L_{29}+4 WL_{35}-4L_{37}\Bigr]\,.\\[3pt]
+&D_{12}^{\mathrm{soft},(3)}=\frac{|q|^3}{2822400 \pi^2}\Biggl[70 (9240 \pi^2-91253)L_{1}\notag\\
+&\quad{}-2240 (1155 \pi^2-11398)L_{2}+10360L_{3}+15120 (70 \pi^2-691)L_{4}\notag\\
+&\quad{}+1120 (420 \pi^2-4141)L_{5}-140 (1680 \pi^2-16519)L_{6}+10360L_{7}+1120 (420 \pi^2-4141)L_{8}\notag\\
+&\quad{}+6720 (70 \pi^2-703)L_{9}+\Bigl(-\frac{4480}{\Delta}+13440\log p^2-128 (3675 \pi^2-36293)\Bigr)L_{10}\notag\\
+&\quad{}-140 (1680 \pi^2-16519)L_{11}\notag\\
+&\quad{}-140 (9240 \pi^2-91253) WL_{12}-10360L_{13}-10360L_{14}\notag\\
+&\quad{}+\bigl(35 (9240 \pi^2-91253) W^2+105 (3080 \pi^2-30319)\bigr)L_{15}\notag\\
+&\quad{}+5180 WL_{16}-70 (1680 \pi^2-16519)L_{17}+5180 WL_{18}+3360 (70 \pi^2-703)L_{19}-70 (1680 \pi^2-16519)L_{20}\notag\\
+&\quad{}+4480 (1155 \pi^2-11398) WL_{21}-1120 (420 \pi^2-4141)L_{22}-1120 (420 \pi^2-4141)L_{23}\notag\\
+&\quad{}+\bigl(-1120 (1155 \pi^2-11398) W^2-3360 (175 \pi^2-1716)\bigr)L_{24}+560 (420 \pi^2-4141) WL_{25}\notag\\
+&\quad{}+560 (420 \pi^2-4141) WL_{26}+\Bigl(-\frac{2240}{\Delta}+6720\log p^2-64 (3675 \pi^2-36293)\Bigr)L_{27}-10360 WL_{28}\notag\\
+&\quad{}+280 (1680 \pi^2-16519)L_{29}-6720 (70 \pi^2-703)L_{30}-30240 (70 \pi^2-691) WL_{31}\notag\\
+&\quad{}+\Bigl(-\frac{2240}{\Delta}+6720\log p^2+7560 (70 \pi^2-691) W^2+8 (36750 \pi^2-362651)\Bigr)L_{32}\notag\\
+&\quad{}-1120 (420 \pi^2-4141) WL_{33}\notag\\
+&\quad{}+\Bigl(\frac{4480}{\Delta}-13440\log p^2+128 (3675 \pi^2-36293)\Bigr)L_{34}-10360 WL_{35}-6720 (70 \pi^2-703)L_{36}\notag\\
+&\quad{}+280 (1680 \pi^2-16519)L_{37}-1120 (420 \pi^2-4141) WL_{38}\notag\\
+&\quad{}+\Bigl(\frac{4480}{\Delta}-13440\log p^2+128 (3675 \pi^2-36293)\Bigr)L_{39}\Biggr]\,.
+\end{align}
+\end{adjustwidth}
+\endgroup
+\begin{adjustwidth}{-5mm}{-5mm}
+\small
+\begin{equation}
+D_{10}^{\mathrm{soft},(3)}=-\frac15D_9^{\mathrm{soft},(3)}\,,\qquad
+D_{11}^{\mathrm{soft},(3)}=-\frac25D_9^{\mathrm{soft},(3)}\,.
+\end{equation}
+\end{adjustwidth}
+
+In the two additional assignments, the triangle contains the insertion $T(p)$ or $T(-p-q)$.
+The soft insertion therefore lies on the box.
+Its two adjacent soft propagators give a free stress-tensor bubble.
+The zeroth and first moments of this bubble vanish, so its second moment supplies the cubic term.
+
+To exhibit this reduction, write the scalar stress vertex before trace subtraction as
+\begin{equation}
+ t_{ij}(r,P):=2r_i r_j+r_iP_j+r_jP_i+\frac14P_iP_j.
+ \label{eq:on-cyclic-stress-vertex}
+\end{equation}
+Its second soft moment is
+\begin{align}
+ M_{ab;ij}(q)
+ &:=P_{ab}^{cd}\int\frac{\dd^3r}{(2\pi)^3}
+ \frac{r_i r_j\,t_{cd}(r,-q)}{r^2(r-q)^2}
+ \notag\\
+ &=\frac{|q|^3}{512}\Bigl[
+ (\delta_{ai}-U_aU_i)(\delta_{bj}-U_bU_j)
+ +(\delta_{aj}-U_aU_j)(\delta_{bi}-U_bU_i)
+ \notag\\
+ &\hspace{42mm}-(\delta_{ab}-U_aU_b)(\delta_{ij}-U_iU_j)\Bigr].
+ \label{eq:on-cyclic-soft-moment}
+\end{align}
+The integral uses the same analytic continuation as the diagram expansion.
+This continuation sets scaleless terms to zero.
+
+For the remaining hard factors, scale the hard momentum to the unit vector $V$.
+Let $k$ be the dimensionless exchanged momentum, and put $x=|k|$ and $y=|k-V|$.
+The hard triangle and the two box Taylor coefficients are
+\begin{align}
+ A_{cd}(k,V)&:=\int\frac{\dd^3z}{(2\pi)^3}
+ \frac{t_{cd}(z,-V)}{z^2(z-V)^2(z-k)^2},
+ \label{eq:on-cyclic-triangle}\\
+ H_{7,ab;ef}(k,V;q)&:=\frac12M_{ab;ij}(q)
+ \left.\frac{\partial^2}{\partial r_i\partial r_j}
+ \frac{t_{ef}(r,V)}{(r+V)^2(r+V-k)^2}\right|_{r=0},
+ \notag\\
+ H_{8,ab;ef}(k,V;q)&:=\frac12M_{ab;ij}(q)
+ \left.\frac{\partial^2}{\partial r_i\partial r_j}
+ \frac{t_{ef}(k+r,-V)}{(k+r)^2(k+r-V)^2}\right|_{r=0}.
+ \label{eq:on-cyclic-box-coefficients}
+\end{align}
+The derivatives select the quadratic Taylor terms that multiply the second moment.
+Terms containing an additional explicit power of $q$ first contribute at higher soft degree.
+With the normalization of the diagrams above, the required sum is consequently
+\begin{align}
+ (D_7+D_8)_{\mathrm{cyc}}^{\mathrm{soft},(3)}
+ =\Biggl[256|p|^{-4\Delta}\mathcal P\Biggl[
+ \int\frac{\dd^3k}{(2\pi)^3}
+ (k^2)^{1/2-\Delta}\bigl((k-V)^2\bigr)^{1/2-\Delta}
+ \notag\\[-2pt]
+ {}\times\Bigl\{A_{cd}(k,V)
+ \bigl(H_{7,ab;ef}(k,V;q)+\tfrac12H_{8,ab;ef}(k,V;q)\bigr)
+ +(cd\leftrightarrow ef)\Bigr\}\Biggr]\Biggr]_{\Delta^{-1},\Delta^0}.
+ \label{eq:on-cyclic-regulated-integral}
+\end{align}
+The outer brackets select the pole and finite Laurent terms.
+The exchange of the two hard index pairs includes the second cyclic assignment.
+The factor $1/2$ multiplying $H_8$ is the $D_8$ symmetry factor.
+Both topologies are thus combined before the exchanged-momentum integral is evaluated.
+
+The triangle in eq.~\eqref{eq:on-cyclic-triangle} reduces to scalar bubbles and
+\begin{equation}
+ \int\frac{\dd^3z}{(2\pi)^3}
+ \frac1{z^2(z-V)^2(z-k)^2}=\frac1{8xy}.
+\end{equation}
+Its trace and its contractions with $V_cV_d$, $k_ck_d$, and $V_ck_d$
+determine its full rank-two tensor.
+This reconstruction includes the longitudinal terms.
+After azimuthal averaging about $V$, each tensor coefficient is a Laurent polynomial in $x,y$.
+The relation $k\cdot V=(1+x^2-y^2)/2$ eliminates the remaining scalar products.
+Writing $u=x+y$ and $v=x-y$, the integration measure is
+\begin{equation}
+ \frac{\dd^3k}{(2\pi)^3}
+ =\frac{xy}{8\pi^2}\,\dd u\,\dd v\,\frac{\dd\varphi}{2\pi},
+ \qquad u\geq1,\quad -1\leq v\leq1,
+\end{equation}
+where $\varphi$ is the azimuthal angle.
+Each monomial in the resulting $u,v$ integrand is evaluated by
+\begin{align}
+ &\int_1^\infty\dd u\int_{-1}^1\dd v\,
+ x^{m-2\Delta}y^{n-2\Delta}
+ =8\pi^2\int\frac{\dd^3k}{(2\pi)^3}
+ \frac1{(k^2)^a\bigl((k-V)^2\bigr)^b}
+ \notag\\
+ &\hspace{18mm}
+ =\frac{8\pi^2}{(4\pi)^{3/2}}
+ \frac{\Gamma(\frac32-a)\Gamma(\frac32-b)
+       \Gamma(a+b-\frac32)}
+      {\Gamma(a)\Gamma(b)\Gamma(3-a-b)},
+ \qquad a=\frac{1-m}{2}+\Delta,\quad b=\frac{1-n}{2}+\Delta.
+ \label{eq:on-cyclic-bubble-reduction}
+\end{align}
+Here $m,n$ are the integer powers in that Laurent polynomial.
+The first equality follows from the measure above; the second is the scalar bubble integral.
+Both equalities are understood by meromorphic continuation in the exponents.
+The continuation is performed before expanding in $\Delta$.
+
+For example, the coefficient of $|q|^3L_1$ at $|p|=1$ is
+\begin{equation}
+ \frac1{960\pi^2\Delta}+\frac{2237}{50400\pi^2}-\frac1{256}
+ =\frac{420/\Delta+17896-1575\pi^2}{403200\pi^2}.
+\end{equation}
+Restoring the hard scale multiplies this coefficient by $|p|^{-4\Delta}$.
+Its Laurent expansion is therefore
+\begin{align}
+ |p|^{-4\Delta}
+ \left[\frac{420/\Delta+17896-1575\pi^2}{403200\pi^2}
+ +O(\Delta)\right]
+ &=\frac{420/\Delta-840\log p^2+17896-1575\pi^2}
+ {403200\pi^2}+O(\Delta).
+ \label{eq:on-cyclic-scale-check}
+\end{align}
+The same scale factor fixes every $\log p^2$ coefficient to minus twice its pole residue.
+Applying eq.~\eqref{eq:on-cyclic-bubble-reduction} to all tensor coefficients gives the combined cubic contribution
+\begingroup\allowdisplaybreaks
+\begin{adjustwidth}{-5mm}{-5mm}
+\small
+\begin{align}
+&(D_7+D_8)_{\mathrm{cyc}}^{\mathrm{soft},(3)} =\frac{|q|^3}{5644800 \pi^2}\Biggl[\Bigl(\frac{5880}{\Delta}-11760\log p^2-14 (1575 \pi^2-17896)\Bigr)L_{1}+280 (315 \pi^2-3104)L_{2}\notag\\
+&\quad{}+\Bigl(-\frac{23520}{\Delta}+47040\log p^2-154896\Bigr)L_{3}-2100 (21 \pi^2-208)L_{4}-8960L_{5}\notag\\
+&\quad{}+\Bigl(\frac{11760}{\Delta}-23520\log p^2+79688\Bigr)L_{6}+\Bigl(-\frac{23520}{\Delta}+47040\log p^2-154896\Bigr)L_{7}-8960L_{8}\notag\\
+&\quad{}+\Bigl(\frac{94080}{\Delta}-188160\log p^2+442624\Bigr)L_{9}+\Bigl(-\frac{13440}{\Delta}+26880\log p^2-36352\Bigr)L_{10}\notag\\
+&\quad{}+\Bigl(\frac{11760}{\Delta}-23520\log p^2+79688\Bigr)L_{11}+W \Bigl(-\frac{11760}{\Delta}+23520\log p^2+28 (1575 \pi^2-17896)\Bigr)L_{12}\notag\\
+&\quad{}+\Bigl(\frac{23520}{\Delta}-47040\log p^2+154896\Bigr)L_{13}+\Bigl(\frac{23520}{\Delta}-47040\log p^2+154896\Bigr)L_{14}-\frac{20580}{\Delta}L_{15}\notag\\
+&\quad{}+W^2 \Bigl(\frac{2940}{\Delta}-5880\log p^2-7 (1575 \pi^2-17896)\Bigr)L_{15}+\bigl(41160\log p^2-7 (4232+1575 \pi^2)\bigr)L_{15}\notag\\
+&\quad{}+W \Bigl(-\frac{11760}{\Delta}+23520\log p^2-77448\Bigr)L_{16}+\Bigl(\frac{5880}{\Delta}-11760\log p^2+39844\Bigr)L_{17}\notag\\
+&\quad{}+W \Bigl(-\frac{11760}{\Delta}+23520\log p^2-77448\Bigr)L_{18}+\Bigl(\frac{47040}{\Delta}-94080\log p^2+221312\Bigr)L_{19}\notag\\
+&\quad{}+\Bigl(\frac{5880}{\Delta}-11760\log p^2+39844\Bigr)L_{20}-560 (315 \pi^2-3104) WL_{21}+8960L_{22}+8960L_{23}\notag\\
+&\quad{}+\Bigl(\frac{47040}{\Delta}-94080\log p^2+140 (315 \pi^2-3104) W^2+28 (1575 \pi^2-7936)\Bigr)L_{24}-4480 WL_{25}-4480 WL_{26}\notag\\
+&\quad{}+\Bigl(-\frac{6720}{\Delta}+13440\log p^2-18176\Bigr)L_{27}+W \Bigl(\frac{23520}{\Delta}-47040\log p^2+154896\Bigr)L_{28}\notag\\
+&\quad{}+\Bigl(-\frac{23520}{\Delta}+47040\log p^2-159376\Bigr)L_{29}+\Bigl(-\frac{94080}{\Delta}+188160\log p^2-442624\Bigr)L_{30}\notag\\
+&\quad{}+4200 (21 \pi^2-208) WL_{31}\notag\\
+&\quad{}+\Bigl(-\frac{6720}{\Delta}+13440\log p^2-1050 (21 \pi^2-208) W^2-2 (11025 \pi^2-100112)\Bigr)L_{32}\notag\\
+&\quad{}+8960 WL_{33}+\Bigl(\frac{13440}{\Delta}-26880\log p^2+36352\Bigr)L_{34}+W \Bigl(\frac{23520}{\Delta}-47040\log p^2+154896\Bigr)L_{35}\notag\\
+&\quad{}+\Bigl(-\frac{94080}{\Delta}+188160\log p^2-442624\Bigr)L_{36}+\Bigl(-\frac{23520}{\Delta}+47040\log p^2-159376\Bigr)L_{37}+8960 WL_{38}\notag\\
+&\quad{}+\Bigl(\frac{13440}{\Delta}-26880\log p^2+36352\Bigr)L_{39}\Biggr]\,.
+\end{align}
+\end{adjustwidth}
+\endgroup
+
+Here the subscript $\mathrm{cyc}$ excludes the displayed assignment with $T(q)$ on the triangle.
+The sum is evaluated directly by eqs.~\eqref{eq:on-cyclic-regulated-integral} and~\eqref{eq:on-cyclic-bubble-reduction}.
+The inputs are the scalar stress vertices, the regulated auxiliary propagators, and the diagram symmetry factors.
+Neither the conformal coefficients nor $C_T$ is used to determine this sum.
+Separate cubic coefficients for the two topologies are not extracted in this calculation.
+
+As a check of the integration, subtraction at the two infrared endpoints and at infinity gives the same pole and finite term for the $L_1$ coefficient.
+This check uses the same integrand but a different integration procedure.
+The pole cancellation and Ward identities of the full correlator are subsequent checks, after adding the remaining diagrams, operator counterterms, and source contacts.
+They are not imposed to infer the cyclic contribution.
+The $D_8$ result above includes its symmetry factor $1/2$ and the finite contribution
+from evaluating the regulated integral before setting $\Delta=0$.
+
+\subsubsection{Contact diagrams}
+\label{app:on-ttt-contacts}
+
+We evaluate the contacts in figure~\ref{fig:ttt-contacts} with the full
+second metric variation of the action of the critical $O(N)$ vector model.
+The two metric sources carry momenta $p$ and $r=-p-q$.
+The remaining stress-tensor insertion carries momentum $q$ and indices
+$\alpha\beta$.
+The contact correlators below include the common traceless projection $\mathcal P$
+on the three external index pairs $(\alpha\beta,\mu\nu,\rho\sigma)$.
+They give the pole and finite terms as $\Delta\to0$, before multiplication
+by the source factor $-4$ in eq.~\eqref{eq:scalar-ttt-source-expansion}.
+
+The square in figure~\ref{fig:ttt-contacts} can be written explicitly
+before reducing its matter bilinears to stress-tensor insertions.
+To display the part used by the traceless projection, let $h_{ab}$ and
+$j_{ab}$ be arbitrary constant symmetric traceless source polarizations,
+with momenta $p$ and $r$, and write $k=p+r$.
+Thus the metric perturbation is
+$g_{ab}(x)=\delta_{ab}+s h_{ab}e^{-ip\cdot x}+t j_{ab}e^{-ir\cdot x}$.
+Contracting eq.~\eqref{eq:metric-contact-fourier} with these polarizations
+is equivalent to extracting $\partial_s\partial_t S_{\ON}|_{s=t=0}$.
+This gives
+\begin{equation}
+\begin{aligned}
+ h_{\mu\nu}j_{\rho\sigma}
+ \mathcal V_{\ON;\mu\nu,\rho\sigma}(p,r)
+ &=\frac12\left[(hj+jh)_{ab}
+       -\frac12\operatorname{tr}(hj)\delta_{ab}\right]
+       (\partial_a\phi_i\partial_b\phi_i)(k)
+ \\
+ &\quad-\frac14\operatorname{tr}(hj)(\sigma\phi_i\phi_i)(k)
+ \\
+ &\quad+\frac1{16}\Bigl[
+ 2p\cdot hjr+2r\cdot hjr+2p\cdot jhp+p\cdot jhr
+ \\
+ &\hspace{55pt}
+ -\left(p^2+r^2+\frac32p\cdot r\right)
+       \operatorname{tr}(hj)\Bigr](\phi_i\phi_i)(k).
+\end{aligned}
+\label{eq:on-explicit-metric-vertex}
+\end{equation}
+Here matrix multiplication contracts adjacent spacetime indices;
+for example, $p\cdot hjr=p_a h_{ab}j_{bc}r_c$.
+Parentheses followed by $(k)$ denote the Fourier transform of the entire
+local composite operator.
+For the derivative bilinear this means
+\begin{equation}
+ (\partial_a\phi_i\partial_b\phi_i)(k)
+ =-\int\frac{\dd^3\ell}{(2\pi)^3}\,
+ \ell_a(k-\ell)_b\phi_i(\ell)\phi_i(k-\ell).
+\label{eq:on-contact-derivative-fourier}
+\end{equation}
+The first two lines of eq.~\eqref{eq:on-explicit-metric-vertex} follow
+from the mixed variations of $\sqrt g\,g^{ab}$ and $\sqrt g$.
+The last two lines follow from the mixed variation of $\sqrt g \mathcal{R}$;
+no integration by parts discards derivatives acting on $\phi_i\phi_i$.
+The resulting expression is symmetric under $(h,p)\leftrightarrow(j,r)$.
+It specifies the vertex for arbitrary traceless source polarizations,
+without assuming that either polarization is transverse.
+Trace components of the unprojected vertex in
+ eq.~\eqref{eq:metric-contact-vertex} are not included in this contraction.
+The scalar bilinears in this expression are the ones reorganized into
+$\mathcal A$ and $\mathcal B$ below.
+
+The metric vertex contains a derivative bilinear and a scalar bilinear.
+Their coefficients can be written using the symmetric identity tensor
+\begin{equation}
+ I_{ab,cd}=\frac12(\delta_{ac}\delta_{bd}+\delta_{ad}\delta_{bc})
+ \label{eq:symmetric-identity}
+\end{equation}
+and the two tensors
+\begin{align}
+ \mathcal A_{ab;\mu\nu,\rho\sigma}
+ &=I_{ac,\mu\nu}I_{cb,\rho\sigma}
+   +I_{ac,\rho\sigma}I_{cb,\mu\nu}
+   -\frac12\delta_{ab}I_{\mu\nu,\rho\sigma},
+ \label{eq:on-contact-A}\\
+ \mathcal B_{\mu\nu,\rho\sigma}(p,r)
+ &=-\frac1{16}\left[
+ p_a r_b I_{ac,\rho\sigma}I_{cb,\mu\nu}
+ +\left(p^2+r^2+\frac32p\cdot r\right)I_{\mu\nu,\rho\sigma}
+ \right].
+ \label{eq:on-contact-R}
+\end{align}
+Terms proportional to $\delta_{\mu\nu}$ or $\delta_{\rho\sigma}$ have
+been omitted because of the external traceless projection.
+The tensor $\mathcal B$ combines the curvature coupling with the
+improvement and trace terms that arise when the derivative bilinear is
+expressed through $T_{ab}$ and $\phi_j\phi_j$.
+
+Let $G_{i,ab,cd}(q)$ denote the stress-tensor two-point diagrams in the critical $O(N)$ vector model.
+The labels $i=0,1,2,3$ refer to the free bubble, both self-energy
+placements, scalar exchange, and two scalar triangles joined by two
+auxiliary-field lines.
+The free stress-tensor two-point kernel per real scalar or Majorana fermion is
+\begin{equation}
+ G^{(0)}_{ab,cd}(q)=\frac{|q|^3}{256}
+ \left[\frac12(\pi_{ac}\pi_{bd}+\pi_{ad}\pi_{bc})
+ -\frac12\pi_{ab}\pi_{cd}\right].
+ \label{eq:free-stress-kernel}
+\end{equation}
+Here $\pi_{ab}=\delta_{ab}-U_aU_b$ is the transverse projector at $q=|q|U$.
+The two-point diagrams in the critical $O(N)$ vector model then give
+\begin{align}
+ G_0&=N G^{(0)}(q),\\
+ G_{1,ab,cd}
+ &=\frac{|q|^3}{2304\pi^2}P_{ab}^{ef}P_{cd}^{gh}\Biggl[
+ -\left(\frac{24}{\Delta}-24\log q^2+66\right)\delta_{eg}\delta_{fh}
+ \notag\\
+ &\qquad+\left(\frac{48}{\Delta}-48\log q^2+116\right)\delta_{eg}U_fU_h
+ -\left(\frac{12}{\Delta}-12\log q^2+11\right)U_eU_fU_gU_h\Biggr],\\
+ G_{2,ab,cd}
+ &=\frac{|q|^3}{11520\pi^2}P_{ab}^{ef}P_{cd}^{gh}\Biggl[
+ \left(\frac{24}{\Delta}-24\log q^2+50\right)\delta_{eg}\delta_{fh}
+ \notag\\
+ &\qquad-\left(\frac{48}{\Delta}-48\log q^2+84\right)\delta_{eg}U_fU_h
+ +\left(\frac{12}{\Delta}-12\log q^2+3\right)U_eU_fU_gU_h\Biggr],\\
+ G_{3,ab,cd}
+ &=\frac{|q|^3}{1440\pi^2}P_{ab}^{ef}P_{cd}^{gh}\Biggl[
+ \left(\frac6\Delta-12\log q^2+34\right)\delta_{eg}\delta_{fh}
+ \notag\\
+ &\qquad-\left(\frac{12}{\Delta}-24\log q^2+60\right)\delta_{eg}U_fU_h
+ +\left(\frac3\Delta-6\log q^2+6\right)U_eU_fU_gU_h\Biggr].
+ \label{eq:on-contact-TT-diagrams}
+\end{align}
+The corresponding mixed two-point diagrams are
+\begin{equation}
+ \begin{aligned}
+ &\left(
+ \langle T_{\alpha\beta}(q)\phi_j\phi_j(-q)\rangle_1,
+ \langle T_{\alpha\beta}(q)\phi_j\phi_j(-q)\rangle_2,
+ \langle T_{\alpha\beta}(q)\phi_j\phi_j(-q)\rangle_3
+ \right)\\
+ &\qquad=\frac{|q|}{\pi^2}P_{\alpha\beta}^{ab}U_aU_b
+ \left(-\frac1{24},\frac1{120},\frac1{60}\right).
+ \end{aligned}
+ \label{eq:on-contact-mixed-diagrams}
+\end{equation}
+These mixed diagrams supply the terms proportional to $\mathcal B$.
+Together with the stress-tensor two-point diagrams, they give the
+individual contacts
+\begin{align}
+ C_0^T&=\mathcal P\left[\frac12
+ \mathcal A_{ab;\mu\nu,\rho\sigma}G_{0,\alpha\beta,ab}\right]
+ \notag\\*
+ &=\frac N4\mathcal P\Bigl[
+ \delta_{\mu\rho}G^{(0)}_{\alpha\beta,\nu\sigma}(q)
+ +\delta_{\mu\sigma}G^{(0)}_{\alpha\beta,\nu\rho}(q)
+ \notag\\*
+ &\qquad+\delta_{\nu\rho}G^{(0)}_{\alpha\beta,\mu\sigma}(q)
+ +\delta_{\nu\sigma}G^{(0)}_{\alpha\beta,\mu\rho}(q)\Bigr],
+ \label{eq:scalar-leading-metric-contact}\\
+ C_1&=\mathcal P\left[\frac12
+ \mathcal A_{ab;\mu\nu,\rho\sigma}G_{1,\alpha\beta,ab}
+ -\frac{|q|}{24\pi^2}\mathcal B_{\mu\nu,\rho\sigma}U_\alpha U_\beta\right],\\
+ C_2&=\mathcal P\left[\frac12
+ \mathcal A_{ab;\mu\nu,\rho\sigma}G_{2,\alpha\beta,ab}
+ +\frac{|q|}{120\pi^2}\mathcal B_{\mu\nu,\rho\sigma}U_\alpha U_\beta\right],\\
+ C_3&=\mathcal P\left[\frac12
+ \mathcal A_{ab;\mu\nu,\rho\sigma}G_{3,\alpha\beta,ab}
+ +\frac{|q|}{60\pi^2}\mathcal B_{\mu\nu,\rho\sigma}U_\alpha U_\beta\right],\\
+ C_4&=\frac{|q|}{24\pi^2}\mathcal P\left[
+ \mathcal B_{\mu\nu,\rho\sigma}U_\alpha U_\beta\right],\\
+ C_5&=-\frac{|q|}{120\pi^2}\mathcal P\left[
+ \mathcal B_{\mu\nu,\rho\sigma}U_\alpha U_\beta\right],\\
+ C_6&=-\frac{|q|}{60\pi^2}\mathcal P\left[
+ \mathcal B_{\mu\nu,\rho\sigma}U_\alpha U_\beta\right],\\
+ C_7&=0,\qquad C_8=0.
+ \label{eq:on-individual-TTT-contacts}
+\end{align}
+Here $C_1$ and $C_4$ each include both self-energy placements.
+The diagrams $C_4,C_5,C_6$ connect the corrected mixed two-point
+function to the metric vertex through one auxiliary-field propagator.
+The diagrams $C_7$ and $C_8$ instead use the $\sigma\phi_j\phi_j$
+term in the metric vertex.
+Direct integration gives zero for each of these two diagrams through
+order $\Delta^0$.
+
+The terms proportional to $\mathcal B$ cancel between $C_i$ and
+$C_{i+3}$ for $i=1,2,3$.
+The remaining terms depend only on the stress-tensor two-point diagrams,
+whose sum obeys
+\begin{equation}
+ G_1+G_2+G_3+2(Z_T^{\ON}-1)G_0
+ =-\frac{40}{9\pi^2N}G_0+O(\Delta).
+\end{equation}
+Consequently, the contact sum through order $N^0$ is
+\begin{equation}
+ C_0^T+\sum_{i=1}^{8}C_i+2(Z_T^{\ON}-1)C_0^T
+ =\left(1-\frac{40}{9\pi^2N}\right)C_0^T+O(\Delta).
+ \label{eq:on-TTT-contact-sum}
+\end{equation}
+All poles and logarithms cancel in this sum.
+Its contribution to the source correlator is multiplied by $-4$.
+The additional quadratic source counterterm is given separately in
+eq.~\eqref{eq:scalar-source-correction}.
+The other two choices of the metric-source pair follow by cyclic
+permutation of the external insertions.
+
+\subsection{GNY model: \texorpdfstring{$\TJJ$}{TJJ}}
+\label{app:gny-tjj-results}
+The formulas below give $D_0,\ldots,D_8$ in figure~\ref{fig:gny-tjj}
+through cubic order in the soft momentum.
+The remaining diagrams vanish because their $T$--$\sigma$ two-point function is
+a symmetric parity-odd tensor of rank two depending on one momentum.
+No such tensor can be formed from that momentum and the metric, so
+\begin{equation}
+D_9=D_{10}=D_{11}=0.
+\end{equation}
+
+\subsubsection{Terms independent of the soft momentum}
+The evaluated diagrams give
+\begingroup\allowdisplaybreaks
+\begin{adjustwidth}{-5mm}{-5mm}
+\small
+\begin{align}
+&D_{0}^{(0)}=\frac{\tau^{ab}|p|}{64}\Bigl[2\,\bigl(K_{10}+K_{13}\bigr)-\bigl(K_{17}+K_{21}\bigr)\Bigr]\,,\\
+&D_{1}^{(0)}=-\frac4{3\pi^2N}\left(\frac1\Delta-\log p^2\right)D_0^{(0)}-\frac{\tau^{ab}|p|}{288 \pi^2N}\Bigl[6\,K_{10}+34\,K_{13}-9\,\bigl(K_{17}+K_{21}\bigr)-8\,K_{22}\Bigr]\,,\\
+&D_{2}^{(0)}=-\frac4{3\pi^2N}\left(\frac1\Delta-\log p^2\right)D_0^{(0)}-\frac{\tau^{ab}|p|}{288 \pi^2N}\Bigl[22\,K_{10}+54\,K_{13}-17\,\bigl(K_{17}+K_{21}\bigr)-4\,K_{22}\Bigr]\,,\\
+&D_{4}^{(0)}=\frac4{15\pi^2N}\left(\frac1\Delta-\log p^2\right)D_0^{(0)}+\frac{\tau^{ab}|p|}{7200 \pi^2N}\Bigl[174\,K_{10}+134\,K_{13}-117\,\bigl(K_{17}+K_{21}\bigr)-220\,K_{22}\Bigr]\,,\\
+&D_{5}^{(0)}=\frac4{3\pi^2N}\left(\frac1\Delta-\log p^2\right)D_0^{(0)}+\frac{\tau^{ab}|p|}{7200 \pi^2N}\Bigl[-610\,K_{10}+430\,K_{13}+515\,K_{17}\notag\\
+&\quad{}-\bigl(-\frac{120}{\Delta}+120\log p^2+97\bigr)\,K_{21}-\bigl(\frac{120}{\Delta}-120\log p^2+328\bigr)\,K_{22}\Bigr]\,,\\
+&D_{7}^{(0)}=\frac8{15\pi^2N}\left(\frac1\Delta-2\log p^2\right)D_0^{(0)}+\frac{\tau^{ab}|p|}{1800 \pi^2N}\Bigl[-126\,K_{10}-16\,K_{13}+33\,\bigl(K_{17}+K_{21}\bigr)-70\,K_{22}\Bigr]\,,\\
+&D_{8}^{(0)}=-\frac{\tau^{ab}|p|}{1800 \pi^2N}\Bigl[-80\,K_{10}-10\,K_{13}\notag\\
+&\quad{}+\bigl(\frac{15}{\Delta}-30\log p^2+7\bigr)\,\bigl(K_{17}+K_{21}\bigr)-\bigl(\frac{30}{\Delta}-60\log p^2+44\bigr)\,K_{22}\Bigr]\,.
+\end{align}
+\end{adjustwidth}
+\endgroup
+The reflected placements are
+\begin{equation}
+D_3^{(0)}=D_1^{(0)}\,,\qquad
+D_6^{(0)}=\left.D_5^{(0)}\right|_{\mu\leftrightarrow\nu}\,.
+\end{equation}
+
+\subsubsection{Contributions from soft momentum regions}
+The linear terms are
+\begin{equation}
+D_i^{\mathrm{soft},(1)}=0\,,\qquad i=0,1,2,3,4,5,6,7,8\,.
+\end{equation}
+The quadratic terms are
+\begingroup\allowdisplaybreaks
+\begin{adjustwidth}{-5mm}{-5mm}
+\small
+\begin{align}
+&D_{1}^{\mathrm{soft},(2)}=-\frac{\tau^{ab}|q|^2}{144 \pi^2N|p|}\Bigl[2 W\,K_{1}-2\,\bigl(K_{3}+K_{4}\bigr)-\bigl(K_{6}-K_{15}-K_{19}\bigr)\Bigr]\,,\\
+&D_{3}^{\mathrm{soft},(2)}=\frac{\tau^{ab}|q|^2}{144 \pi^2N|p|}\Bigl[2 W\,K_{1}-2\,\bigl(K_{3}+K_{4}\bigr)-\bigl(K_{6}-K_{15}-K_{19}\bigr)\Bigr]\,,\\
+&D_{7}^{\mathrm{soft},(2)}=-\frac{\tau^{ab}|q|^2}{60 \pi^2N|p|}\Bigl[K_{5}\Bigr]\,,\\
+&D_{8}^{\mathrm{soft},(2)}=\frac{\tau^{ab}|q|^2}{60 \pi^2N|p|}\Bigl[K_{1}\Bigr]\,.
+\end{align}
+\end{adjustwidth}
+\endgroup
+\begin{equation}
+D_i^{\mathrm{soft},(2)}=0\,,\qquad i=0,2,4,5,6\,.
+\end{equation}
+The cubic terms are
+\begingroup\allowdisplaybreaks
+\begin{adjustwidth}{-5mm}{-5mm}
+\small
+\begin{align}
+&D_{0}^{\mathrm{soft},(3)}=\frac{\tau^{ab}|q|^3}{128|p|^2}\Bigl[\bigl(W^{2}+2\bigr)\,K_{1}+\bigl(K_{2}+K_{7}+K_{8}-K_{14}-K_{17}\bigr)\notag\\
+&\quad{}-\bigl(K_{18}+K_{21}-K_{22}\bigr)-W\,\bigl(K_{3}+K_{4}-K_{15}-K_{19}\bigr)-2\,\bigl(K_{5}-K_{10}\bigr)-2 W\,K_{6}\Bigr]\,,\\
+&D_{1}^{\mathrm{soft},(3)}=-\frac{\tau^{ab}|q|^3}{1152 \pi^2N|p|^2}\Bigl[\bigl(\frac{24 + 12 W^{2}}{\Delta}-\bigl(12 W^{2} + 24\bigr)\log q^2+13 W^{2}+106\bigr)\,K_{1}\notag\\
+&\quad{}+\bigl(\frac{12}{\Delta}-12\log q^2+13\bigr)\,K_{2}-\bigl(\frac{12 W}{\Delta}-12 W\log q^2+13 W\bigr)\,\bigl(K_{3}+K_{4}\bigr)\notag\\
+&\quad{}-\bigl(\frac{24}{\Delta}-24\log q^2+106\bigr)\,K_{5}-\bigl(\frac{24 W}{\Delta}-24 W\log q^2+86 W\bigr)\,K_{6}+\bigl(\frac{12}{\Delta}-12\log q^2+55\bigr)\,K_{7}\notag\\
+&\quad{}+\bigl(\frac{12}{\Delta}-12\log q^2+39\bigr)\,\bigl(K_{8}-K_{14}\bigr)+\bigl(\frac{24}{\Delta}-24\log q^2+102\bigr)\,K_{10}\notag\\
+&\quad{}+\bigl(\frac{12 W}{\Delta}-12 W\log q^2+31 W\bigr)\,K_{15}-\bigl(\frac{12}{\Delta}-12\log q^2+51\bigr)\,\bigl(K_{17}+K_{21}-K_{22}\bigr)\notag\\
+&\quad{}-\bigl(\frac{12}{\Delta}-12\log q^2+47\bigr)\,K_{18}+\bigl(\frac{12 W}{\Delta}-12 W\log q^2+47 W\bigr)\,K_{19}\Bigr]\,,\\
+&D_{2}^{\mathrm{soft},(3)}=-\frac{\tau^{ab}|q|^3}{288 \pi^2N|p|^2}\Bigl[\bigl(\frac{6 + 3 W^{2}}{\Delta}-\bigl(3 W^{2} + 6\bigr)\log p^2+11 W^{2}+19\bigr)\,K_{1}\notag\\
+&\quad{}+\bigl(\frac{3}{\Delta}-3\log p^2+8\bigr)\,\bigl(K_{2}-K_{14}-K_{18}+K_{22}\bigr)\notag\\
+&\quad{}-\bigl(\frac{3 W}{\Delta}-3 W\log p^2+11 W\bigr)\,\bigl(K_{3}+K_{4}-K_{15}-K_{19}\bigr)-\bigl(\frac{6}{\Delta}-6\log p^2+22\bigr)\,\bigl(K_{5}-K_{10}\bigr)\notag\\
+&\quad{}-\bigl(\frac{6 W}{\Delta}-6 W\log p^2+22 W\bigr)\,K_{6}+\bigl(\frac{3}{\Delta}-3\log p^2+11\bigr)\,\bigl(K_{7}+K_{8}-K_{17}-K_{21}\bigr)\Bigr]\,,\\
+&D_{3}^{\mathrm{soft},(3)}=-\frac{\tau^{ab}|q|^3}{1152 \pi^2N|p|^2}\Bigl[\bigl(\frac{24 + 12 W^{2}}{\Delta}-\bigl(12 W^{2} + 24\bigr)\log q^2+45 W^{2}+106\bigr)\,K_{1}\notag\\
+&\quad{}+\bigl(\frac{12}{\Delta}-12\log q^2+45\bigr)\,K_{2}-\bigl(\frac{12 W}{\Delta}-12 W\log q^2+45 W\bigr)\,\bigl(K_{3}+K_{4}\bigr)\notag\\
+&\quad{}-\bigl(\frac{24}{\Delta}-24\log q^2+106\bigr)\,K_{5}-\bigl(\frac{24 W}{\Delta}-24 W\log q^2+102 W\bigr)\,K_{6}+\bigl(\frac{12}{\Delta}-12\log q^2+39\bigr)\,K_{7}\notag\\
+&\quad{}+\bigl(\frac{12}{\Delta}-12\log q^2+55\bigr)\,\bigl(K_{8}-K_{14}\bigr)+\bigl(\frac{24}{\Delta}-24\log q^2+102\bigr)\,K_{10}\notag\\
+&\quad{}+\bigl(\frac{12 W}{\Delta}-12 W\log q^2+63 W\bigr)\,K_{15}-\bigl(\frac{12}{\Delta}-12\log q^2+51\bigr)\,\bigl(K_{17}+K_{21}-K_{22}\bigr)\notag\\
+&\quad{}-\bigl(\frac{12}{\Delta}-12\log q^2+47\bigr)\,K_{18}+\bigl(\frac{12 W}{\Delta}-12 W\log q^2+47 W\bigr)\,K_{19}\Bigr]\,,\\
+&D_{4}^{\mathrm{soft},(3)}=\frac{\tau^{ab}|q|^3}{14400 \pi^2N|p|^2}\Bigl[\bigl(\frac{60 + 30 W^{2}}{\Delta}+\bigl(30 W^{2} + 60\bigr)\log p^2-\bigl(60 W^{2} + 120\bigr)\log q^2+27 W^{2}+364\bigr)\,K_{1}\notag\\
+&\quad{}+\bigl(\frac{30}{\Delta}+30\log p^2-60\log q^2+97\bigr)\,K_{2}-\bigl(\frac{30 W}{\Delta}+30 W\log p^2-60 W\log q^2+147 W\bigr)\,\bigl(K_{3}+K_{4}\bigr)\notag\\
+&\quad{}-\bigl(\frac{60}{\Delta}+60\log p^2-120\log q^2-320 W^{2}+214\bigr)\,K_{5}\notag\\
+&\quad{}-\bigl(\frac{60 W}{\Delta}+60 W\log p^2-120 W\log q^2+234 W\bigr)\,K_{6}+\bigl(\frac{30}{\Delta}+30\log p^2-60\log q^2+237\bigr)\,\bigl(K_{7}+K_{8}\bigr)\notag\\
+&\quad{}-640 W\,K_{9}+\bigl(\frac{60}{\Delta}+60\log p^2-120\log q^2+274\bigr)\,K_{10}+640\,K_{13}\notag\\
+&\quad{}-\bigl(\frac{30}{\Delta}+30\log p^2-60\log q^2+187\bigr)\,\bigl(K_{14}+K_{18}\bigr)\notag\\
+&\quad{}+\bigl(\frac{30 W}{\Delta}+30 W\log p^2-60 W\log q^2+237 W\bigr)\,\bigl(K_{15}+K_{19}\bigr)\notag\\
+&\quad{}-\bigl(\frac{30}{\Delta}+30\log p^2-60\log q^2+257\bigr)\,\bigl(K_{17}+K_{21}\bigr)+\bigl(\frac{30}{\Delta}+30\log p^2-60\log q^2+207\bigr)\,K_{22}\Bigr]\,,\\
+&D_{5}^{\mathrm{soft},(3)}=\frac{\tau^{ab}|q|^3}{288 \pi^2N|p|^2}\Bigl[\bigl(\frac{6 + 3 W^{2}}{\Delta}-\bigl(3 W^{2} + 6\bigr)\log p^2-3 W^{2}-5\bigr)\,K_{1}\notag\\
+&\quad{}-\bigl(-\frac{3}{\Delta}+3\log p^2+2\bigr)\,\bigl(K_{2}-K_{14}-K_{18}+K_{22}\bigr)+\bigl(-\frac{3 W}{\Delta}+3 W\log p^2+3 W\bigr)\,\bigl(K_{3}-K_{15}\bigr)\notag\\
+&\quad{}-\bigl(\frac{3 W}{\Delta}-3 W\log p^2+W\bigr)\,\bigl(K_{4}-K_{19}\bigr)+\bigl(-\frac{6}{\Delta}+6\log p^2+2\bigr)\,K_{5}+\bigl(-\frac{6 W}{\Delta}+6 W\log p^2+6 W\bigr)\,K_{6}\notag\\
+&\quad{}-\bigl(-\frac{3}{\Delta}+3\log p^2+3\bigr)\,\bigl(K_{7}-K_{17}\bigr)+\bigl(\frac{3}{\Delta}-3\log p^2+1\bigr)\,\bigl(K_{8}-K_{21}\bigr)-\bigl(-\frac{6}{\Delta}+6\log p^2+6\bigr)\,K_{10}\Bigr]\,,\\
+&D_{6}^{\mathrm{soft},(3)}=\frac{\tau^{ab}|q|^3}{288 \pi^2N|p|^2}\Bigl[\bigl(\frac{6 + 3 W^{2}}{\Delta}-\bigl(3 W^{2} + 6\bigr)\log p^2-3 W^{2}-5\bigr)\,K_{1}\notag\\
+&\quad{}-\bigl(-\frac{3}{\Delta}+3\log p^2+2\bigr)\,\bigl(K_{2}-K_{14}-K_{18}+K_{22}\bigr)-\bigl(\frac{3 W}{\Delta}-3 W\log p^2+W\bigr)\,\bigl(K_{3}-K_{15}\bigr)\notag\\
+&\quad{}+\bigl(-\frac{3 W}{\Delta}+3 W\log p^2+3 W\bigr)\,\bigl(K_{4}-K_{19}\bigr)+\bigl(-\frac{6}{\Delta}+6\log p^2+2\bigr)\,K_{5}+\bigl(-\frac{6 W}{\Delta}+6 W\log p^2+6 W\bigr)\,K_{6}\notag\\
+&\quad{}+\bigl(\frac{3}{\Delta}-3\log p^2+1\bigr)\,\bigl(K_{7}-K_{17}\bigr)-\bigl(-\frac{3}{\Delta}+3\log p^2+3\bigr)\,\bigl(K_{8}-K_{21}\bigr)-\bigl(-\frac{6}{\Delta}+6\log p^2+6\bigr)\,K_{10}\Bigr]\,,\\
+&D_{7}^{\mathrm{soft},(3)}=\frac{\tau^{ab}|q|^3}{7200 \pi^2N|p|^2}\Bigl[\bigl(\frac{60 + 30 W^{2}}{\Delta}+\bigl(60 W^{2} + 120\bigr)\log p^2-\bigl(120 W^{2} + 240\bigr)\log q^2-21 W^{2}+503\bigr)\,K_{1}\notag\\
+&\quad{}+\bigl(\frac{30}{\Delta}+60\log p^2-120\log q^2+44\bigr)\,K_{2}\notag\\
+&\quad{}-\bigl(\frac{30 W}{\Delta}+60 W\log p^2-120 W\log q^2-6 W+60\bigr)\,\bigl(K_{3}+K_{4}\bigr)\notag\\
+&\quad{}-\bigl(\frac{60}{\Delta}+120\log p^2-240\log q^2-40 W^{2}-180 W+428\bigr)\,K_{5}\notag\\
+&\quad{}-\bigl(\frac{60 W}{\Delta}+120 W\log p^2-240 W\log q^2+318 W\bigr)\,K_{6}\notag\\
+&\quad{}+\bigl(\frac{30}{\Delta}+60\log p^2-120\log q^2+174\bigr)\,\bigl(K_{7}+K_{8}\bigr)-80 W\,K_{9}\notag\\
+&\quad{}+\bigl(\frac{60}{\Delta}+120\log p^2-240\log q^2+398\bigr)\,K_{10}+80\,K_{13}\notag\\
+&\quad{}-\bigl(\frac{30}{\Delta}+60\log p^2-120\log q^2+224\bigr)\,\bigl(K_{14}+K_{18}\bigr)\notag\\
+&\quad{}+\bigl(\frac{30 W}{\Delta}+60 W\log p^2-120 W\log q^2+174 W\bigr)\,\bigl(K_{15}+K_{19}\bigr)\notag\\
+&\quad{}-\bigl(\frac{30}{\Delta}+60\log p^2-120\log q^2+214\bigr)\,\bigl(K_{17}+K_{21}\bigr)+\bigl(\frac{30}{\Delta}+60\log p^2-120\log q^2+264\bigr)\,K_{22}\Bigr]\,,\\
+&D_{8}^{\mathrm{soft},(3)}=\frac{\tau^{ab}|q|^3}{5760 \pi^2N|p|^2}\Bigl[-\bigl(-\bigl(500 - 45 \pi^{2}\bigr) W^{2}+48 W-540 - 45 \pi^{2}\bigr)\,K_{1}\notag\\
+&\quad{}+40\,\bigl(K_{2}-K_{14}-K_{18}+K_{22}\bigr)-\bigl(80 W+48\bigr)\,K_{3}-\bigl(80 W-48\bigr)\,K_{4}\notag\\
+&\quad{}-\bigl(\bigl(440 - 45 \pi^{2}\bigr) W^{2}+600 - 45 \pi^{2}\bigr)\,K_{5}-\bigl(\bigl(1000 - 90 \pi^{2}\bigr) W\bigr)\,K_{6}\notag\\
+&\quad{}+80\,\bigl(K_{7}+K_{8}-K_{17}-K_{21}\bigr)+\bigl(\bigl(880 - 90 \pi^{2}\bigr) W\bigr)\,K_{9}+\bigl(1000 - 90 \pi^{2}\bigr)\,K_{10}\notag\\
+&\quad{}-\bigl(880 - 90 \pi^{2}\bigr)\,K_{13}+80 W\,\bigl(K_{15}+K_{19}\bigr)\Bigr]\,.
+\end{align}
+\end{adjustwidth}
+\endgroup
+
+The sum of the nonanalytic terms, including the stress-tensor counterterm,
+gives eq.~\eqref{eq:gn-tjj-soft}.
+\subsubsection{Contact diagrams}
+
+The result for $C_1$ includes both self-energy placements.
+
+The current diagrams carry flavor indices $a,b$ and spacetime indices $\mu,\nu$.
+With these indices suppressed on $C_i$, their contributions are
+\begin{align}
+C_0
+&=-\frac{\tau^{ab}|p|}{32}
+\left(\delta_{\mu\nu}-\frac{p_\mu p_\nu}{p^2}\right)\,,\\
+C_1
+&=\frac{\tau^{ab}|p|}{12\pi^2N}
+\left[\left(\frac1\Delta-\log p^2+\frac{19}{6}\right)\delta_{\mu\nu}
+-\left(\frac1\Delta-\log p^2+\frac{13}{6}\right)\frac{p_\mu p_\nu}{p^2}\right]\,,\\
+C_2
+&=\frac{\tau^{ab}|p|}{12\pi^2N}
+\left[-\left(\frac1\Delta-\log p^2+\frac12\right)\delta_{\mu\nu}
++\left(\frac1\Delta-\log p^2-\frac12\right)\frac{p_\mu p_\nu}{p^2}\right]\,.
+\label{eq:gny-contact-current-diagrams}
+\end{align}
+These kernels are shown in figure~\ref{fig:gny-tjj-contacts}.
+Their poles and logarithms cancel between $C_1$ and $C_2$.
+Their sum is transverse. Adding $C_0$ gives
+\begin{equation}
+\langle J_\mu^a(p)J_\nu^b(-p)\rangle
+=-\frac{\tau^{ab}|p|}{32}
+\left(1-\frac{64}{9\pi^2N}\right)
+\left(\delta_{\mu\nu}-\frac{p_\mu p_\nu}{p^2}\right)
++O(1/N^2)\,.
+\label{eq:gny-contact-current-total}
+\end{equation}
+
+These current two-point functions enter the mixed contacts in
+eq.~\eqref{eq:fermion-mixed-contact}.
+The second mixed contact uses $p\mapsto p+q$.
+
+The linear metric counterterm also contains a mixed metric-current vertex.
+This vertex follows by replacing the derivative in the stress-tensor counterterm with the gauge-covariant derivative.
+Using the symmetric identity tensor in eq.~\eqref{eq:symmetric-identity}, its contribution at order $q^0$ is
+\begin{align}
+C_{TJ}^{(0)}
+&=-\frac{8}{15\pi^2N}\left(\frac1\Delta+4\right)
+\left[I_{\alpha\beta,\mu\lambda}C_{0,\lambda\nu}
++I_{\alpha\beta,\nu\lambda}C_{0,\mu\lambda}
+-\frac23\delta_{\alpha\beta}C_{0,\mu\nu}\right]\,.
+\label{eq:gny-tjj-mixed-counterterm}
+\end{align}
+Here $C_{0,\mu\nu}$ is the free current two-point function in Eq.~\ref{eq:gny-contact-current-diagrams}.
+Adding this counterterm and subtracting the mixed source contacts gives
+\begin{align}
+&Z_T\sum_{i=0}^{8}D_i^{(0)}+C_{TJ}^{(0)}
+-\frac{\tau^{ab}|p|}{64}\left(1-\frac{64}{9\pi^2N}\right)
+(K_{17}+K_{21}-2K_{22})\notag\\
+&\qquad=\frac{\tau^{ab}|p|}{32}\left(1-\frac{64}{9\pi^2N}\right)
+\mathcal H_{TJJ}+O(1/N^2)\,.
+\label{eq:gny-tjj-hard-diagram-sum}
+\end{align}
+The poles cancel in this sum, and its finite part agrees with Eq.~\ref{eq:on-tjj-hard}.
+
+\subsection{GNY model: \texorpdfstring{$\TTT$}{TTT}}
+\label{app:gny-ttt-results}
+The formulas for $D_7,D_8$ use the assignment in figure~\ref{fig:gny-ttt}
+with $T(q)$ on the triangle.
+The other two assignments are denoted by $(D_i)_{\mathrm{cyc}}$.
+The diagrams $D_9,D_{10},D_{11}$ vanish for the same reason as in appendix~\ref{app:gny-tjj-results}.
+
+\subsubsection{Terms independent of the soft momentum}
+The evaluated diagrams give
+\begingroup\allowdisplaybreaks
+\begin{adjustwidth}{-5mm}{-5mm}
+\small
+\begin{align}
+&D_{0}^{(0)}=\frac{N|p|^3}{512}\Bigl[\bigl(L_{1}-L_{3}+L_{6}-L_{7}+L_{11}\bigr)+4\,\bigl(L_{2}-L_{9}+L_{10}\bigr)-6\,L_{4}\notag\\
+&\quad{}+2\,\bigl(L_{5}+L_{8}\bigr)\Bigr]\,,\\
+&D_{1}^{(0)}=-\frac{|p|^3}{23040 \pi^2}\Bigl[\bigl(\frac{60}{\Delta}-60\log p^2+161\bigr)\,L_{1}\notag\\
+&\quad{}+\bigl(\frac{240}{\Delta}-240\log p^2+156\bigr)\,L_{2}-\bigl(\frac{60}{\Delta}-60\log p^2+129\bigr)\,\bigl(L_{3}+L_{7}\bigr)\notag\\
+&\quad{}-\bigl(\frac{360}{\Delta}-360\log p^2+1002\bigr)\,L_{4}+\bigl(\frac{120}{\Delta}-120\log p^2+582\bigr)\,\bigl(L_{5}+L_{8}\bigr)\notag\\
+&\quad{}+\bigl(\frac{60}{\Delta}-60\log p^2+153\bigr)\,\bigl(L_{6}+L_{11}\bigr)-\bigl(\frac{240}{\Delta}-240\log p^2+908\bigr)\,L_{9}\notag\\
+&\quad{}+\bigl(\frac{240}{\Delta}-240\log p^2+924\bigr)\,L_{10}\Bigr]\,,\\
+&D_{2}^{(0)}=-\frac{|p|^3}{23040 \pi^2}\Bigl[\bigl(\frac{60}{\Delta}-60\log p^2+309\bigr)\,L_{1}\notag\\
+&\quad{}+\bigl(\frac{240}{\Delta}-240\log p^2+584\bigr)\,L_{2}-\bigl(\frac{60}{\Delta}-60\log p^2+161\bigr)\,\bigl(L_{3}+L_{7}\bigr)\notag\\
+&\quad{}-\bigl(\frac{360}{\Delta}-360\log p^2+1398\bigr)\,L_{4}+\bigl(\frac{120}{\Delta}-120\log p^2+478\bigr)\,\bigl(L_{5}+L_{8}\bigr)\notag\\
+&\quad{}+\bigl(\frac{60}{\Delta}-60\log p^2+257\bigr)\,\bigl(L_{6}+L_{11}\bigr)-\bigl(\frac{240}{\Delta}-240\log p^2+972\bigr)\,L_{9}\notag\\
+&\quad{}+\bigl(\frac{240}{\Delta}-240\log p^2+996\bigr)\,L_{10}\Bigr]\,,\\
+&D_{4}^{(0)}=\frac{|p|^3}{115200 \pi^2}\Bigl[\bigl(\frac{60}{\Delta}-60\log p^2+125\bigr)\,L_{1}\notag\\
+&\quad{}+\bigl(\frac{240}{\Delta}-240\log p^2+192\bigr)\,L_{2}-\bigl(\frac{60}{\Delta}-60\log p^2+273\bigr)\,\bigl(L_{3}+L_{7}\bigr)\notag\\
+&\quad{}-\bigl(\frac{360}{\Delta}-360\log p^2+1326\bigr)\,L_{4}+\bigl(\frac{120}{\Delta}-120\log p^2+1230\bigr)\,\bigl(L_{5}+L_{8}\bigr)\notag\\
+&\quad{}-\bigl(-\frac{60}{\Delta}+60\log p^2+63\bigr)\,\bigl(L_{6}+L_{11}\bigr)-\bigl(\frac{240}{\Delta}-240\log p^2+1484\bigr)\,L_{9}\notag\\
+&\quad{}+\bigl(\frac{240}{\Delta}-240\log p^2+1140\bigr)\,L_{10}\Bigr]\,,\\
+&D_{5}^{(0)}=\frac{|p|^3}{5644800 \pi^2}\Bigl[\bigl(\frac{2940}{\Delta}-2940\log p^2+11501\bigr)\,L_{1}\notag\\
+&\quad{}+\bigl(\frac{11760}{\Delta}-11760\log p^2+12376\bigr)\,L_{2}+\bigl(-\frac{2940}{\Delta}+2940\log p^2+3311\bigr)\,L_{3}\notag\\
+&\quad{}-\bigl(\frac{17640}{\Delta}-17640\log p^2+41622\bigr)\,L_{4}-\bigl(-\frac{5880}{\Delta}+5880\log p^2+7042\bigr)\,L_{5}\notag\\
+&\quad{}+\bigl(\frac{2940}{\Delta}-2940\log p^2+10465\bigr)\,L_{6}-\bigl(-\frac{5460}{\Delta}+5460\log p^2+1093\bigr)\,L_{7}\notag\\
+&\quad{}-\bigl(\frac{10920}{\Delta}-10920\log p^2+27690\bigr)\,L_{8}-\bigl(\frac{28560}{\Delta}-28560\log p^2+86196\bigr)\,L_{9}\notag\\
+&\quad{}+\bigl(\frac{28560}{\Delta}-28560\log p^2+104620\bigr)\,L_{10}+\bigl(\frac{11340}{\Delta}-11340\log p^2+36973\bigr)\,L_{11}\Bigr]\,,\\
+&D_{7}^{(0)}=\frac{|p|^3}{28800 \pi^2}\Bigl[-\bigl(-\frac{30}{\Delta}+60\log p^2+25\bigr)\,L_{1}\notag\\
+&\quad{}-\bigl(-\frac{120}{\Delta}+240\log p^2+558\bigr)\,L_{2}+\bigl(-\frac{30}{\Delta}+60\log p^2+27\bigr)\,\bigl(L_{3}+L_{7}\bigr)\notag\\
+&\quad{}+\bigl(-\frac{180}{\Delta}+360\log p^2+24\bigr)\,L_{4}+\bigl(\frac{60}{\Delta}-120\log p^2+330\bigr)\,\bigl(L_{5}+L_{8}\bigr)\notag\\
+&\quad{}-\bigl(-\frac{30}{\Delta}+60\log p^2+63\bigr)\,\bigl(L_{6}+L_{11}\bigr)-\bigl(\frac{120}{\Delta}-240\log p^2+284\bigr)\,L_{9}\notag\\
+&\quad{}+\bigl(\frac{120}{\Delta}-240\log p^2+240\bigr)\,L_{10}\Bigr]\,,\\
+&D_{8}^{(0)}=-\frac{|p|^3}{1411200 \pi^2}\Bigl[238\,L_{1}-1162\,L_{2}\notag\\
+&\quad{}-\bigl(-\frac{1050}{\Delta}+2100\log p^2+1073\bigr)\,\bigl(L_{3}+L_{7}\bigr)+4914\,L_{4}\notag\\
+&\quad{}-\bigl(\frac{2100}{\Delta}-4200\log p^2+9838\bigr)\,\bigl(L_{5}+L_{8}\bigr)+\bigl(\frac{1050}{\Delta}-2100\log p^2+2147\bigr)\,\bigl(L_{6}+L_{11}\bigr)\notag\\
+&\quad{}-\bigl(\frac{4200}{\Delta}-8400\log p^2+7188\bigr)\,L_{9}+\bigl(\frac{4200}{\Delta}-8400\log p^2+14440\bigr)\,L_{10}\Bigr]\,,\\
+&D_{12}^{(0)}=\frac{|p|^3}{705600 \pi^2}\Bigl[2807\,L_{1}+9772\,L_{2}\notag\\
+&\quad{}-\bigl(-\frac{560}{\Delta}+1680\log p^2+2320\bigr)\,\bigl(L_{3}+L_{7}\bigr)-12474\,L_{4}\notag\\
+&\quad{}-\bigl(\frac{1120}{\Delta}-3360\log p^2+3536\bigr)\,\bigl(L_{5}+L_{8}\bigr)+\bigl(\frac{560}{\Delta}-1680\log p^2+6430\bigr)\,\bigl(L_{6}+L_{11}\bigr)\notag\\
+&\quad{}-\bigl(\frac{2240}{\Delta}-6720\log p^2+24600\bigr)\,L_{9}+\bigl(\frac{2240}{\Delta}-6720\log p^2+26168\bigr)\,L_{10}\Bigr]\,,\\
+&(D_{7})_{\mathrm{cyc}}^{(0)}=\frac{|p|^3}{2822400 \pi^2}\Bigl[\bigl(\frac{5880}{\Delta}-11760\log p^2+25844\bigr)\,L_{1}\notag\\
+&\quad{}-\bigl(-\frac{23520}{\Delta}+47040\log p^2+16016\bigr)\,L_{2}-\bigl(\frac{3150}{\Delta}-6300\log p^2+2605\bigr)\,\bigl(L_{3}+L_{7}\bigr)\notag\\
+&\quad{}-\bigl(\frac{35280}{\Delta}-70560\log p^2+90888\bigr)\,L_{4}+\bigl(\frac{6300}{\Delta}-12600\log p^2+19798\bigr)\,\bigl(L_{5}+L_{8}\bigr)\notag\\
+&\quad{}+\bigl(\frac{8610}{\Delta}-17220\log p^2+35755\bigr)\,\bigl(L_{6}+L_{11}\bigr)-\bigl(\frac{34440}{\Delta}-68880\log p^2+139380\bigr)\,L_{9}\notag\\
+&\quad{}+\bigl(\frac{34440}{\Delta}-68880\log p^2+154276\bigr)\,L_{10}\Bigr]\,,\\
+&(D_{8})_{\mathrm{cyc}}^{(0)}=-\frac{|p|^3}{2822400 \pi^2}\Bigl[1792\,L_{1}-448\,L_{2}\notag\\
+&\quad{}+\bigl(\frac{6090}{\Delta}-12180\log p^2+6595\bigr)\,\bigl(L_{3}+L_{7}\bigr)+12096\,L_{4}\notag\\
+&\quad{}-\bigl(\frac{12180}{\Delta}-24360\log p^2+66586\bigr)\,\bigl(L_{5}+L_{8}\bigr)\notag\\
+&\quad{}+\bigl(\frac{6090}{\Delta}-12180\log p^2+32915\bigr)\,\bigl(L_{6}+L_{11}\bigr)-\bigl(\frac{24360}{\Delta}-48720\log p^2+147060\bigr)\,L_{9}\notag\\
+&\quad{}+\bigl(\frac{24360}{\Delta}-48720\log p^2+152548\bigr)\,L_{10}\Bigr]\,.
+\end{align}
+\end{adjustwidth}
+\endgroup
+The reflected placements are
+\begin{equation}
+D_3^{(0)}=D_1^{(0)}\,,\qquad
+D_6^{(0)}=\left.D_5^{(0)}\right|_{\mu\leftrightarrow\rho,\,\nu\leftrightarrow\sigma}\,.
+\end{equation}
+
+\subsubsection{Contributions from soft momentum regions}
+The linear terms are
+\begin{equation}
+D_i^{\mathrm{soft},(1)}=0\,,\qquad i=0,1,2,3,4,5,6,7,8,12\,.
+\end{equation}
+\begin{equation}
+(D_i)_{\mathrm{cyc}}^{\mathrm{soft},(1)}=0\,,\qquad i=7,8\,.
+\end{equation}
+The quadratic terms are
+\begingroup\allowdisplaybreaks
+\begin{adjustwidth}{-5mm}{-5mm}
+\small
+\begin{align}
+&D_{1}^{\mathrm{soft},(2)}=-\frac{|q|^2|p|}{288 \pi^2}\Bigl[-\bigl(L_{16}+L_{18}+L_{21}-L_{28}-L_{35}\bigr)+W\,L_{24}\Bigr]\,,\\
+&D_{3}^{\mathrm{soft},(2)}=\frac{|q|^2|p|}{288 \pi^2}\Bigl[-\bigl(L_{16}+L_{18}+L_{21}-L_{28}-L_{35}\bigr)+W\,L_{24}\Bigr]\,,\\
+&D_{7}^{\mathrm{soft},(2)}=-\frac{|q|^2|p|}{480 \pi^2}\Bigl[\bigl(L_{15}+L_{24}-L_{32}\bigr)\Bigr]\,,\\
+&D_{8}^{\mathrm{soft},(2)}=\frac{|q|^2|p|}{480 \pi^2}\Bigl[\bigl(L_{24}-L_{32}\bigr)\Bigr]\,,\\
+&D_{12}^{\mathrm{soft},(2)}=\frac{|q|^2|p|}{480 \pi^2}\Bigl[L_{15}\Bigr]\,.
+\end{align}
+\end{adjustwidth}
+\endgroup
+\begin{equation}
+D_i^{\mathrm{soft},(2)}=0\,,\qquad i=0,2,4,5,6\,.
+\end{equation}
+\begin{equation}
+(D_i)_{\mathrm{cyc}}^{\mathrm{soft},(2)}=0\,,\qquad i=7,8\,.
+\end{equation}
+The cubic terms are
+\begingroup\allowdisplaybreaks
+\begin{adjustwidth}{-5mm}{-5mm}
+\small
+\begin{align}
+&D_{0}^{\mathrm{soft},(3)}=\frac{N|q|^3}{512}\Bigl[2\,\bigl(L_{2}-L_{3}-L_{5}+L_{6}-L_{7}\bigr)\notag\\
+&\quad{}-2\,\bigl(L_{8}-L_{11}-L_{13}-L_{14}+L_{15}\bigr)+2\,\bigl(L_{22}+L_{23}\bigr)+6\,\bigl(L_{9}-L_{30}-L_{36}\bigr)\notag\\
+&\quad{}-W\,\bigl(L_{16}+L_{18}+L_{25}+L_{26}\bigr)+\bigl(L_{17}+L_{20}\bigr)+3\,L_{19}-4 W\,L_{21}+\bigl(W^{2}+2\bigr)\,L_{24}\notag\\
+&\quad{}+2 W\,\bigl(L_{28}+L_{33}+L_{35}+L_{38}\bigr)-4\,\bigl(L_{29}+L_{37}\bigr)\Bigr]\,,\\
+&D_{1}^{\mathrm{soft},(3)}=-\frac{|q|^3}{4608 \pi^2}\Bigl[\bigl(\frac{24}{\Delta}-24\log q^2+102\bigr)\,\bigl(L_{2}-L_{3}-L_{5}+L_{6}-L_{7}\bigr)\notag\\
+&\quad{}-\bigl(\frac{24}{\Delta}-24\log q^2+102\bigr)\,\bigl(L_{8}-L_{11}\bigr)+\bigl(\frac{72}{\Delta}-72\log q^2+306\bigr)\,L_{9}\notag\\
+&\quad{}+\bigl(\frac{24}{\Delta}-24\log q^2+110\bigr)\,\bigl(L_{13}+L_{23}\bigr)+\bigl(\frac{24}{\Delta}-24\log q^2+78\bigr)\,L_{14}\notag\\
+&\quad{}-\bigl(\frac{24}{\Delta}-24\log q^2+106\bigr)\,L_{15}-\bigl(\frac{12 W}{\Delta}-12 W\log q^2+13 W\bigr)\,\bigl(L_{16}+L_{18}+L_{25}\bigr)\notag\\
+&\quad{}+\bigl(\frac{12}{\Delta}-12\log q^2+13\bigr)\,L_{17}+\bigl(\frac{36}{\Delta}-36\log q^2+55\bigr)\,L_{19}+\bigl(\frac{12}{\Delta}-12\log q^2+29\bigr)\,L_{20}\notag\\
+&\quad{}-\bigl(\frac{48 W}{\Delta}-48 W\log q^2+172 W\bigr)\,L_{21}+\bigl(\frac{24}{\Delta}-24\log q^2+62\bigr)\,L_{22}\notag\\
+&\quad{}+\bigl(\frac{24 + 12 W^{2}}{\Delta}-\bigl(12 W^{2} + 24\bigr)\log q^2+13 W^{2}+106\bigr)\,L_{24}-\bigl(\frac{12 W}{\Delta}-12 W\log q^2+29 W\bigr)\,L_{26}\notag\\
+&\quad{}+\bigl(\frac{24 W}{\Delta}-24 W\log q^2+62 W\bigr)\,L_{28}-\bigl(\frac{48}{\Delta}-48\log q^2+172\bigr)\,L_{29}\notag\\
+&\quad{}-\bigl(\frac{72}{\Delta}-72\log q^2+298\bigr)\,L_{30}+\bigl(\frac{24 W}{\Delta}-24 W\log q^2+110 W\bigr)\,L_{33}\notag\\
+&\quad{}+\bigl(\frac{24 W}{\Delta}-24 W\log q^2+94 W\bigr)\,L_{35}-\bigl(\frac{72}{\Delta}-72\log q^2+234\bigr)\,L_{36}\notag\\
+&\quad{}-\bigl(\frac{48}{\Delta}-48\log q^2+188\bigr)\,L_{37}+\bigl(\frac{24 W}{\Delta}-24 W\log q^2+78 W\bigr)\,L_{38}\Bigr]\,,\\
+&D_{2}^{\mathrm{soft},(3)}=-\frac{|q|^3}{1152 \pi^2}\Bigl[\bigl(\frac{6}{\Delta}-6\log p^2+22\bigr)\,\bigl(L_{2}-L_{3}-L_{7}+L_{13}+L_{14}\bigr)\notag\\
+&\quad{}-\bigl(\frac{6}{\Delta}-6\log p^2+22\bigr)\,L_{15}-\bigl(\frac{6}{\Delta}-6\log p^2+16\bigr)\,\bigl(L_{5}-L_{6}+L_{8}-L_{11}-L_{22}\bigr)\notag\\
+&\quad{}+\bigl(\frac{6}{\Delta}-6\log p^2+16\bigr)\,L_{23}+\bigl(\frac{18}{\Delta}-18\log p^2+48\bigr)\,\bigl(L_{9}-L_{30}-L_{36}\bigr)\notag\\
+&\quad{}-\bigl(\frac{3 W}{\Delta}-3 W\log p^2+11 W\bigr)\,\bigl(L_{16}+L_{18}\bigr)+\bigl(\frac{3}{\Delta}-3\log p^2+8\bigr)\,\bigl(L_{17}+L_{20}\bigr)\notag\\
+&\quad{}+\bigl(\frac{9}{\Delta}-9\log p^2+24\bigr)\,L_{19}-\bigl(\frac{12 W}{\Delta}-12 W\log p^2+44 W\bigr)\,L_{21}\notag\\
+&\quad{}+\bigl(\frac{6 + 3 W^{2}}{\Delta}-\bigl(3 W^{2} + 6\bigr)\log p^2+11 W^{2}+19\bigr)\,L_{24}-\bigl(\frac{3 W}{\Delta}-3 W\log p^2+8 W\bigr)\,\bigl(L_{25}+L_{26}\bigr)\notag\\
+&\quad{}+\bigl(\frac{6 W}{\Delta}-6 W\log p^2+22 W\bigr)\,\bigl(L_{28}+L_{35}\bigr)-\bigl(\frac{12}{\Delta}-12\log p^2+32\bigr)\,\bigl(L_{29}+L_{37}\bigr)\notag\\
+&\quad{}+\bigl(\frac{6 W}{\Delta}-6 W\log p^2+16 W\bigr)\,\bigl(L_{33}+L_{38}\bigr)\Bigr]\,,\\
+&D_{3}^{\mathrm{soft},(3)}=-\frac{|q|^3}{4608 \pi^2}\Bigl[\bigl(\frac{24}{\Delta}-24\log q^2+102\bigr)\,\bigl(L_{2}-L_{3}-L_{5}+L_{6}-L_{7}\bigr)\notag\\
+&\quad{}-\bigl(\frac{24}{\Delta}-24\log q^2+102\bigr)\,\bigl(L_{8}-L_{11}\bigr)+\bigl(\frac{72}{\Delta}-72\log q^2+306\bigr)\,L_{9}\notag\\
+&\quad{}+\bigl(\frac{24}{\Delta}-24\log q^2+78\bigr)\,\bigl(L_{13}+L_{23}\bigr)+\bigl(\frac{24}{\Delta}-24\log q^2+110\bigr)\,L_{14}\notag\\
+&\quad{}-\bigl(\frac{24}{\Delta}-24\log q^2+106\bigr)\,L_{15}-\bigl(\frac{12 W}{\Delta}-12 W\log q^2+45 W\bigr)\,\bigl(L_{16}+L_{18}+L_{25}\bigr)\notag\\
+&\quad{}+\bigl(\frac{12}{\Delta}-12\log q^2+45\bigr)\,L_{17}+\bigl(\frac{36}{\Delta}-36\log q^2+119\bigr)\,L_{19}+\bigl(\frac{12}{\Delta}-12\log q^2+29\bigr)\,L_{20}\notag\\
+&\quad{}-\bigl(\frac{48 W}{\Delta}-48 W\log q^2+204 W\bigr)\,L_{21}+\bigl(\frac{24}{\Delta}-24\log q^2+126\bigr)\,L_{22}\notag\\
+&\quad{}+\bigl(\frac{24 + 12 W^{2}}{\Delta}-\bigl(12 W^{2} + 24\bigr)\log q^2+45 W^{2}+106\bigr)\,L_{24}-\bigl(\frac{12 W}{\Delta}-12 W\log q^2+29 W\bigr)\,L_{26}\notag\\
+&\quad{}+\bigl(\frac{24 W}{\Delta}-24 W\log q^2+126 W\bigr)\,L_{28}-\bigl(\frac{48}{\Delta}-48\log q^2+204\bigr)\,L_{29}\notag\\
+&\quad{}-\bigl(\frac{72}{\Delta}-72\log q^2+266\bigr)\,L_{30}+\bigl(\frac{24 W}{\Delta}-24 W\log q^2+78 W\bigr)\,L_{33}\notag\\
+&\quad{}+\bigl(\frac{24 W}{\Delta}-24 W\log q^2+94 W\bigr)\,L_{35}-\bigl(\frac{72}{\Delta}-72\log q^2+330\bigr)\,L_{36}\notag\\
+&\quad{}-\bigl(\frac{48}{\Delta}-48\log q^2+188\bigr)\,L_{37}+\bigl(\frac{24 W}{\Delta}-24 W\log q^2+110 W\bigr)\,L_{38}\Bigr]\,,\\
+&D_{4}^{\mathrm{soft},(3)}=\frac{|q|^3}{2822400 \pi^2}\Bigl[9856\,L_{1}\notag\\
+&\quad{}+\bigl(\frac{2940}{\Delta}+2940\log p^2-5880\log q^2+11410\bigr)\,L_{2}\notag\\
+&\quad{}-\bigl(\frac{2940}{\Delta}+2940\log p^2-5880\log q^2+17794\bigr)\,\bigl(L_{3}+L_{7}\bigr)+6384\,L_{4}\notag\\
+&\quad{}-\bigl(\frac{2940}{\Delta}+2940\log p^2-5880\log q^2+17878\bigr)\,\bigl(L_{5}+L_{8}\bigr)\notag\\
+&\quad{}+\bigl(\frac{2940}{\Delta}+2940\log p^2-5880\log q^2+12166\bigr)\,\bigl(L_{6}+L_{11}\bigr)\notag\\
+&\quad{}+\bigl(\frac{8820}{\Delta}+8820\log p^2-17640\log q^2+47978\bigr)\,L_{9}\notag\\
+&\quad{}+\bigl(\frac{8400}{\Delta}-8400\log p^2+13824\bigr)\,\bigl(L_{10}-L_{34}-L_{39}\bigr)-19712 W\,L_{12}\notag\\
+&\quad{}+\bigl(\frac{2940}{\Delta}+2940\log p^2-5880\log q^2+15834\bigr)\,\bigl(L_{13}+L_{14}\bigr)\notag\\
+&\quad{}-\bigl(\frac{2940}{\Delta}+2940\log p^2-5880\log q^2-4928 W^{2}+13846\bigr)\,L_{15}\notag\\
+&\quad{}-\bigl(\frac{1470 W}{\Delta}+1470 W\log p^2-2940 W\log q^2+3507 W\bigr)\,\bigl(L_{16}+L_{18}\bigr)\notag\\
+&\quad{}+\bigl(\frac{1470}{\Delta}+1470\log p^2-2940\log q^2+693\bigr)\,\bigl(L_{17}+L_{20}\bigr)\notag\\
+&\quad{}+\bigl(\frac{4410}{\Delta}+4410\log p^2-8820\log q^2+7819\bigr)\,L_{19}\notag\\
+&\quad{}-\bigl(\frac{5880 W}{\Delta}+5880 W\log p^2-11760 W\log q^2+18900 W\bigr)\,L_{21}\notag\\
+&\quad{}+\bigl(\frac{2940}{\Delta}+2940\log p^2-5880\log q^2+15918\bigr)\,\bigl(L_{22}+L_{23}\bigr)\notag\\
+&\quad{}+\bigl(\frac{2940 + 1470 W^{2}}{\Delta}+\bigl(1470 W^{2} + 2940\bigr)\log p^2-\bigl(2940 W^{2} + 5880\bigr)\log q^2+315 W^{2}+12796\bigr)\,L_{24}\notag\\
+&\quad{}-\bigl(\frac{1470 W}{\Delta}+1470 W\log p^2-2940 W\log q^2+3549 W\bigr)\,\bigl(L_{25}+L_{26}\bigr)\notag\\
+&\quad{}+\bigl(\frac{4200}{\Delta}-4200\log p^2+6912\bigr)\,L_{27}\notag\\
+&\quad{}+\bigl(\frac{2940 W}{\Delta}+2940 W\log p^2-5880 W\log q^2+15834 W\bigr)\,\bigl(L_{28}+L_{35}\bigr)\notag\\
+&\quad{}-\bigl(\frac{5880}{\Delta}+5880\log p^2-11760\log q^2+20412\bigr)\,\bigl(L_{29}+L_{37}\bigr)\notag\\
+&\quad{}-\bigl(\frac{8820}{\Delta}+8820\log p^2-17640\log q^2+42098\bigr)\,\bigl(L_{30}+L_{36}\bigr)-12768 W\,L_{31}\notag\\
+&\quad{}+\bigl(\frac{4200}{\Delta}-4200\log p^2+3192 W^{2}+10104\bigr)\,L_{32}\notag\\
+&\quad{}+\bigl(\frac{2940 W}{\Delta}+2940 W\log p^2-5880 W\log q^2+15918 W\bigr)\,\bigl(L_{33}+L_{38}\bigr)\Bigr]\,,\\
+&D_{5}^{\mathrm{soft},(3)}=\frac{|q|^3}{28800 \pi^2}\Bigl[\bigl(\frac{30}{\Delta}-30\log p^2+42\bigr)\,\bigl(L_{2}-L_{3}+L_{13}\bigr)\notag\\
+&\quad{}-\bigl(\frac{30}{\Delta}-30\log p^2+12\bigr)\,\bigl(L_{5}-L_{6}-L_{22}\bigr)-\bigl(\frac{30}{\Delta}-30\log p^2+82\bigr)\,\bigl(L_{7}-L_{14}\bigr)\notag\\
+&\quad{}-\bigl(\frac{30}{\Delta}-30\log p^2+32\bigr)\,\bigl(L_{8}-L_{23}\bigr)+\bigl(\frac{90}{\Delta}-90\log p^2+216\bigr)\,\bigl(L_{9}-L_{30}-L_{36}\bigr)\notag\\
+&\quad{}+\bigl(\frac{30}{\Delta}-30\log p^2+152\bigr)\,L_{11}-\bigl(\frac{30}{\Delta}-30\log p^2+62\bigr)\,L_{15}\notag\\
+&\quad{}-\bigl(\frac{15 W}{\Delta}-15 W\log p^2+21 W\bigr)\,L_{16}+\bigl(\frac{15}{\Delta}-15\log p^2+6\bigr)\,L_{17}\notag\\
+&\quad{}-\bigl(\frac{15 W}{\Delta}-15 W\log p^2+41 W\bigr)\,L_{18}+\bigl(\frac{45}{\Delta}-45\log p^2+108\bigr)\,L_{19}\notag\\
+&\quad{}+\bigl(\frac{15}{\Delta}-15\log p^2+76\bigr)\,L_{20}-\bigl(\frac{60 W}{\Delta}-60 W\log p^2+84 W\bigr)\,L_{21}\notag\\
+&\quad{}+\bigl(\frac{30 + 15 W^{2}}{\Delta}-\bigl(15 W^{2} + 30\bigr)\log p^2+21 W^{2}+107\bigr)\,L_{24}-\bigl(\frac{15 W}{\Delta}-15 W\log p^2+6 W\bigr)\,L_{25}\notag\\
+&\quad{}-\bigl(\frac{15 W}{\Delta}-15 W\log p^2+16 W\bigr)\,L_{26}+\bigl(\frac{30 W}{\Delta}-30 W\log p^2+42 W\bigr)\,L_{28}\notag\\
+&\quad{}-\bigl(\frac{60}{\Delta}-60\log p^2+24\bigr)\,L_{29}+\bigl(\frac{30 W}{\Delta}-30 W\log p^2+12 W\bigr)\,L_{33}\notag\\
+&\quad{}+\bigl(\frac{30 W}{\Delta}-30 W\log p^2+82 W\bigr)\,L_{35}-\bigl(\frac{60}{\Delta}-60\log p^2+304\bigr)\,L_{37}\notag\\
+&\quad{}+\bigl(\frac{30 W}{\Delta}-30 W\log p^2+32 W\bigr)\,L_{38}\Bigr]\,,\\
+&D_{6}^{\mathrm{soft},(3)}=\frac{|q|^3}{28800 \pi^2}\Bigl[\bigl(\frac{30}{\Delta}-30\log p^2+42\bigr)\,\bigl(L_{2}-L_{7}+L_{14}\bigr)\notag\\
+&\quad{}-\bigl(\frac{30}{\Delta}-30\log p^2+82\bigr)\,\bigl(L_{3}-L_{13}\bigr)-\bigl(\frac{30}{\Delta}-30\log p^2+32\bigr)\,\bigl(L_{5}-L_{22}\bigr)\notag\\
+&\quad{}+\bigl(\frac{30}{\Delta}-30\log p^2+152\bigr)\,L_{6}-\bigl(\frac{30}{\Delta}-30\log p^2+12\bigr)\,\bigl(L_{8}-L_{11}-L_{23}\bigr)\notag\\
+&\quad{}+\bigl(\frac{90}{\Delta}-90\log p^2+216\bigr)\,\bigl(L_{9}-L_{30}-L_{36}\bigr)-\bigl(\frac{30}{\Delta}-30\log p^2+62\bigr)\,L_{15}\notag\\
+&\quad{}-\bigl(\frac{15 W}{\Delta}-15 W\log p^2+41 W\bigr)\,L_{16}+\bigl(\frac{15}{\Delta}-15\log p^2+76\bigr)\,L_{17}\notag\\
+&\quad{}-\bigl(\frac{15 W}{\Delta}-15 W\log p^2+21 W\bigr)\,L_{18}+\bigl(\frac{45}{\Delta}-45\log p^2+108\bigr)\,L_{19}+\bigl(\frac{15}{\Delta}-15\log p^2+6\bigr)\,L_{20}\notag\\
+&\quad{}-\bigl(\frac{60 W}{\Delta}-60 W\log p^2+84 W\bigr)\,L_{21}+\bigl(\frac{30 + 15 W^{2}}{\Delta}-\bigl(15 W^{2} + 30\bigr)\log p^2+21 W^{2}+107\bigr)\,L_{24}\notag\\
+&\quad{}-\bigl(\frac{15 W}{\Delta}-15 W\log p^2+16 W\bigr)\,L_{25}-\bigl(\frac{15 W}{\Delta}-15 W\log p^2+6 W\bigr)\,L_{26}\notag\\
+&\quad{}+\bigl(\frac{30 W}{\Delta}-30 W\log p^2+82 W\bigr)\,L_{28}-\bigl(\frac{60}{\Delta}-60\log p^2+304\bigr)\,L_{29}\notag\\
+&\quad{}+\bigl(\frac{30 W}{\Delta}-30 W\log p^2+32 W\bigr)\,L_{33}+\bigl(\frac{30 W}{\Delta}-30 W\log p^2+42 W\bigr)\,L_{35}\notag\\
+&\quad{}-\bigl(\frac{60}{\Delta}-60\log p^2+24\bigr)\,L_{37}+\bigl(\frac{30 W}{\Delta}-30 W\log p^2+12 W\bigr)\,L_{38}\Bigr]\,,\\
+&D_{7}^{\mathrm{soft},(3)}=\frac{|q|^3}{1411200 \pi^2}\Bigl[1232\,L_{1}\notag\\
+&\quad{}+\bigl(\frac{2940}{\Delta}+5880\log p^2-11760\log q^2+10430\bigr)\,L_{2}\notag\\
+&\quad{}-\bigl(\frac{2940}{\Delta}+5880\log p^2-11760\log q^2+11228\bigr)\,\bigl(L_{3}+L_{7}\bigr)+5208\,L_{4}\notag\\
+&\quad{}-\bigl(\frac{2940}{\Delta}+5880\log p^2-11760\log q^2+21896\bigr)\,\bigl(L_{5}+L_{8}\bigr)\notag\\
+&\quad{}+\bigl(\frac{2940}{\Delta}+5880\log p^2-11760\log q^2+16772\bigr)\,\bigl(L_{6}+L_{11}\bigr)\notag\\
+&\quad{}+\bigl(\frac{8820}{\Delta}+17640\log p^2-35280\log q^2+51016\bigr)\,L_{9}\notag\\
+&\quad{}+\bigl(\frac{2730}{\Delta}-5460\log p^2+10422\bigr)\,\bigl(L_{10}-L_{34}-L_{39}\bigr)-2464 W\,L_{12}\notag\\
+&\quad{}+\bigl(\frac{2940}{\Delta}+5880\log p^2-11760\log q^2+7308\bigr)\,\bigl(L_{13}+L_{14}\bigr)\notag\\
+&\quad{}-\bigl(\frac{2940}{\Delta}+5880\log p^2-11760\log q^2-616 W^{2}-4410 W+12572\bigr)\,L_{15}\notag\\
+&\quad{}-\bigl(\frac{1470 W}{\Delta}+2940 W\log p^2-5880 W\log q^2-5166 W+4410\bigr)\,L_{16}\notag\\
+&\quad{}+\bigl(\frac{1470}{\Delta}+2940\log p^2-5880\log q^2-2394\bigr)\,\bigl(L_{17}+L_{20}\bigr)\notag\\
+&\quad{}-\bigl(\frac{1470 W}{\Delta}+2940 W\log p^2-5880 W\log q^2-5166 W+1470\bigr)\,L_{18}\notag\\
+&\quad{}+\bigl(\frac{4410}{\Delta}+8820\log p^2-17640\log q^2-6832\bigr)\,L_{19}\notag\\
+&\quad{}-\bigl(\frac{5880 W}{\Delta}+11760 W\log p^2-23520 W\log q^2+13020 W\bigr)\,L_{21}\notag\\
+&\quad{}+\bigl(\frac{2940}{\Delta}+5880\log p^2-11760\log q^2+17976\bigr)\,\bigl(L_{22}+L_{23}\bigr)\notag\\
+&\quad{}+\bigl(\frac{2940 + 1470 W^{2}}{\Delta}+\bigl(2940 W^{2} + 5880\bigr)\log p^2\notag\\
+&\quad{}-\bigl(5880 W^{2} + 11760\bigr)\log q^2-5565 W^{2}+1470 W+10787\bigr)\,L_{24}\notag\\
+&\quad{}-\bigl(\frac{1470 W}{\Delta}+2940 W\log p^2-5880 W\log q^2+168 W+1470\bigr)\,\bigl(L_{25}+L_{26}\bigr)\notag\\
+&\quad{}+\bigl(\frac{1365}{\Delta}-2730\log p^2+5211\bigr)\,L_{27}\notag\\
+&\quad{}+\bigl(\frac{2940 W}{\Delta}+5880 W\log p^2-11760 W\log q^2+7308 W\bigr)\,\bigl(L_{28}+L_{35}\bigr)\notag\\
+&\quad{}-\bigl(\frac{5880}{\Delta}+11760\log p^2-23520\log q^2+25704\bigr)\,\bigl(L_{29}+L_{37}\bigr)\notag\\
+&\quad{}-\bigl(\frac{8820}{\Delta}+17640\log p^2-35280\log q^2+39256\bigr)\,\bigl(L_{30}+L_{36}\bigr)-10416 W\,L_{31}\notag\\
+&\quad{}+\bigl(\frac{1365}{\Delta}-2730\log p^2+2604 W^{2}+1470 W+7815\bigr)\,L_{32}\notag\\
+&\quad{}+\bigl(\frac{2940 W}{\Delta}+5880 W\log p^2-11760 W\log q^2+17976 W\bigr)\,\bigl(L_{33}+L_{38}\bigr)\Bigr]\,,\\
+&D_{8}^{\mathrm{soft},(3)}=\frac{|q|^3}{11289600 \pi^2}\Bigl[-\bigl(217280 - 22050 \pi^{2}\bigr)\,L_{1}\notag\\
+&\quad{}+\bigl(887600 - 88200 \pi^{2}\bigr)\,L_{2}-25760\,\bigl(L_{3}+L_{7}-L_{13}-L_{14}\bigr)-\bigl(203280 - 22050 \pi^{2}\bigr)\,L_{4}\notag\\
+&\quad{}-\bigl(468160 - 44100 \pi^{2}\bigr)\,\bigl(L_{5}+L_{8}-L_{22}-L_{23}\bigr)+\bigl(224000 - 22050 \pi^{2}\bigr)\,\bigl(L_{6}+L_{11}\bigr)\notag\\
+&\quad{}-\bigl(436800 - 44100 \pi^{2}\bigr)\,\bigl(L_{9}-L_{30}-L_{36}\bigr)\notag\\
+&\quad{}+\bigl(-\frac{31920}{\Delta}+63840\log p^2+284944 - 44100 \pi^{2}\bigr)\,\bigl(L_{10}-L_{34}-L_{39}\bigr)\notag\\
+&\quad{}+\bigl(\bigl(434560 - 44100 \pi^{2}\bigr) W\bigr)\,L_{12}\notag\\
+&\quad{}-\bigl(\bigl(108640 - 11025 \pi^{2}\bigr) W^{2}+134400 - 11025 \pi^{2}\bigr)\,L_{15}-\bigl(12880 W+11760\bigr)\,L_{16}\notag\\
+&\quad{}+\bigl(112000 - 11025 \pi^{2}\bigr)\,\bigl(L_{17}+L_{20}\bigr)-\bigl(12880 W-11760\bigr)\,L_{18}\notag\\
+&\quad{}-\bigl(218400 - 22050 \pi^{2}\bigr)\,L_{19}-\bigl(\bigl(1775200 - 176400 \pi^{2}\bigr) W\bigr)\,L_{21}\notag\\
+&\quad{}-\bigl(-\bigl(443800 - 44100 \pi^{2}\bigr) W^{2}+11760 W+242760 - 22050 \pi^{2}\bigr)\,L_{24}\notag\\
+&\quad{}+\bigl(-\bigl(234080 - 22050 \pi^{2}\bigr) W+11760\bigr)\,\bigl(L_{25}+L_{26}\bigr)\notag\\
+&\quad{}+\bigl(-\frac{15960}{\Delta}+31920\log p^2+142472 - 22050 \pi^{2}\bigr)\,L_{27}+25760 W\,\bigl(L_{28}+L_{35}\bigr)\notag\\
+&\quad{}-\bigl(448000 - 44100 \pi^{2}\bigr)\,\bigl(L_{29}+L_{37}\bigr)+\bigl(\bigl(406560 - 44100 \pi^{2}\bigr) W\bigr)\,L_{31}\notag\\
+&\quad{}-\bigl(\frac{15960}{\Delta}-31920\log p^2+\bigl(101640 - 11025 \pi^{2}\bigr) W^{2}+11760 W-40832 - 11025 \pi^{2}\bigr)\,L_{32}\notag\\
+&\quad{}+\bigl(\bigl(468160 - 44100 \pi^{2}\bigr) W\bigr)\,\bigl(L_{33}+L_{38}\bigr)\Bigr]\,,\\
+&D_{12}^{\mathrm{soft},(3)}=\frac{|q|^3}{2822400 \pi^2}\Bigl[\bigl(6387710 - 646800 \pi^{2}\bigr)\,L_{1}\notag\\
+&\quad{}-\bigl(25531520 - 2587200 \pi^{2}\bigr)\,L_{2}-10360\,\bigl(L_{3}+L_{7}-L_{13}-L_{14}\bigr)\notag\\
+&\quad{}+\bigl(10447920 - 1058400 \pi^{2}\bigr)\,L_{4}+\bigl(4637920 - 470400 \pi^{2}\bigr)\,\bigl(L_{5}+L_{8}-L_{22}-L_{23}\bigr)\notag\\
+&\quad{}-\bigl(2312660 - 235200 \pi^{2}\bigr)\,\bigl(L_{6}+L_{11}\bigr)+\bigl(4724160 - 470400 \pi^{2}\bigr)\,\bigl(L_{9}-L_{30}-L_{36}\bigr)\notag\\
+&\quad{}-\bigl(-\frac{4480}{\Delta}+13440\log p^2+4645504 - 470400 \pi^{2}\bigr)\,\bigl(L_{10}-L_{34}-L_{39}\bigr)\notag\\
+&\quad{}-\bigl(\bigl(12775420 - 1293600 \pi^{2}\bigr) W\bigr)\,L_{12}\notag\\
+&\quad{}-\bigl(-\bigl(3193855 - 323400 \pi^{2}\bigr) W^{2}+8820 W-3183495 - 323400 \pi^{2}\bigr)\,L_{15}\notag\\
+&\quad{}-\bigl(5180 W-11760\bigr)\,L_{16}-\bigl(1156330 - 117600 \pi^{2}\bigr)\,\bigl(L_{17}+L_{20}\bigr)-5180 W\,L_{18}\notag\\
+&\quad{}+\bigl(2362080 - 235200 \pi^{2}\bigr)\,L_{19}+\bigl(\bigl(51063040 - 5174400 \pi^{2}\bigr) W\bigr)\,L_{21}\notag\\
+&\quad{}-\bigl(\bigl(12765760 - 1293600 \pi^{2}\bigr) W^{2}+5765760 - 588000 \pi^{2}\bigr)\,L_{24}\notag\\
+&\quad{}+\bigl(\bigl(2318960 - 235200 \pi^{2}\bigr) W\bigr)\,\bigl(L_{25}+L_{26}\bigr)\notag\\
+&\quad{}-\bigl(-\frac{2240}{\Delta}+6720\log p^2+2322752 - 235200 \pi^{2}\bigr)\,L_{27}+10360 W\,\bigl(L_{28}+L_{35}\bigr)\notag\\
+&\quad{}+\bigl(4625320 - 470400 \pi^{2}\bigr)\,\bigl(L_{29}+L_{37}\bigr)-\bigl(\bigl(20895840 - 2116800 \pi^{2}\bigr) W\bigr)\,L_{31}\notag\\
+&\quad{}-\bigl(-\frac{2240}{\Delta}+6720\log p^2-\bigl(5223960 - 529200 \pi^{2}\bigr) W^{2}-2901208 - 294000 \pi^{2}\bigr)\,L_{32}\notag\\
+&\quad{}-\bigl(\bigl(4637920 - 470400 \pi^{2}\bigr) W\bigr)\,\bigl(L_{33}+L_{38}\bigr)\Bigr]\,,\\
+&(D_{7})_{\mathrm{cyc}}^{\mathrm{soft},(3)}=\frac{|q|^3}{28800 \pi^2}\Bigl[\bigl(\frac{120}{\Delta}-240\log p^2+336\bigr)\,L_{2}\notag\\
+&\quad{}-\bigl(\frac{120}{\Delta}-240\log p^2+346\bigr)\,\bigl(L_{3}+L_{7}-L_{13}-L_{14}+L_{15}\bigr)\notag\\
+&\quad{}-\bigl(\frac{120}{\Delta}-240\log p^2+176\bigr)\,\bigl(L_{5}+L_{8}-L_{22}-L_{23}\bigr)\notag\\
+&\quad{}+\bigl(\frac{120}{\Delta}-240\log p^2+206\bigr)\,\bigl(L_{6}+L_{11}\bigr)+\bigl(\frac{360}{\Delta}-720\log p^2+528\bigr)\,\bigl(L_{9}-L_{30}-L_{36}\bigr)\notag\\
+&\quad{}-\bigl(\frac{60 W}{\Delta}-120 W\log p^2+173 W\bigr)\,\bigl(L_{16}+L_{18}\bigr)+\bigl(\frac{60}{\Delta}-120\log p^2+103\bigr)\,\bigl(L_{17}+L_{20}\bigr)\notag\\
+&\quad{}+\bigl(\frac{180}{\Delta}-360\log p^2+264\bigr)\,L_{19}-\bigl(\frac{240 W}{\Delta}-480 W\log p^2+672 W\bigr)\,L_{21}\notag\\
+&\quad{}+\bigl(\frac{120 + 60 W^{2}}{\Delta}-\bigl(120 W^{2} + 240\bigr)\log p^2+168 W^{2}+256\bigr)\,L_{24}\notag\\
+&\quad{}-\bigl(\frac{60 W}{\Delta}-120 W\log p^2+88 W\bigr)\,\bigl(L_{25}+L_{26}\bigr)+\bigl(\frac{120 W}{\Delta}-240 W\log p^2+346 W\bigr)\,\bigl(L_{28}+L_{35}\bigr)\notag\\
+&\quad{}-\bigl(\frac{240}{\Delta}-480\log p^2+412\bigr)\,\bigl(L_{29}+L_{37}\bigr)+\bigl(\frac{120 W}{\Delta}-240 W\log p^2+176 W\bigr)\,\bigl(L_{33}+L_{38}\bigr)\Bigr]\,,\\
+&(D_{8})_{\mathrm{cyc}}^{\mathrm{soft},(3)}=\frac{|q|^3}{1128960 \pi^2}\Bigl[-\bigl(46144 - 4410 \pi^{2}\bigr)\,L_{1}\notag\\
+&\quad{}+\bigl(173152 - 17640 \pi^{2}\bigr)\,L_{2}-5992\,\bigl(L_{3}+L_{7}-L_{13}-L_{14}\bigr)-\bigl(43680 - 4410 \pi^{2}\bigr)\,L_{4}\notag\\
+&\quad{}-\bigl(91616 - 8820 \pi^{2}\bigr)\,\bigl(L_{5}+L_{8}-L_{22}-L_{23}\bigr)+\bigl(48832 - 4410 \pi^{2}\bigr)\,\bigl(L_{6}+L_{11}\bigr)\notag\\
+&\quad{}-\bigl(94752 - 8820 \pi^{2}\bigr)\,\bigl(L_{9}-L_{30}-L_{36}\bigr)\notag\\
+&\quad{}+\bigl(-\frac{3360}{\Delta}+6720\log p^2+92384 - 8820 \pi^{2}\bigr)\,\bigl(L_{10}-L_{34}-L_{39}\bigr)\notag\\
+&\quad{}+\bigl(\bigl(92288 - 8820 \pi^{2}\bigr) W\bigr)\,L_{12}-\bigl(\bigl(23072 - 2205 \pi^{2}\bigr) W^{2}+29064 - 2205 \pi^{2}\bigr)\,L_{15}\notag\\
+&\quad{}-2996 W\,\bigl(L_{16}+L_{18}\bigr)+\bigl(24416 - 2205 \pi^{2}\bigr)\,\bigl(L_{17}+L_{20}\bigr)-\bigl(47376 - 4410 \pi^{2}\bigr)\,L_{19}\notag\\
+&\quad{}-\bigl(\bigl(346304 - 35280 \pi^{2}\bigr) W\bigr)\,L_{21}+\bigl(\bigl(86576 - 8820 \pi^{2}\bigr) W^{2}-52416 - 4410 \pi^{2}\bigr)\,L_{24}\notag\\
+&\quad{}-\bigl(\bigl(45808 - 4410 \pi^{2}\bigr) W\bigr)\,\bigl(L_{25}+L_{26}\bigr)\notag\\
+&\quad{}+\bigl(-\frac{1680}{\Delta}+3360\log p^2+46192 - 4410 \pi^{2}\bigr)\,L_{27}+5992 W\,\bigl(L_{28}+L_{35}\bigr)\notag\\
+&\quad{}-\bigl(97664 - 8820 \pi^{2}\bigr)\,\bigl(L_{29}+L_{37}\bigr)+\bigl(\bigl(87360 - 8820 \pi^{2}\bigr) W\bigr)\,L_{31}\notag\\
+&\quad{}+\bigl(-\frac{1680}{\Delta}+3360\log p^2-\bigl(21840 - 2205 \pi^{2}\bigr) W^{2}+24352 - 2205 \pi^{2}\bigr)\,L_{32}\notag\\
+&\quad{}+\bigl(\bigl(91616 - 8820 \pi^{2}\bigr) W\bigr)\,\bigl(L_{33}+L_{38}\bigr)\Bigr]\,.
+\end{align}
+\end{adjustwidth}
+\endgroup
+The tensors obey the three-dimensional identity
+\begin{align}
+&0=2\,\bigl(L_{4}+L_{6}+L_{11}-L_{19}+L_{27}\bigr)\notag\\
+&\quad{}-4\,\bigl(L_{5}+L_{8}+L_{9}-L_{10}-L_{22}\bigr)+4\,\bigl(L_{23}-L_{29}+L_{30}-L_{34}+L_{36}\bigr)-4\,\bigl(L_{37}+L_{39}\bigr)\notag\\
+&\quad{}+\bigl(L_{17}+L_{20}\bigr)-6\,L_{24}-2 W\,\bigl(L_{25}+L_{26}\bigr)-4 W\,\bigl(L_{31}-L_{33}-L_{38}\bigr)+\bigl(W^{2}+3\bigr)\,L_{32}\,.
+\end{align}
+
+\subsubsection{Contact diagrams}
+\label{app:gny-full-contacts}
+
+The GNY contact diagrams follow from the full second metric variation of
+ eq.~\eqref{eq:fermion-curved}.
+This variation includes the fermion derivative term, the spin connection,
+and the Yukawa interaction.
+We evaluate each term with the regulator in eq.~\eqref{eq:regulated-propagators}.
+The results below include the pole and finite terms as $\Delta\to0$.
+
+To display the vertex, use traceless symmetric variations $h_{ab}(x)$ and
+$j_{ab}(x)$ in $g_{ab}=\delta_{ab}+s h_{ab}+t j_{ab}$.
+The traceless condition implements the external projection used throughout
+this appendix.
+In the symmetric vielbein convention, the derivative bilinear is
+\begin{equation}
+ B_{ab}=\frac18\bar\psi_i
+ \left(\gamma_a\overleftrightarrow{\partial}_b
+       +\gamma_b\overleftrightarrow{\partial}_a\right)\psi_i,
+ \qquad
+ \bar\psi\overleftrightarrow{\partial}_a\psi
+ =\bar\psi\partial_a\psi-(\partial_a\bar\psi)\psi.
+ \label{eq:gny-derivative-bilinear}
+\end{equation}
+Its traceless projection is the stress-tensor insertion used in the
+loop integrals.
+Expanding $\sqrt g\,g^{-1/2}$, $\sqrt g$, and the spin connection gives
+\begin{align}
+ \left.\partial_s\partial_t S_{\GN}\right|_{s=t=0}
+ &=\int\dd^3x\,\Biggl\{
+ \left[\frac38(hj+jh)_{ab}
+       -\frac12\operatorname{tr}(hj)\delta_{ab}\right]B_{ab}
+ \notag\\
+ &\qquad-\frac14\operatorname{tr}(hj)\,
+           \sigma\bar\psi_i\psi_i
+       -\frac{N}{4g}\operatorname{tr}(hj)\,\sigma^2
+ \notag\\
+ &\qquad-\frac1{32}
+ \left(h_{b\ell}\partial_a j_{\ell c}
+       +j_{b\ell}\partial_a h_{\ell c}\right)
+ \bar\psi_i\gamma^{abc}\psi_i\Biggr\}.
+ \label{eq:gny-full-second-variation}
+\end{align}
+Here $\gamma^{abc}=\gamma^{[a}\gamma^b\gamma^{c]}$, with antisymmetrization
+of unit weight.
+The last line comes from the spin connection after writing the fermion
+action with derivatives acting on both fermion fields, as in
+ eq.~\eqref{eq:gny-derivative-bilinear}.
+For the momentum-space square in figure~\ref{fig:gny-ttt-contacts},
+insert $h_{ab}(x)=h_{ab}e^{-ip\cdot x}$ and
+$j_{ab}(x)=j_{ab}e^{-ir\cdot x}$ into
+ eq.~\eqref{eq:gny-full-second-variation}, with constant symmetric
+traceless polarizations and $k=p+r$.
+Using the Fourier convention of section~\ref{sec:source-momentum-identities}
+then gives the explicit contraction
+\begin{equation}
+\begin{aligned}
+ h_{\mu\nu}j_{\rho\sigma}
+ \mathcal V_{\GN;\mu\nu,\rho\sigma}(p,r)
+ &=\left[\frac38(hj+jh)_{ab}
+       -\frac12\operatorname{tr}(hj)\delta_{ab}\right]B_{ab}(k)
+ \\
+ &\quad-\frac14\operatorname{tr}(hj)
+       (\sigma\bar\psi_i\psi_i)(k)
+       -\frac{N}{4g}\operatorname{tr}(hj)(\sigma^2)(k)
+ \\
+ &\quad+\frac{\mathrm{i}}{32}
+       \left[r_a(hj)_{bc}+p_a(jh)_{bc}\right]
+       (\bar\psi_i\gamma^{abc}\psi_i)(k).
+\end{aligned}
+\label{eq:gny-explicit-metric-vertex}
+\end{equation}
+Here $B_{ab}(k)$ is the Fourier transform of
+ eq.~\eqref{eq:gny-derivative-bilinear}, and the other composite operators
+are also Fourier transformed as a whole.
+The factor $+\mathrm{i}$ in the last line follows from
+$\partial_a e^{-ir\cdot x}=-\mathrm{i}r_a e^{-ir\cdot x}$ and the
+minus sign in the spin-connection term of
+ eq.~\eqref{eq:gny-full-second-variation}.
+This formula includes every term of that variation for traceless source
+polarizations; it does not impose transversality.
+The reductions to the contributing fermion bilinear in the figure are
+established below.
+
+At the critical point, the renormalized local coefficient of $\sigma^2$
+is zero.
+The momentum-dependent inverse $\sigma$ propagator is generated by
+fermion loops and is included in the diagrams below.
+
+In three dimensions, $\bar\psi_i\gamma^{abc}\psi_i$ is proportional to
+$\epsilon^{abc}\bar\psi_i\psi_i$.
+The bilinear $\bar\psi_i\psi_i$ is parity odd, whereas the stress tensor
+is parity even.
+Their mixed two-point function would require a symmetric parity-odd
+rank-two tensor constructed from a single momentum.
+No such tensor exists, so
+\begin{equation}
+ \langle T_{ab}(q)\bar\psi_i\psi_i(-q)\rangle=0,
+ \qquad
+ \langle T_{ab}(q)\bar\psi_i\gamma^{cde}\psi_i(-q)\rangle=0.
+ \label{eq:gny-spin-contact-zero}
+\end{equation}
+The regulator preserves this symmetry.
+Thus every spin-connection contact vanishes separately.
+A diagram in which a single auxiliary-field line separates the metric
+vertex from the stress-tensor insertion also vanishes.
+Cutting that line leaves a mixed two-point function of the stress tensor
+with a parity-odd scalar insertion.
+
+The Yukawa term requires a separate integral calculation because
+$\sigma\bar\psi_i\psi_i$ is parity even.
+At order $N^0$, it gives two diagrams: one with both Yukawa insertions on
+the fermion loop containing $T$, and one with an additional fermion bubble.
+Both contain the same fermion triangle with one stress-tensor insertion
+and two scalar insertions.
+Write this triangle per flavor as $\mathcal T_{ab}(q,k)$, with the
+stress-tensor pair projected to its traceless part.
+For $x=|k|/|q|$ and $y=|k-q|/|q|$, its longitudinal contraction is
+\begin{equation}
+ \frac32 U^aU^b\mathcal T_{ab}(q,k)
+ =\frac{|q|}{64}(x+y)\left[3(x-y)^2-1\right].
+ \label{eq:gny-contact-triangle}
+\end{equation}
+The diagram with one fermion loop contains one regulated auxiliary propagator.
+The additional bubble in the second diagram cancels the unregulated
+part of a second auxiliary propagator and leaves an extra regulator
+factor.
+The two required integrals therefore have the forms
+\begin{equation}
+ \int\frac{\dd^3k}{(2\pi)^3}
+ \frac{\mathcal T_{ab}(q,k)}
+ {(k^2)^{1/2+\Delta}((k-q)^2)^{m\Delta/2}}
+ =O(\Delta),\qquad m=0,2.
+ \label{eq:gny-yukawa-integrals-zero}
+\end{equation}
+To evaluate them, insert eq.~\eqref{eq:gny-contact-triangle} and expand
+$(x+y)[3(x-y)^2-1]=-x-y+3x^3-3x^2y-3xy^2+3y^3$.
+Each monomial is a scalar convolution of the form
+\eqref{eq:scalar-master}.
+Their Laurent expansions give zero pole and finite coefficients for
+both $m=0$ and $m=2$.
+Rotational covariance then fixes the full traceless rank-two integrals
+to vanish at this order.
+The two Yukawa contact diagrams therefore vanish individually.
+
+The trace $B_{cc}$ in the first line of
+ eq.~\eqref{eq:gny-full-second-variation} must also be checked before
+replacing $B_{ab}$ by its traceless part.
+Direct evaluation gives
+\begin{equation}
+ \langle T_{ab}(q)B_{cc}(-q)\rangle_i=O(\Delta),
+ \qquad i=0,1,2,3.
+ \label{eq:gny-derivative-traces-zero}
+\end{equation}
+Here $i=0,1,2,3$ denotes the free bubble, both self-energy placements,
+exchange, and two fermion triangles joined by two auxiliary-field lines.
+The first three correlators reduce to scalar convolution integrals.
+For the fourth, the trace insertion cancels an adjacent fermion
+propagator and gives the $m=2$ integral in
+ eq.~\eqref{eq:gny-yukawa-integrals-zero} plus the same integral with
+the auxiliary momenta exchanged.
+Thus only the term $\tfrac38(hj+jh)_{ab}B_{ab}$ contributes through
+order $\Delta^0$.
+
+Its contribution is expressed through the individual stress-tensor
+two-point diagrams $G_{i,ab,cd}(q)$.
+The free two-point function $G^{(0)}$ is given in
+eq.~\eqref{eq:free-stress-kernel}.
+With the topology labels just specified, the diagrams are
+\begin{align}
+G_0
+&=N G^{(0)}(q)\,,\\
+G_1
+&=\frac{|q|^3}{2304\pi^2}
+P_{ab}^{ef}P_{cd}^{gh}\Biggl[
+-\left(\frac{24}{\Delta}-24\log q^2+102\right)\delta_{eg}\delta_{fh}
+\notag\\*
+&\qquad+\left(\frac{48}{\Delta}-48\log q^2+188\right)\delta_{eg}U_fU_h
+-\left(\frac{12}{\Delta}-12\log q^2+29\right)U_eU_fU_gU_h\Biggr]\,,\\
+G_2
+&=\frac{|q|^3}{11520\pi^2}
+P_{ab}^{ef}P_{cd}^{gh}\Biggl[
+\left(\frac{24}{\Delta}-24\log q^2+86\right)\delta_{eg}\delta_{fh}
+\notag\\*
+&\qquad-\left(\frac{48}{\Delta}-48\log q^2+156\right)\delta_{eg}U_fU_h
++\left(\frac{12}{\Delta}-12\log q^2+21\right)U_eU_fU_gU_h\Biggr]\,,\\
+G_3
+&=\frac{|q|^3}{1440\pi^2}
+P_{ab}^{ef}P_{cd}^{gh}\Biggl[
+\left(\frac6\Delta-12\log q^2+34\right)\delta_{eg}\delta_{fh}
+\notag\\*
+&\qquad-\left(\frac{12}{\Delta}-24\log q^2+60\right)\delta_{eg}U_fU_h
++\left(\frac3\Delta-6\log q^2+6\right)U_eU_fU_gU_h\Biggr]\,.
+\label{eq:gny-stress-two-point-diagrams}
+\end{align}
+The vanishing results above leave only the contraction with the stress-tensor two-point function.
+For the free diagram $G_0=N G^{(0)}$, this contraction gives
+\begin{equation}
+ \begin{aligned}
+ C_0^{T,\GN}
+ &=\frac{3N}{16}\mathcal P\Bigl[
+ \delta_{ce}G^{(0)}_{ab,df}(q)+\delta_{cf}G^{(0)}_{ab,de}(q)\\
+ &\qquad+\delta_{de}G^{(0)}_{ab,cf}(q)+\delta_{df}G^{(0)}_{ab,ce}(q)\Bigr].
+ \end{aligned}
+ \label{eq:fermion-leading-metric-contact}
+\end{equation}
+The interacting diagrams use the same contraction:
+\begin{align}
+ C_i^{\mathrm{GNY}}
+ &=\frac3{16}\mathcal P\Bigl[
+ \delta_{ce}G_{i,ab,df}(q)+\delta_{cf}G_{i,ab,de}(q)
+ \notag\\
+ &\qquad+\delta_{de}G_{i,ab,cf}(q)+\delta_{df}G_{i,ab,ce}(q)
+ \Bigr],\qquad i=1,2,3.
+ \label{eq:gny-kinetic-contact-diagrams}
+\end{align}
+The index $i$ labels the GNY contact diagrams in figure~\ref{fig:gny-ttt-contacts}.
+The other contributions from the full vertex are zero.
+%\begin{center}
+%\begin{tabular}{lc}
+%\hline
+%Contribution & Pole and finite terms\\
+%\hline
+%Spin connection, each diagram & $0$\\
+%One auxiliary-field line separating $T$ from the metric vertex & $0$\\
+%Yukawa vertex, one fermion loop & $0$\\
+%Yukawa vertex, two fermion loops & $0$\\
+%Insertion of $B_{cc}$, each topology $i=0,1,2,3$ & $0$\\
+%\hline
+%\end{tabular}
+%\end{center}
+
+After stress-tensor renormalization, the two-point diagrams obey
+\begin{equation}
+ G_1+G_2+G_3+2(Z_T^{\GN}-1)G_0
+ =\frac8{9\pi^2N}G_0+O(\Delta).
+ \label{eq:gny-stress-two-point-sum}
+\end{equation}
+The same contraction therefore gives the sum of the contact diagrams
+through order $N^0$:
+\begin{equation}
+ C_0^{T,\GN}+\sum_{i=1}^3 C_i^{\mathrm{GNY}}
+ +2(Z_T^{\GN}-1)C_0^{T,\GN}
+ =\left(1+\frac8{9\pi^2N}\right)C_0^{T,\GN}+O(\Delta).
+ \label{eq:gny-full-contact-sum}
+\end{equation}
+The poles and logarithms cancel in this sum.
+Its contribution to the source correlator has the factor $-4$ in
+ eq.~\eqref{eq:scalar-ttt-source-expansion}.
+The additional quadratic source counterterm is given separately in
+ eq.~\eqref{eq:fermion-source-correction}.
+The other two choices of the metric-source pair follow by cyclic
+permutation of the external insertions.
+
+\section{Metric-source counterterms}\label{app:counterterms}
+
+In this appendix, we compute the metric-source counterterms.
+The aim is to make the two-point functions respond covariantly to two metric variations.
+The resulting counterterms multiply the leading contacts in
+eqs.~\eqref{eq:scalar-leading-metric-contact} and~\eqref{eq:fermion-leading-metric-contact}.
+Both contacts scale as $N|q|^3$, so the $1/N$ source coefficients below
+contribute at order $N^0$.
+
+A constant metric isolates the local kinetic terms with no derivatives
+of the metric sources.
+Their coefficients also apply when the sources carry momentum, since
+these coefficients multiply the same local matter bilinears.
+The resulting contact is nonlocal in the remaining stress-tensor
+insertion: its momentum dependence comes from the two-point function
+of that insertion with the bilinear.
+For the pair of hard metric sources, the bilinear carries momentum $-q$,
+so its stress-tensor component produces the required $|q|^3$ term.
+The other source pairs leave a two-point function at hard momentum,
+which is analytic near $q=0$.
+
+Constant-metric matching does not determine vertices containing
+derivatives of the metric sources.
+Their relevance must instead be checked with the full vertices in
+appendices~\ref{app:on-ttt-contacts} and~\ref{app:gny-full-contacts}.
+Those reductions leave only the kinetic stress-tensor component for the
+nonanalytic contact considered here, as detailed below for each model.
+Purely background local terms give momentum polynomials and cannot
+supply this nonanalytic coefficient.
+Since the additional source coefficients are of order $1/N$, their
+order-$N^0$ contributions multiply the leading contacts only.
+
+\subsection{\texorpdfstring{$O(N)$}{O(N)} vector model}
+
+Let $g_{ab}=\delta_{ab}+s h_{ab}+t j_{ab}$ be constant. The scalar
+segment and induced bubble are
+\begin{equation}
+ M_g(\ell)=\frac{\sqrt g}{g^{ab}\ell_a\ell_b},\qquad
+ R_g(k)=\frac{\sqrt g\,|k|}{\sqrt{g^{ab}k_ak_b}},\qquad \ell=p-k.
+\end{equation}
+With the regulator kernel fixed,
+\begin{equation}
+ G_{\sigma,\Delta,g}(k)=-\frac{16}{N}
+ \frac{(k^2)^{1/2-\Delta}}{1+(R_g(k)-1)(k^2)^{-\Delta}},\qquad
+ \Sigma_{\Delta,g}(p)=\intk G_{\sigma,\Delta,g}(k)M_g(p-k).
+\end{equation}
+For either $X_g=M_g$ or $X_g=R_g$, use the metric derivatives
+\begin{equation}
+ X_0=X_g|_0,\qquad
+ X_h=\partial_sX_g|_0,\qquad
+ X_j=\partial_tX_g|_0,\qquad
+ X_{hj}=\partial_s\partial_tX_g|_0,
+ \label{eq:on-source-metric-derivatives}
+\end{equation}
+where $|_0$ means $s=t=0$ at fixed momentum.
+The $M$ factors below have argument $\ell=p-k$, and the $R$ factors have argument $k$.
+For symmetric traceless $h,j$, matrix inversion and the determinant expansion give
+\begin{equation}
+\begin{aligned}
+ &M_0=\frac1{\ell^2},\qquad
+ M_h=\frac{\ell\cdot h\ell}{(\ell^2)^2},\qquad
+ R_0=1,\qquad R_h=\frac{k\cdot hk}{2k^2},\\
+ &M_{hj}=-\frac{\Tr(hj)}{2\ell^2}
+ -\frac{\ell\cdot(hj+jh)\ell}{(\ell^2)^2}
+ +\frac{2(\ell\cdot h\ell)(\ell\cdot j\ell)}{(\ell^2)^3},\\
+ &R_{hj}=-\frac{\Tr(hj)}2
+ -\frac{k\cdot(hj+jh)k}{2k^2}
+ +\frac{3(k\cdot hk)(k\cdot jk)}{4(k^2)^2}.
+\end{aligned}
+ \label{eq:on-source-explicit-variations}
+\end{equation}
+The expressions for $M_j,R_j$ follow by exchanging $h$ and $j$.
+These derivatives enter three groups of regulated integrals:
+\begin{align}
+ \Sigma_1&=-\frac{16}{N}\intk(k^2)^{1/2-\Delta}M_{hj},\notag\\
+ \Sigma_2&=\frac{16}{N}\intk(k^2)^{1/2-2\Delta}
+ \bigl(R_hM_j+R_jM_h+R_{hj}M_0\bigr),\notag\\
+ \Sigma_3&=-\frac{32}{N}\intk(k^2)^{1/2-3\Delta}R_hR_jM_0.
+ \label{eq:on-source-group-integrals}
+\end{align}
+Applying the product rule to the regulated self-energy gives
+\begin{equation}
+\begin{aligned}
+ \left.\partial_s\partial_t\Sigma_{\Delta,g}(p)\right|_0
+ &=-\frac{16}{N}\intk(k^2)^{1/2-\Delta}
+ \Bigl\{M_{hj}
+ \\
+ &\quad{}-(k^2)^{-\Delta}\bigl(R_hM_j+R_jM_h+R_{hj}M_0\bigr)
+ +2(k^2)^{-2\Delta}R_hR_jM_0\Bigr\}
+ \\
+ &=\Sigma_1+\Sigma_2+\Sigma_3.
+\end{aligned}
+ \label{eq:on-source-group-sum}
+\end{equation}
+Here $\Sigma_1$ has both derivatives on the scalar segment.
+The derivatives on the induced bubble give $\Sigma_2$ when they act once or twice on a single factor $R_g$.
+The product of two first derivatives gives $\Sigma_3$.
+Its factor $2$ comes from differentiating the inverse denominator twice.
+Each differentiated factor $R_g$ also supplies $(k^2)^{-\Delta}$.
+These factors produce the three regulator powers in
+eq.~\eqref{eq:on-source-group-integrals} and affect the finite terms after integration.
+
+Let $B(p)=p_a(h_{ab}j_{bc}+j_{ab}h_{bc})p_c$ and denote its coefficient by $[X]_B$.
+Evaluating the integrals in eq.~\eqref{eq:on-source-group-integrals} gives
+\begin{align}
+ [\Sigma_1]_B&=\frac1{N\pi^2}
+ \left(-\frac4{35\Delta}-\frac{148}{3675}+\frac4{35}\log p^2\right),\\
+ [\Sigma_2]_B&=\frac1{N\pi^2}
+ \left(-\frac{16}{35\Delta}-\frac{8464}{3675}+\frac{32}{35}\log p^2\right),\\
+ [\Sigma_3]_B&=\frac1{N\pi^2}
+ \left(-\frac{32}{315\Delta}+\frac{496}{11025}+\frac{32}{105}\log p^2\right).
+\end{align}
+Here and below $O(\Delta)$ terms are omitted. Covariance compares their
+sum with the metric variation of the flat self-energy:
+\begin{align}
+ \Sigma_{\Delta,\delta}(p)&=\frac{p^2}{N\pi^2}
+ \left(-\frac4{3\Delta}-\frac89+\frac43\log p^2\right),\\
+ \delta K_{\Delta,g}(p)&=\Sigma_{\Delta,g}(p)
+ -\sqrt g\,\Sigma_{\Delta,\delta}\!\left(\sqrt{g^{ab}p_ap_b}\right).
+\end{align}
+The quadratic kinetic coefficient is
+\begin{equation}
+ [\partial_s\partial_t\delta K_{\Delta,g}|_0]_B
+ =\frac1{N\pi^2}\left(\frac{208}{315\Delta}-\frac{96}{35}\right).
+\end{equation}
+The coefficient of $B(p)$ in the tree inverse-propagator variation is
+one.
+Subtracting the part already carried by $Z_T^{\ON}-1$ therefore gives
+the coefficient relative to this tree vertex:
+\begin{equation}
+\begin{aligned}
+ \kappa_{\ON}
+ &=[\partial_s\partial_t\delta K_{\Delta,g}|_0]_B
+   -(Z_T^{\ON}-1)\\
+ &=\frac1{N\pi^2}\left[
+ \frac{208}{315\Delta}-\frac{96}{35}
+ -\frac8{15}\left(\frac1\Delta-4\right)\right]
+ =\frac1{N\pi^2}\left(\frac8{63\Delta}-\frac{64}{105}\right).
+\end{aligned}
+\end{equation}
+To relate this coefficient to the momentum-space contact, give the
+polarizations $h,j$ total momentum $-q$.
+The corresponding kinetic vertex is
+$\frac12(hj+jh)_{ab}(\partial_a\phi_i\partial_b\phi_i)(-q)$,
+up to the trace term displayed in eq.~\eqref{eq:on-explicit-metric-vertex}.
+Its nonlocal contraction with $T_{\alpha\beta}(q)$ reduces to
+\begin{equation}
+ h_{\mu\nu}j_{\rho\sigma}
+ (C_0^T)_{\alpha\beta,\mu\nu,\rho\sigma}(q)
+ =\frac12(hj+jh)_{ab}G_{0,\alpha\beta,ab}(q),
+\end{equation}
+with $G_0=N G^{(0)}$ from eq.~\eqref{eq:free-stress-kernel}.
+The improvement and trace terms reduce to the mixed two-point function
+of the conformally improved free stress tensor with $\phi_i\phi_i$.
+This function has no nonlocal part.
+At the interacting order, the scalar terms proportional to $\mathcal B$
+cancel between $C_i$ and $C_{i+3}$ for $i=1,2,3$ in
+eq.~\eqref{eq:on-individual-TTT-contacts}.
+That calculation also gives zero pole and finite terms for the
+$\sigma\phi_i\phi_i$ contacts $C_7,C_8$.
+These reductions explain why the kinetic coefficient suffices for the
+contact correction at the order considered.
+Multiplying the leading contact by its relative coefficient
+$\kappa_{\ON}$ and the source factor $-4$ gives
+\begin{equation}
+ \delta\TTT^{\mathrm{soft},(3)}_{\mathrm{source}}
+ =-4\kappa_{\ON}C_0^T
+ =\frac1{N\pi^2}\left(-\frac{32}{63\Delta}+\frac{256}{105}\right)C_0^T.
+ \label{eq:scalar-source-correction}
+\end{equation}
+
+\subsection{GNY model}
+
+The fermion background factors are
+\begin{equation}
+ M_g^{\GN,a}(\ell)=\frac{\sqrt g\,(g^{-1/2})^a{}_b\ell_b}{g^{cd}\ell_c\ell_d},
+ \qquad R_g^{\GN}(k)=\frac{\sqrt g\sqrt{g^{ab}k_ak_b}}{|k|}.
+\end{equation}
+The self-energy vector and covariant comparison are
+\begin{align}
+ \Sigma_{\Delta,g}^{\GN,a}(p)
+ &=\frac{16}{N}\intk\frac{(k^2)^{-1/2-\Delta}M_g^{\GN,a}(p-k)}
+ {1+(R_g^{\GN}(k)-1)(k^2)^{-\Delta}},\\
+ \delta\Gamma_{\Delta,g}^{\GN,a}(p)
+ &=\sqrt g\,\Sigma_{\Delta,\delta}^{\GN,a}(g^{-1/2}p)
+ -\Sigma_{\Delta,g}^{\GN,a}(p).
+\end{align}
+The flat answer is
+\begin{equation}
+ \Sigma_{\Delta,\delta}^{\GN,a}(p)=\frac{p_a}{N\pi^2}
+ \left(\frac4{3\Delta}+\frac{32}{9}-\frac43\log p^2\right).
+\end{equation}
+
+The mixed derivative $\partial_s\partial_t\Sigma_{\Delta,g}^{\GN,a}|_{s=t=0}$
+has three contributions.
+We denote by $\Sigma_1^{\mathrm{GNY},a}$ the contribution with both derivatives on $M_g^{\GN,a}$.
+The terms with one or two derivatives on a single factor $R_g^{\GN}$ form $\Sigma_2^{\mathrm{GNY},a}$.
+The product of two first derivatives of $R_g^{\GN}$ forms $\Sigma_3^{\mathrm{GNY},a}$.
+For traceless $h,j$, their coefficients of $((hj+jh)p)_a$ are
+\begin{align}
+[\Sigma_1^{\mathrm{GNY}}]_{(hj+jh)p}
+&=\frac1{N\pi^2}\left(\frac1{210\Delta}+\frac{2696}{11025}-\frac1{210}\log p^2\right)+O(\Delta)\,,
+\\
+[\Sigma_2^{\mathrm{GNY}}]_{(hj+jh)p}
+&=\frac1{N\pi^2}\left(\frac{34}{105\Delta}+\frac{2236}{11025}-\frac{68}{105}\log p^2\right)+O(\Delta)\,,
+\\
+[\Sigma_3^{\mathrm{GNY}}]_{(hj+jh)p}
+&=\frac1{N\pi^2}\left(-\frac{16}{315\Delta}+\frac{176}{3675}+\frac{16}{105}\log p^2\right)+O(\Delta)\,.
+\label{eq:gny-source-individual-diagrams}
+\end{align}
+
+The quadratic tree vertex contains $3((hj+jh)p)_a/8$.
+The coefficient of this tensor in the quadratic counterterm is
+$(2/(9\Delta)+88/105)/(N\pi^2)$.
+Subtracting the contribution already carried by $Z_T^{\GN}-1$ gives
+\begin{equation}
+\begin{aligned}
+ \kappa_{\GN}
+ &=\frac1{N\pi^2}\left(\frac2{9\Delta}+\frac{88}{105}\right)
+   -\frac38(Z_T^{\GN}-1)\\
+ &=\frac1{N\pi^2}\left[
+ \frac2{9\Delta}+\frac{88}{105}
+ -\frac15\left(\frac1\Delta+4\right)\right]
+ =\frac1{N\pi^2}\left(\frac1{45\Delta}+\frac4{105}\right).
+\end{aligned}
+\end{equation}
+Here $\kappa_{\GN}$ is an absolute kinetic coefficient.
+Its ratio to the tree coefficient $3/8$ is therefore $8\kappa_{\GN}/3$.
+The tree coefficient multiplies $(hj+jh)_{ab}B_{ab}$ in
+eq.~\eqref{eq:gny-full-second-variation}.
+Giving the sources total momentum $-q$ and contracting with the remaining
+stress tensor yields
+\begin{equation}
+ h_{\mu\nu}j_{\rho\sigma}
+ (C_0^{T,\GN})_{\alpha\beta,\mu\nu,\rho\sigma}(q)
+ =\frac38(hj+jh)_{ab}G_{0,\alpha\beta,ab}(q),
+\end{equation}
+where again $G_0=N G^{(0)}$.
+The trace of $B_{ab}$ has no leading nonlocal contraction with $T$.
+The spin-connection bilinear has zero contraction by parity, as shown
+in eq.~\eqref{eq:gny-spin-contact-zero}.
+The remaining Yukawa and trace contributions are evaluated in
+appendix~\ref{app:gny-full-contacts} and vanish through the pole and finite
+terms at the order displayed there.
+Thus the kinetic coefficient multiplies precisely the leading contact
+in eq.~\eqref{eq:fermion-leading-metric-contact}.
+Its relative coefficient $8\kappa_{\GN}/3$ and the source factor $-4$ give
+\begin{equation}
+ \delta\TTT^{\mathrm{soft},(3)}_{\mathrm{source}}
+ =-4\frac83\kappa_{\GN}C_0^{T,\GN}
+ =-\frac1{N\pi^2}\left(\frac{32}{135\Delta}+\frac{128}{315}\right)C_0^{T,\GN}.
+ \label{eq:fermion-source-correction}
+\end{equation}

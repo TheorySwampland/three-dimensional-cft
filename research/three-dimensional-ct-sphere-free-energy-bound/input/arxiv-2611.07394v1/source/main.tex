@@ -1,0 +1,2006 @@
+% Overleaf main document; compile with pdfLaTeX.
+\documentclass[11pt,a4paper]{article}
+\pdfoutput=1
+\usepackage{jheppub}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{booktabs}
+\usepackage{mathtools}
+\usepackage{changepage}
+\usepackage{microtype}
+\usepackage[section]{placeins}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,decorations.markings}
+\graphicspath{{figures/}}
+\allowdisplaybreaks[2]
+\newcommand{\dd}{\mathrm d}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\ON}{O(N)}
+\newcommand{\GN}{\mathrm{GNY}}
+\newcommand{\TJJ}{\langle TJJ\rangle}
+\newcommand{\TTT}{\langle TTT\rangle}
+\newcommand{\nsJ}{n_{\mathrm s}^{TJJ}}
+\newcommand{\nfJ}{n_{\mathrm f}^{TJJ}}
+\newcommand{\nsT}{n_{\mathrm s}^{TTT}}
+\newcommand{\nfT}{n_{\mathrm f}^{TTT}}
+\newcommand{\SJ}{\mathcal S_{TJJ}}
+\newcommand{\FJ}{\mathcal F_{TJJ}}
+\newcommand{\HJ}{\mathcal H_{TJJ}}
+\newcommand{\ST}{\mathcal S_{TTT}}
+\newcommand{\FT}{\mathcal F_{TTT}}
+\newcommand{\HT}{\mathcal H_{TTT}}
+\newcommand{\intk}{\int\!\frac{\dd^3k}{(2\pi)^3}}
+
+\newcommand{\arxivref}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\numberwithin{equation}{section}
+
+
+\title{\boldmath \texorpdfstring{$1/N$}{1/N} corrections to $\langle TJJ\rangle$ and $\langle TTT\rangle$ in the critical
+\texorpdfstring{$O(N)$}{O(N)} vector and Gross--Neveu--Yukawa models}
+\author[a,b]{Yongwei Guo}
+\author[a,b]{and Zhijin Li}
+\affiliation[a]{School of Physics, Southeast University, 2 Sipailow Street, Nanjing 210096, China}
+\affiliation[b]{Shing-Tung Yau Center, Southeast University, 2 Sipailow Street, Nanjing 210096, China}
+\emailAdd{guoyw33@seu.edu.cn}
+\emailAdd{zhijin\_li@seu.edu.cn}
+\abstract{We compute the subleading corrections in the $1/N$ expansion of the
+three-point functions $\langle TJJ\rangle$ and $\langle TTT\rangle$ in the
+three-dimensional critical $O(N)$ vector and Gross--Neveu--Yukawa models.
+We determine the coefficients of the two parity-even conformal structures
+and the corresponding conformal collider parameters. The calculation uses
+an expansion of momentum-space Feynman diagrams in a soft external
+momentum, together with the contact terms required by background gauge
+and metric sources. The sums of the structure coefficients reproduce the
+known current and stress-tensor two-point normalizations. We also compute these coefficients independently using the metric and mixed metric--gauge
+derivatives of the sphere free energy. Extrapolating the large $N$ results to the $O(2)$ vector model yields
+reasonably good agreement with recent numerical bootstrap bounds. 
+At $N=2$, our $\gamma$ and $t_4$ predictions lie within the joint bootstrap region under weaker spectral assumptions; their deviations from the more restrictive interval midpoints are only $3.28\%$ and $4.44\%$, respectively.
+We discuss the implications for energy flux,
+high-frequency conductivity, and shear response near quantum criticality.}
+\keywords{Conformal Field Theory, 1/N Expansion, Global Symmetries,
+Renormalization and Regularization}
+
+% GNY diagrams use the geometry and typography of the scalar figures.
+\tikzset{
+ gny fermion/.style={line width=.75pt,postaction={decorate},
+ decoration={markings,mark=at position #1 with {\arrow{Stealth[length=2mm,width=2mm]}}}},
+ gny fermion/.default=.55,
+ gny sigma/.style={dashed,line width=.75pt},
+ gny contact/.style={rectangle,fill,inner sep=2pt}
+}
+\newcommand{\GNYTriangle}[5]{%
+  \coordinate (T) at (0,0);
+  \coordinate (A) at (1.5,1);
+  \coordinate (B) at (1.5,-1);
+  \draw[gny fermion=#1] (T) -- (A);
+  \draw[gny fermion=#2] (A) -- (B);
+  \draw[gny fermion=#3] (B) -- (T);
+  \foreach \v in {T,A,B} {\fill (\v) circle (2pt);}
+  \node[left] at (T) {$T(q)$};
+  \node[right] at (A) {$#4$};
+  \node[right] at (B) {$#5$};
+}
+\newcommand{\GNYThreePointFigure}[3]{%
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[line width=.75pt,font=\normalsize]
+% Leading triangle.
+\begin{scope}[shift={(0.5,-0.0)}]
+  \GNYTriangle{0.55}{0.55}{0.55}{#1}{#2}
+  \node at (0.75,-1.5) {$D_0$};
+\end{scope}
+% Self-energy correction on T(q)--T(p).
+\begin{scope}[shift={(6.3,-0.0)}]
+  \GNYTriangle{0.55}{0.55}{0.55}{#1}{#2}
+  \path (T) -- coordinate[pos=0.25] (u) coordinate[pos=0.75] (v) (A);
+  \draw[gny sigma] (u) to[bend right=80,looseness=1.3] (v);
+  \foreach \w in {u,v} {\fill (\w) circle (1.6pt);}
+  \node at (0.75,-1.5) {$D_1$};
+\end{scope}
+% Self-energy correction on T(p)--T(-p-q).
+\begin{scope}[shift={(12.1,-0.0)}]
+  \GNYTriangle{0.55}{0.55}{0.55}{#1}{#2}
+  \path (A) -- coordinate[pos=0.25] (u) coordinate[pos=0.75] (v) (B);
+  \draw[gny sigma] (u) to[bend right=80,looseness=1.3] (v);
+  \foreach \w in {u,v} {\fill (\w) circle (1.6pt);}
+  \node at (0.75,-1.5) {$D_2$};
+\end{scope}
+% Self-energy correction on T(-p-q)--T(q).
+\begin{scope}[shift={(0.5,-3.2)}]
+  \GNYTriangle{0.55}{0.55}{0.55}{#1}{#2}
+  \path (B) -- coordinate[pos=0.25] (u) coordinate[pos=0.75] (v) (T);
+  \draw[gny sigma] (u) to[bend right=80,looseness=1.3] (v);
+  \foreach \w in {u,v} {\fill (\w) circle (1.6pt);}
+  \node at (0.75,-1.5) {$D_3$};
+\end{scope}
+% Vertex correction at T.
+\begin{scope}[shift={(6.3,-3.2)}]
+  \GNYTriangle{0.75}{0.55}{0.35}{#1}{#2}
+  \path (T) -- coordinate[pos=0.4] (u) (A);
+  \path (T) -- coordinate[pos=0.4] (v) (B);
+  \draw[gny sigma] (u) -- (v);
+  \foreach \w in {u,v} {\fill (\w) circle (1.6pt);}
+  \node at (0.75,-1.5) {$D_4$};
+\end{scope}
+% Vertex correction at T(p).
+\begin{scope}[shift={(12.1,-3.2)}]
+  \GNYTriangle{0.35}{0.75}{0.55}{#1}{#2}
+  \path (A) -- coordinate[pos=0.4] (u) (T);
+  \path (A) -- coordinate[pos=0.4] (v) (B);
+  \draw[gny sigma] (u) -- (v);
+  \foreach \w in {u,v} {\fill (\w) circle (1.6pt);}
+  \node at (0.75,-1.5) {$D_5$};
+\end{scope}
+% Vertex correction at T(-p-q).
+\begin{scope}[shift={(0.5,-6.4)}]
+  \GNYTriangle{0.55}{0.35}{0.75}{#1}{#2}
+  \path (B) -- coordinate[pos=0.4] (u) (T);
+  \path (B) -- coordinate[pos=0.4] (v) (A);
+  \draw[gny sigma] (u) -- (v);
+  \foreach \w in {u,v} {\fill (\w) circle (1.6pt);}
+  \node at (0.75,-1.5) {$D_6$};
+\end{scope}
+% Two fermion loops with adjacent stress insertions.
+\begin{scope}[shift={(5.8,-6.4)}]
+  \coordinate (T) at (0,0);
+  \coordinate (u) at (0.8,0.65);
+  \coordinate (v) at (0.8,-0.65);
+  \coordinate (s) at (1.8,0.65);
+  \coordinate (t) at (1.8,-0.65);
+  \coordinate (A) at (2.5,1);
+  \coordinate (B) at (2.5,-1);
+  \draw[gny fermion] (T) -- (u);
+  \draw[gny fermion] (u) -- (v);
+  \draw[gny fermion] (v) -- (T);
+  \draw[gny fermion] (s) -- (A);
+  \draw[gny fermion] (A) -- (B);
+  \draw[gny fermion] (B) -- (t);
+  \draw[gny fermion] (t) -- (s);
+  \draw[gny sigma] (u) -- (s);
+  \draw[gny sigma] (v) -- (t);
+  \foreach \w in {u,v,s,t} {\fill (\w) circle (1.6pt);}
+  \foreach \w in {T,A,B} {\fill (\w) circle (2pt);}
+  \node[left] at (T) {$T(q)$};
+  \node[right] at (A) {$#1$};
+  \node[right] at (B) {$#2$};
+  \node at (1.25,-1.5) {$D_7$};
+\end{scope}
+% Opposite stress insertions on the right fermion loop.
+\begin{scope}[shift={(11.6,-6.4)}]
+  \coordinate (T) at (0,0);
+  \coordinate (u) at (0.9,0.6);
+  \coordinate (v) at (0.9,-0.6);
+  \coordinate (s) at (1.9,0.6);
+  \coordinate (t) at (2.5,-0.6);
+  \coordinate (A) at (2.5,1.1);
+  \coordinate (B) at (1.9,-1.1);
+  \draw[gny fermion] (T) -- (u);
+  \draw[gny fermion] (u) -- (v);
+  \draw[gny fermion] (v) -- (T);
+  \draw[gny sigma] (u) -- (s);
+  \draw[gny sigma] (v) -- (t);
+  \draw[gny fermion] (s) -- (A);
+  \draw[gny fermion] (A) -- (t);
+  \draw[gny fermion] (t) -- (B);
+  \draw[gny fermion,preaction={draw,white,line width=5pt}] (B) -- (s);
+  \foreach \w in {u,v,s,t} {\fill (\w) circle (1.6pt);}
+  \foreach \w in {T,A,B} {\fill (\w) circle (2pt);}
+  \node[left] at (T) {$T(q)$};
+  \node[right] at (A) {$#1$};
+  \node[right,yshift=-5pt] at (B) {$#2$};
+  \node at (1.25,-1.5) {$D_8$};
+\end{scope}
+\ifnum#3=1
+% Ring of three fermion triangles.
+\begin{scope}[shift={(5.8,-10.0)}]
+  \coordinate (T) at (0,0);
+  \coordinate (u) at (0.7,0.6);
+  \coordinate (v) at (0.7,-0.6);
+  \coordinate (s) at (1.6,1.2);
+  \coordinate (A) at (2.5,1.5);
+  \coordinate (t) at (2.3,0.5);
+  \coordinate (x) at (2.3,-0.5);
+  \coordinate (B) at (2.5,-1.5);
+  \coordinate (y) at (1.6,-1.2);
+  \draw[gny fermion] (T) -- (u);
+  \draw[gny fermion] (u) -- (v);
+  \draw[gny fermion] (v) -- (T);
+  \draw[gny fermion] (s) -- (A);
+  \draw[gny fermion] (A) -- (t);
+  \draw[gny fermion] (t) -- (s);
+  \draw[gny fermion] (x) -- (B);
+  \draw[gny fermion] (B) -- (y);
+  \draw[gny fermion] (y) -- (x);
+  \draw[gny sigma] (u) -- (s);
+  \draw[gny sigma] (t) -- (x);
+  \draw[gny sigma] (y) -- (v);
+  \foreach \w in {u,v,s,t,x,y} {\fill (\w) circle (1.6pt);}
+  \foreach \w in {T,A,B} {\fill (\w) circle (2pt);}
+  \node[left] at (T) {$T(q)$};
+  \node[right] at (A) {$#1$};
+  \node[right] at (B) {$#2$};
+  \node at (1.25,-2.1) {$D_{12}$};
+\end{scope}
+\fi
+\end{tikzpicture}%
+}%
+}
+\newcommand{\GNYContactPanel}[4]{%
+\begin{tikzpicture}[line width=.75pt,font=\normalsize,baseline=(current bounding box.center)]
+ \path[use as bounding box] (-1.05,-1.65) rectangle (4.25,1.1);
+ \coordinate (L) at (0,0); \coordinate (R) at (2.4,0);
+ \ifnum#1<3
+  \ifnum#1=2 \def\gnyArrow{.75}\else\def\gnyArrow{.55}\fi
+  \draw[gny fermion=\gnyArrow] (L) arc[start angle=180,end angle=0,x radius=1.2,y radius=.85];
+  \draw[gny fermion=\gnyArrow] (R) arc[start angle=0,end angle=-180,x radius=1.2,y radius=.85];
+  \ifnum#1=1
+   \coordinate (u) at (.6,{.85*sqrt(3)/2});
+   \coordinate (v) at (1.8,{.85*sqrt(3)/2});
+   \draw[gny sigma] (u) to[bend right=65] (v);
+   \foreach \w in {u,v} \fill (\w) circle (1.6pt);
+  \fi
+  \ifnum#1=2
+   \draw[gny sigma] (1.2,.85)--(1.2,-.85);
+   \fill (1.2,.85) circle (1.6pt); \fill (1.2,-.85) circle (1.6pt);
+  \fi
+ \else
+  \coordinate (R) at (3,0);
+  \coordinate (u) at (.8,.7); \coordinate (v) at (.8,-.7);
+  \coordinate (s) at (2.2,.7); \coordinate (t) at (2.2,-.7);
+  \draw[gny fermion] (L)--(u); \draw[gny fermion] (u)--(v); \draw[gny fermion] (v)--(L);
+  \draw[gny fermion] (R)--(t); \draw[gny fermion] (t)--(s); \draw[gny fermion] (s)--(R);
+  \draw[gny sigma] (u)--(s); \draw[gny sigma] (v)--(t);
+  \foreach \w in {u,v,s,t} \fill (\w) circle (1.6pt);
+ \fi
+ \fill (L) circle (2pt); \node[left=3pt] at (L) {$#2$};
+ \ifnum#4=1 \node[gny contact] at (R) {};
+ \else \fill (R) circle (2pt); \fi
+ \node[right=4pt] at (R) {$#3$};
+ \ifnum#1=0
+  \ifnum#4=1 \node at (1.2,-1.4) {$C_0$};
+  \else \node at (1.2,-1.4) {$C_0$}; \fi
+ \else \node at (1.2,-1.4) {$C_{#1}$}; \fi
+\end{tikzpicture}%
+}
+
+\begin{document}
+\notoc
+\maketitle
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+\pagenumbering{arabic}
+\raggedbottom
+
+\section{Introduction and summary of results}\label{sec:intro}
+
+Correlation functions of conserved currents provide a useful set of
+observables in conformal field theory (CFT). Their correlation functions satisfy Ward identities and are generated
+by functional derivatives with respect to background gauge fields
+and the metric. While conformal symmetry
+determines the two-point functions up to their central charges, three-point
+functions contain further information about the theory. In three
+dimensions, each of the parity-even correlators $\TJJ$ and $\TTT$ has two
+independent conformal structures. A Ward identity fixes one linear
+combination in terms of $C_J$ or $C_T$, leaving one dimensionless parameter
+for each correlator \cite{OsbornPetkou}.
+
+An important motivation to study those correlators comes from charge transport near quantum critical
+points in condensed matter systems. The electrical, or spin, conductivity
+is a linear response determined by the appropriate current two-point
+function. At frequencies large compared with the temperature, the
+current-current operator product expansion (OPE) expresses its thermal
+corrections in terms of vacuum three-point coefficients and thermal
+one-point functions. The stress-tensor contribution is fixed by $\TJJ$:
+in $2+1$ dimensions it enters the conductivity at order $P/\omega^3$,
+where $P$ is the pressure. This connection has been studied using
+large-flavor expansions and holography \cite{ChowdhuryTransport},
+thermal OPEs and quantum Monte Carlo \cite{KatzEtAl}, and conformal
+perturbation theory near criticality
+\cite{LucasGazitPodolskyWitczak,LucasSierensWitczak}. Scalar operators
+with thermal expectation values can contribute earlier in this expansion.
+Determining $\TJJ$ supplies the independent stress contribution beyond
+the vacuum normalization $C_J$.
+
+Quantum-critical transport has a long history. Damle and Sachdev \cite{DamleSachdevTransport} distinguished the collision-dominated and collisionless limits of the universal conductivity scaling function. Of particular relevance here, Chowdhury {\it et al.} \cite{ChowdhuryTransport} directly computed $\TJJ$ in a large-flavor expansion and matched it to holographic three-point functions, relating $\gamma$ to particle-like and vortex-like transport. Katz \textit{et al.} \cite{KatzEtAl} subsequently combined thermal OPEs, quantum Monte Carlo and holography to study the conductivity of the critical $O(N)$ vector model. The present calculation determines the interaction corrections to the vacuum three-point data entering this short-distance description.\par Chern--Simons-matter theories provide a further setting in which correlation functions, transport and duality can be studied together. Planar three-point calculations test bosonization and determine coupling-dependent parity-even and parity-odd structures \cite{AharonyBosonization,GurAriYacobyCS}. Gur-Ari \textit{et al.} \cite{GurAriHartnollMahajan} computed frequency-dependent longitudinal and Hall conductivities at nonzero temperature, exactly in the 't Hooft coupling for the large $N$ fermionic model. Ghosh and Mazumdar \cite{GhoshMazumdarThermal} obtained thermal two-point functions of scalar, current and stress-tensor operators to all orders in that coupling at leading large $N$. More recently, Kukolj \cite{KukoljHigherSpinContacts} analyzed local higher-spin Ward identities and contact terms, with perturbative checks including a collinear component of $\TJJ$. These results motivate extending our subgraph calculation beyond the parity-invariant models considered here.\par The stress-tensor three-point function has a parallel role in the shear
+response. The frequency-dependent shear viscosity follows from a Kubo
+formula for the retarded $T_{xy}$ two-point function. Its short-distance
+expansion contains a stress contribution whose coefficient is determined
+by $\TTT$, and hence by $C_T$ and the independent three-point shape.
+These data constrain the high-frequency response and the shear spectral
+sum rules \cite{ChowdhuryDavidPrakash,LucasSierensWitczak}. This gives
+access to thermal response in strongly coupled systems without assuming
+a quasiparticle description. The vacuum three-point data do not alone
+fix the low-frequency viscosity, which also depends on thermal dynamics.
+
+The same coefficients obey strong Lorentzian consistency conditions.
+In a conformal collider experiment a local current or stress insertion
+creates a state, and a distant detector measures its angular energy flux
+\cite{HofmanMaldacena}. The expectation value is determined by $\TJJ$ or
+$\TTT$. Positivity for every polarization constrains their shapes, rather
+than only the positive two-point norms. For the parity-even conventions
+used here these constraints read $|\gamma|\leq1/12$ and $|t_4|\leq4$.
+They are field-theoretic consequences of unitarity and causality: the
+lightcone bootstrap yields the collider inequalities
+\cite{LiMeltzerPoland,HofmanEtAlProof}, while positivity of averaged
+null energy provides their physical origin \cite{HartmanKunduTajdini}.
+Early holographic studies connected these energy-flux constraints to bulk causality \cite{HofmanCausality2009,CamanhoEdelsteinCollider}. Buchel \textit{et al.} \cite{BuchelGBGravity} and Myers \textit{et al.} \cite{MyersQuasiTopological} studied stress-tensor three-point data and positivity constraints in Gauss--Bonnet and quasi-topological gravity, respectively. In the current sector, Myers \textit{et al.} \cite{MyersSachdevSinghTransport} related the allowed higher-derivative gauge coupling to energy-flux positivity and causality, and examined its consequences for quantum-critical conductivity. The free scalar and fermion structures lie at the endpoints. Our large
+$N$ theories start at these endpoints, so the sign of the first departure
+tests whether interactions move the correlator into the allowed region.
+We discuss the energy-flux interpretation further in
+sections~\ref{sec:tjj-general} and~\ref{sec:ttt-general}.
+
+There are also applications to early-universe cosmology. De Sitter isometries act as conformal transformations on the future boundary, relating the momentum-space structures of $\TTT$ to graviton wavefunction coefficients and primordial tensor non-Gaussianity \cite{MaldacenaPimentel,McFaddenSkenderisCosmology}. The holographic dictionary relates cosmological bispectra to three-dimensional stress-tensor correlators, including the required contact contributions; explicit QFT calculations were developed in the closely related work \cite{BMSHolographicBispectra}. With spin-one fields present, the $\TJJ$ structures similarly describe a graviton coupled to two vector modes in the boundary wavefunction \cite{BaumannSpinning}. These connections underlie the cosmological bootstrap, which constrains inflationary correlators using symmetry, locality and factorization \cite{ArkaniHamedCosmologicalBootstrap,BaumannSpinning}; complementary momentum-space methods include the Mellin-space approach \cite{SleightTaronnaMellin}. Momentum-space Ward identities and their contact terms are therefore natural tools in this setting \cite{BMSMomentum,BMSRenormalised}. Related developments include the solution of scalar three-point conformal constraints and its relation to Feynman master integrals \cite{CorianoScalarMomentum}, and the construction of Lorentzian three-point functions using Ward identities and the momentum-space OPE \cite{GilliozLorentzianMomentum}. For broader accounts, see the review of momentum-space CFT correlators \cite{CorianoMaglioReview} and the cosmological-bootstrap review \cite{CosmologicalBootstrapReview}. These applications give a further reason to determine the three-point data directly in momentum space.
+
+We will take the critical $\ON$ vector and Gross--Neveu--Yukawa (GNY) models as examples to compute these data. A comprehensive review
+of the critical $\ON$ vector model, its methods, and its CFT data is given
+in ref.~\cite{HenrikssonReview}. At large $N$, the
+fundamental scalar and fermion propagators are free to leading order,
+while an auxiliary singlet field mediates the first corrections. The
+large $N$ expansion has long provided systematic access to the operator spectrum of these models \cite{MosheZinnJustinReview}. Critical-point methods yielded scaling dimensions and critical exponents beyond leading order in the $O(N)$ vector model \cite{VasilievCriticalExponents,HenrikssonReview} and the Gross--Neveu universality class \cite{GraceyEtaLargeN}; comparisons with the Yukawa description and dimensional expansions are discussed in ref.~\cite{FeiYukawaCFT}.\par For the two-point normalizations, Petkou \cite{PetkouCentralCharges} obtained the next-to-leading $C_J$ and $C_T$ of the $O(N)$ vector model, while Diab et al.~\cite{DiabEtAl} computed the corresponding corrections in the Gross--Neveu model and revisited the vector-model results. These quantities fix one Ward-identity combination of each three-point function, but leave its independent shape undetermined. To our knowledge, the present work gives the first explicit $1/N$ corrections to both $\TJJ$ and $\TTT$, including the independent collider parameters $\gamma$ and $t_4$, in the three-dimensional critical $O(N)$ vector and GNY models. Related techniques have been
+developed for conformal gauge theories
+\cite{HuhStrackSachdevCurrents,HuhStrackCentralCharges,GiombiTarnopolskyKlebanov,GuoLi}. We use the method of subgraphs,
+applied to conformal three-point functions in ref.~\cite{LiSubgraphs},
+to reduce the required multiscale loop integrals to their hard and soft
+expansions. Conformal symmetry then allows the coefficients to be fixed
+from a finite set of terms. Nonlinear background-source couplings require
+contact vertices in addition to diagrams with separate operator
+insertions. These vertices are essential when extracting the conformal
+structures from a momentum expansion.
+
+As an independent approach, we determine the three-point data from derivatives of the sphere free energy with respect to background sources \cite{BobevBuenoVreys,BuenoEtAl,BuenoEtAl2020,ParmentierBobev}. The physical motivation is that varying the metric and background gauge field generates stress-tensor and conserved-current insertions. Near the round sphere, the third derivative with respect to squashing probes an integrated projection of $\TTT$, while the mixed derivative taken once with respect to squashing and twice with respect to the gauge-source parameter probes $\TJJ$, including the required source contacts. Conformal symmetry and the two-point normalizations then allow these projections to determine $t_4$ and $\gamma$. In the large $N$ models studied here, the subleading free energy is obtained from singlet fluctuation determinants, providing an efficient alternative to the diagrammatic calculation. More broadly, this background-field approach offers a route to CFT data in other theories whenever suitable source deformations and tractable partition functions or fluctuation kernels are available; we develop its implementation in section~\ref{sec:sphere}.\par Our calculation concerns parity-even, separated-point conformal data in
+$d=3$. We retain the source contacts needed to identify these data in the
+generating functional. In the $O(N)$ vector model $N$ counts real fundamental
+fields. In the GNY model $N$ counts two-component Majorana fermions.
+A theory of $N_{\mathrm D}$ two-component Dirac fermions therefore
+corresponds to $N=2N_{\mathrm D}$ in our formulas.
+
+\subsection{Summary of results}\label{sec:summary}
+
+In a parity-invariant three-dimensional CFT, the separated-point
+correlators $\TJJ$ and $\TTT$ each have two independent parity-even
+conformal structures. We define their coefficients by
+\begin{align*}
+ \TJJ&=\nsJ\TJJ_{\mathrm s}+\nfJ\TJJ_{\mathrm f},\\
+ \TTT&=\nsT\TTT_{\mathrm s}+\nfT\TTT_{\mathrm f}.
+\end{align*}
+The subscripts $\mathrm s$ and $\mathrm f$ denote free scalar and free
+fermion reference correlators.  For $\TJJ$, both references have the same flavor factor
+$\tau^{ab}=-\Tr(t^at^b)$ and the same current normalization
+$C_J^{\mathrm s}$ after this factor is removed. For $\TTT$, the references
+are one real conformally coupled scalar and one two-component Majorana
+fermion, with equal stress-tensor normalization $C_T^{\mathrm s}$.
+These are the conventions of eqs.~\eqref{eq:tjj-decomposition}
+and~\eqref{eq:ttt-decomposition}; the reference central charges are given
+in eq.~\eqref{eq:free-c}. The momentum coefficients used for matching to
+these references are given in eqs.~\eqref{eq:tjj-free-region-coefficients}
+and~\eqref{eq:ttt-free-region-coefficients}.
+
+Our results for the $O(N)$ vector model are
+\begin{align}
+ \nsJ\big|_{\ON}&=1+\frac1N\left(\frac{16}{9\pi^2}-1\right)+O(N^{-2}),&
+ \nfJ\big|_{\ON}&=\frac1N\left(1-\frac{80}{9\pi^2}\right)+O(N^{-2}),
+ \label{eq:on-j}\\
+ \nsT\big|_{\ON}&=N+\frac{686}{3}-\frac{20360}{9\pi^2}+O(N^{-1}),&
+ \nfT\big|_{\ON}&=\frac{20320}{9\pi^2}-\frac{686}{3}+O(N^{-1}).
+ \label{eq:on-t}
+\end{align}
+For the GNY model we find
+\begin{align}
+ \nsJ\big|_{\GN}&=\frac1N\left(1-\frac{56}{9\pi^2}\right)+O(N^{-2}),&
+ \nfJ\big|_{\GN}&=1-\frac1N\left(1+\frac8{9\pi^2}\right)+O(N^{-2}),
+ \label{eq:gn-j}\\
+ \nsT\big|_{\GN}&=\frac{20344}{9\pi^2}-\frac{686}{3}+O(N^{-1}),&
+ \nfT\big|_{\GN}&=N+\frac{686}{3}-\frac{20336}{9\pi^2}+O(N^{-1}).
+ \label{eq:gn-t}
+\end{align}
+The $\TJJ$ coefficients are of order one because we factor out
+$\tau^{ab}=-\Tr(t^at^b)$. The $\TTT$ coefficients include the sum over
+all fundamental fields and are of order $N$.
+
+The sums obey the Ward identities
+\begin{align}
+ \nsJ+\nfJ&=\frac{C_J}{C_J^{\mathrm s}}
+ =1-\frac{64}{9\pi^2N}+O(N^{-2}),\qquad (\ON\ \text{and GNY}),
+ \label{eq:ward-j}\\
+ \nsT+\nfT&=\frac{C_T}{C_T^{\mathrm s}}
+ =\begin{cases}
+ N-\dfrac{40}{9\pi^2}+O(N^{-1}),&\ON,\\[3pt]
+ N+\dfrac8{9\pi^2}+O(N^{-1}),&\mathrm{GNY}.
+ \end{cases}\label{eq:ward-t}
+\end{align}
+They agree with the known central charges \cite{DiabEtAl}, with the free
+reference normalizations specified above.
+
+The shape parameters used in the collider and bootstrap literature are
+\begin{equation}
+ \gamma=\frac{\nfJ-\nsJ}{12(\nsJ+\nfJ)},\qquad
+ t_4=4\frac{\nsT-\nfT}{\nsT+\nfT}.
+ \label{eq:shape-def}
+\end{equation}
+Expanding these ratios consistently through order $1/N$ gives
+\begin{align}
+ \gamma_{\ON}&=-\frac1{12}+\frac1{6N}\left(1-\frac{80}{9\pi^2}\right)+O(N^{-2}),\nonumber\\
+ t_{4,\ON}&=4-\frac8N\left(\frac{20320}{9\pi^2}-\frac{686}{3}\right)+O(N^{-2}),
+ \label{eq:shape-on}\\
+ \gamma_{\GN}&=\frac1{12}-\frac1{6N}\left(1-\frac{56}{9\pi^2}\right)+O(N^{-2}),\nonumber\\
+ t_{4,\GN}&=-4+\frac8N\left(\frac{20344}{9\pi^2}-\frac{686}{3}\right)+O(N^{-2}).
+ \label{eq:shape-gn}
+\end{align}
+Numerically,
+\begin{align}
+ \gamma_{\ON}&=-\frac1{12}+\frac{0.01656}{N}+O(N^{-2}),&
+ t_{4,\ON}&=4-\frac{0.75240}{N}+O(N^{-2}),\\
+ \gamma_{\GN}&=\frac1{12}-\frac{0.06159}{N}+O(N^{-2}),&
+ t_{4,\GN}&=-4+\frac{2.91392}{N}+O(N^{-2}).
+\end{align}
+Note the signs of these corrections are consistent with the conformal collider bounds $|\gamma|\leq1/12$ and $|t_4|\leq4$. In the $O(N)$ vector model, $\delta\gamma>0$ and $\delta t_4<0$, whereas in the GNY model $\delta\gamma<0$ and $\delta t_4>0$. Thus both models move inward from their free-field endpoints, as required by energy-flux positivity at sufficiently large $N$. %Equivalently, the interaction generates a positive weight for the fermion structure in the $O(N)$ vector model and for the scalar structure in the GNY model.
+
+\par \subsection{Comparison with the numerical bootstrap}\label{sec:bootstrap}
+
+The mixed scalar--current correlator bootstrap for the $O(2)$ vector
+model was studied in ref.~\cite{ReehorstMixed}, yielding bounds on
+current--current--stress-tensor OPE coefficients and connecting these
+data to the conductivity. Recent bootstrap studies determine
+stress-tensor three-point data in the
+Ising CFT \cite{ChangEtAl} and current and stress-tensor data in the
+$O(2)$ model \cite{DommesEtAl}. Table~\ref{tab:bootstrap} compares these
+with a direct small-$N$ extrapolation of eq.~\eqref{eq:shape-on}. The Ising
+value follows from the reported $n_B,n_F$. In the conventions of
+ref.~\cite{DommesEtAl}, $\gamma=\gamma_{JJT}$ and
+$t_4=-48\gamma_{TTT}$.
+\begin{table}[t]
+\centering
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Theory and observable & $O(1/N)$ & Bootstrap & Difference\\
+\midrule
+Ising $t_4$, $N=1$ & $3.24760$ & $3.8893305\ldots$ \cite{ChangEtAl} & $16.50\%$\\
+$O(2)$ $\gamma$, $N=2$ & $-0.07505$ & $-0.0776\pm0.0040$ \cite{DommesEtAl} & $3.28\%$\\
+$O(2)$ $t_4$, $N=2$ & $3.62380$ & $3.7920\pm0.1392$ \cite{DommesEtAl} & $4.44\%$\\
+\bottomrule
+\end{tabular}
+\caption{Direct extrapolations of the consistently expanded large $N$
+expressions. 
+The $O(2)$ intervals use eq.~(3.1) of ref.~\cite{DommesEtAl}, including its
+parity-odd scalar and additional spin-two gap assumptions. The omitted
+large $N$ terms have no assigned error bar. The rounded Ising central value
+has a bootstrap uncertainty much smaller than the truncation discrepancy.}
+\label{tab:bootstrap}
+\end{table}
+
+For the $O(2)$ vector model, the extrapolation gives
+$\gamma=-0.07505$ and $t_4=3.62380$ at $N=2$.
+These values differ from the bootstrap interval midpoints by $3.28\%$ and
+$4.44\%$, respectively \cite{DommesEtAl}.
+The pair lies within the joint allowed region obtained with the weaker
+spectral assumptions at derivative cutoff $\Lambda=27$ in figure~5 of
+ref.~\cite{DommesEtAl}. Under the stronger assumptions used in
+table~\ref{tab:bootstrap}, our $\gamma$ estimate remains within the quoted
+interval, whereas our $t_4$ estimate lies slightly below its lower bound.
+This agreement is encouraging, although it does not provide a controlled
+error estimate for the small-$N$ extrapolation.
+
+For Ising, the extrapolation gives $t_4=3.24760$, compared with
+$3.8893305\ldots$ from the bootstrap \cite{ChangEtAl}.
+The relative difference in the full $t_4$ is $16.50\%$.
+This distinction limits the quantitative interpretation at $N=1$.
+
+The GNY model has been bootstrapped using fermion and mixed fermion--scalar correlators \cite{IliesiuGNYBootstrap,ErramilliGNYArchipelago}, with further scalar-spectrum and current-OPE bounds \cite{MitchellPolandGNY,BartlettTisdallAtlas}. To our knowledge, however, its collider parameters $\gamma$ and $t_4$ have not been determined numerically. Extracting them from current and stress-tensor bootstrap studies would provide a direct test of our large $N$ predictions.
+
+
+This paper is organized as follows. Section~\ref{sec:background} explains sources, contacts, and the regulator.
+Sections~\ref{sec:tjj} and~\ref{sec:ttt} present the $\TJJ$ and $\TTT$
+calculations and their interpretation. Section~\ref{sec:sphere} provides
+the independent squashed-sphere computation of our results. We conclude in
+section~\ref{sec:discussion}. The appendices collect tensor bases, integral
+formulas, and additional diagrammatic results.
+
+\section{Background fields and contact terms}\label{sec:background} Our computations of the subleading corrections to $\TJJ$ and $\TTT$ use the subgraph expansion of Feynman diagrams, following its application to conformal three-point functions developed in ref.~\cite{LiSubgraphs}. These correlators have complicated tensor structures, and contact terms are essential for reproducing their precise form in the diagrammatic expansion. Keeping track of these contributions is one of the main technical challenges of this work. We introduce background metric and gauge fields to generate the contact vertices systematically and organize their contributions alongside diagrams with separate operator insertions. We therefore establish the background-field formalism before presenting the correlator calculations in sections~\ref{sec:tjj} and~\ref{sec:ttt}.\par 
+
+The source formulation follows the treatment of current and stress-tensor
+Ward identities in refs.~\cite{OsbornPetkou,ErdmengerOsborn} and the
+momentum-space renormalization framework of
+ref.~\cite{BMSRenormalised}. The correlators must be defined as
+distributions, including coincident-point contributions.
+
+\subsection{Generating functional and source variations}
+
+We couple the stress-tensor and current to the background
+metric $g_{\mu\nu}$ and gauge field $A_\mu^a$.
+Define the generating functional as
+\begin{equation}
+Z[g,A]=\int\mathcal D\Phi\,e^{-S[\Phi;g,A]},\qquad W[g,A]=-\log Z[g,A],
+\end{equation}
+The insertions of $T$ and $J$ are given by
+\begin{equation}
+T^{\mu\nu}=-\frac2{\sqrt g}\frac{\delta S}{\delta g_{\mu\nu}},
+ \qquad J^{a\mu}=\frac1{\sqrt g}\frac{\delta S}{\delta A_\mu^a}.
+\label{eq:sources}
+\end{equation}
+Source differentiation gives the connected correlators
+\begin{equation}
+\begin{aligned}
+\bigl\langle T^{\mu\nu}(x)J^{a\rho}(y)J^{b\sigma}(z)\bigr\rangle_{c,\mathrm{source}}
+&=-2\left.
+\frac{\delta^3 W[g,A]}
+{\delta g_{\mu\nu}(x)\,\delta A_\rho^a(y)\,\delta A_\sigma^b(z)}
+\right|_{g_{\alpha\beta}=\delta_{\alpha\beta},\,A=0},
+\\[6pt]
+\bigl\langle T^{\mu\nu}(x)T^{\rho\sigma}(y)T^{\alpha\beta}(z)\bigr\rangle_{c,\mathrm{source}}
+&=-8\left.
+\frac{\delta^3 W[g,A]}
+{\delta g_{\mu\nu}(x)\,\delta g_{\rho\sigma}(y)\,\delta g_{\alpha\beta}(z)}
+\right|_{g_{\gamma\delta}=\delta_{\gamma\delta},\,A=0}.
+\end{aligned}
+\label{eq:three-point-source-correlators}
+\end{equation}
+The subscript $c$ means that we take the connected part of the correlator, and the subscript $\mathrm{source}$ indicates that we include the contact terms generated by differentiating with respect to the sources.
+These contact terms arise from the second and third variations of the action.
+In momentum space, these contact terms must be included;
+otherwise the Feynman diagrams generally do not lead to consistent results.
+
+%The momentum-space matching uses these source derivatives for both the interacting theory and the free reference theories.
+%The reference tensors structures $\SJ,\FJ,\HJ$ are defined in eqs.~\eqref{eq:tjj-hard-structure}--\eqref{eq:tjj-structures}, and their $\TTT$ counterparts $\ST,\FT,\HT$ in eqs.~\eqref{eq:ttt-hard-structure}--\eqref{eq:ttt-structures}.
+%These tensors include the same source contacts and local subtraction prescription.
+%In the hard- and soft-region contributions to the momentum-space correlators displayed below, we suppress the subscript $c,\mathrm{source}$.
+%Matching these contributions in this common prescription determines the coefficients of the separated-point structures in eqs.~\eqref{eq:tjj-decomposition} and~\eqref{eq:ttt-decomposition}.
+%Local counterterms do not supply additional separated-point coefficients.
+
+\subsection{Source couplings in the \texorpdfstring{$O(N)$}{O(N)} vector and GNY models}\label{sec:source-actions}
+
+The contact terms follow from the nonlinear dependence of the action on the
+background sources. We compute the required source variations in each model
+and then set $g_{\mu\nu}=\delta_{\mu\nu}$ and $A=0$.
+In this background, scaleless one-point functions vanish in analytic regularization.
+The one-point contact terms from third source variations therefore vanish, so the contact terms only come from second source variations.
+%We denote connected operator expectation values by the subscript $c$.
+
+The critical $O(N)$ vector model couples to the sources through
+\begin{equation}
+S_{\ON}[g,A]=\frac12\int\dd^3x\sqrt g\left[
+g^{\mu\nu}(D_\mu\phi)_i(D_\nu\phi)_i+
+\frac18\mathcal R\phi_i\phi_i+\sigma\phi_i\phi_i\right],
+\quad D_\mu\phi=\partial_\mu\phi-A_\mu^at^a\phi.
+\label{eq:scalar-curved}
+\end{equation}
+Its mixed metric--gauge and second gauge variations give
+\begin{equation}
+\begin{aligned}
+&\bigl\langle T^{\mu\nu}(x)J^{a\rho}(y)J^{b\sigma}(z)\bigr\rangle_{c,\mathrm{source}}
+=\bigl\langle T^{\mu\nu}(x)J^{a\rho}(y)J^{b\sigma}(z)\bigr\rangle_c
+\\
+&\quad+\delta^{(3)}(x-y)\Bigl[
+\delta^{\mu\nu}\bigl\langle J^{a\rho}(y)J^{b\sigma}(z)\bigr\rangle_c
+-\delta^{\mu\rho}\bigl\langle J^{a\nu}(y)J^{b\sigma}(z)\bigr\rangle_c
+-\delta^{\nu\rho}\bigl\langle J^{a\mu}(y)J^{b\sigma}(z)\bigr\rangle_c\Bigr]
+\\
+&\quad+\delta^{(3)}(x-z)\Bigl[
+\delta^{\mu\nu}\bigl\langle J^{a\rho}(y)J^{b\sigma}(z)\bigr\rangle_c
+-\delta^{\mu\sigma}\bigl\langle J^{a\rho}(y)J^{b\nu}(z)\bigr\rangle_c
+-\delta^{\nu\sigma}\bigl\langle J^{a\rho}(y)J^{b\mu}(z)\bigr\rangle_c\Bigr]
+\\
+&\quad-\delta^{\rho\sigma}\delta^{(3)}(y-z)
+\bigl\langle T^{\mu\nu}(x)(t^a\phi)_i(y)(t^b\phi)_i(y)\bigr\rangle_c.
+\end{aligned}
+\label{eq:scalar-tjj-source-expansion}
+\end{equation}
+The mixed variations act on $\sqrt g\,g^{\mu\nu}$ and produce the contacts
+at $x=y$ and $x=z$. The second gauge variation produces the contact at
+$y=z$, since the action is quadratic in $A$.
+
+For the GNY model, the action is
+\begin{equation}
+S_{\GN}[g,A]=\frac12\int\dd^3x\sqrt g\left[
+\bar\psi_i\gamma^Ae_A{}^\mu D_\mu\psi_i
++\sigma\bar\psi_i\psi_i+\frac{N}{g}\sigma^2\right],
+\qquad i=1,\ldots,N,
+\label{eq:fermion-curved}
+\end{equation}
+with
+\begin{equation}
+D_\mu\psi_i=\partial_\mu\psi_i
++\frac18\omega_{\mu AB}[\gamma^A,\gamma^B]\psi_i+A_\mu^a(t^a)_{ij}\psi_j.
+\label{eq:fermion-covariant-derivative}
+\end{equation}
+Here $\psi_i$ are two-component Majorana fermions, $e_\mu{}^A$ is a vielbein satisfying $g_{\mu\nu}=e_\mu{}^Ae_\nu{}^B\delta_{AB}$, $e_A{}^\mu$ is its inverse, and $\omega_{\mu AB}$ is the associated torsion-free spin connection. The indices $A,B=1,2,3$ are frame indices, and $\gamma^A$ is a Euclidean gamma matrix satisfying $\{\gamma^A,\gamma^B\}=2\delta^{AB}\mathbf1$ and $\Tr\mathbf1=2$. The matrix $t^a$ is an $O(N)$ flavor generator, $\sigma$ is a flavor-singlet auxiliary scalar, and $g$ is the coupling tuned to the critical point.
+
+The gauge field enters the action linearly, so
+$\delta^2S_{\GN}/(\delta A_\rho^a(y)\delta A_\sigma^b(z))=0$.
+The $\TJJ$ contact terms therefore come only from mixed metric--gauge
+variations.
+%To evaluate them, we use the symmetric vielbein $e_\mu{}^A=(g^{1/2})_\mu{}^A$ and hold the spinor components fixed.
+%Its inverse is $e_A{}^\mu=(g^{-1/2})_A{}^\mu$, which gives
+Using
+\begin{equation}
+\left.\frac{\delta(\sqrt{g(y)}\,e_A{}^\rho(y))}
+{\delta g_{\mu\nu}(x)}\right|_{g=\delta}
+=\delta^{(3)}(x-y)\left[
+\frac12\delta^{\mu\nu}\delta_A{}^\rho
+-\frac14\left(\delta^{\mu\rho}\delta_A{}^\nu
++\delta^{\nu\rho}\delta_A{}^\mu\right)\right],
+\label{eq:fermion-vielbein-variation}
+\end{equation}
+we obtain the mixed metric--gauge variations
+\begin{equation}
+\begin{aligned}
+\left.\frac{\delta^2S_{\GN}[g,A]}
+{\delta g_{\mu\nu}(x)\,\delta A_\rho^a(y)}\right|_{g=\delta,A=0}
+&=\left.\frac12\bar\psi_i(y)\gamma^A(t^a)_{ij}\psi_j(y)
+\frac{\delta(\sqrt{g(y)}\,e_A{}^\rho(y))}{\delta g_{\mu\nu}(x)}
+\right|_{g=\delta}
+\\
+&=\delta^{(3)}(x-y)\left[
+\frac12\delta^{\mu\nu}J^{a\rho}(y)
+-\frac14\delta^{\mu\rho}J^{a\nu}(y)
+-\frac14\delta^{\nu\rho}J^{a\mu}(y)\right].
+\end{aligned}
+\label{eq:fermion-mixed-contact}
+\end{equation}
+%Each mixed contact enters the source correlator with a factor of $+2$ from eqs.~\eqref{eq:sources} and~\eqref{eq:three-point-source correlators}.
+The connected correlator with contact terms is thus
+\begin{equation}
+\begin{aligned}
+&\bigl\langle T^{\mu\nu}(x)J^{a\rho}(y)J^{b\sigma}(z)\bigr\rangle_{c,\mathrm{source}}
+=\bigl\langle T^{\mu\nu}(x)J^{a\rho}(y)J^{b\sigma}(z)\bigr\rangle_c
+\\
+&\quad+\delta^{(3)}(x-y)\Bigl[
+\delta^{\mu\nu}\bigl\langle J^{a\rho}(y)J^{b\sigma}(z)\bigr\rangle_c
+-\frac12\delta^{\mu\rho}\bigl\langle J^{a\nu}(y)J^{b\sigma}(z)\bigr\rangle_c
+-\frac12\delta^{\nu\rho}\bigl\langle J^{a\mu}(y)J^{b\sigma}(z)\bigr\rangle_c\Bigr]
+\\
+&\quad+\delta^{(3)}(x-z)\Bigl[
+\delta^{\mu\nu}\bigl\langle J^{a\rho}(y)J^{b\sigma}(z)\bigr\rangle_c
+-\frac12\delta^{\mu\sigma}\bigl\langle J^{a\rho}(y)J^{b\nu}(z)\bigr\rangle_c
+-\frac12\delta^{\nu\sigma}\bigl\langle J^{a\rho}(y)J^{b\mu}(z)\bigr\rangle_c\Bigr].
+\end{aligned}
+\label{eq:fermion-tjj-source-expansion}
+\end{equation}
+%The coefficients $1/2$ in these contacts arise from varying the inverse vielbein. The corresponding coefficients in the critical $O(N)$ vector model are $1$ because its action contains the inverse metric.
+
+For $\TTT$, both models have contact terms from the second metric variation.
+We express this through the vertex
+\begin{equation}
+\mathcal V_{\mu\nu,\rho\sigma}(x,y)=
+\left.\frac{\delta^2S[g,A]}
+{\delta g_{\mu\nu}(x)\,\delta g_{\rho\sigma}(y)}
+\right|_{g=\delta,\,A=0},
+\label{eq:metric-contact-vertex}
+\end{equation}
+where $S[g,A]$ is the action of the critical $O(N)$ vector model or the GNY model given above.
+The full action must be varied before taking the flat-background limit.
+This includes the scalar curvature coupling and the fermion spin connection.
+The resulting vertex enters the source correlator as
+\begin{equation}
+\bigl\langle T^{\mu\nu}(x)T^{\rho\sigma}(y)T^{\alpha\beta}(z)\bigr\rangle_{c,\mathrm{source}}
+=\bigl\langle T^{\mu\nu}(x)T^{\rho\sigma}(y)T^{\alpha\beta}(z)\bigr\rangle_c
+-4\sum_{\mathrm{cyc}}
+\bigl\langle\mathcal V_{\mu\nu,\rho\sigma}(x,y)T^{\alpha\beta}(z)\bigr\rangle_c.
+\label{eq:scalar-ttt-source-expansion}
+\end{equation}
+The sum runs over the three cyclic permutations of $(x,\mu\nu)$,
+$(y,\rho\sigma)$, and $(z,\alpha\beta)$.
+Each term pairs one metric contact vertex with the remaining stress-tensor
+insertion. 
+
+\par For the $\langle JJJ\rangle$ correlator studied in ref.~\cite{LiSubgraphs}, the additional matter source-contact contributions vanish in both models. In the GNY model, the action is linear in the background gauge field, hence \begin{equation} \left.\frac{\delta^2S_{\GN}[g,A]}{\delta A_\mu^a(x)\,\delta A_\nu^b(y)}\right|_{g_{\alpha\beta}=\delta_{\alpha\beta},\,A=0}=0. \label{eq:jjj-gny-contact-vanishing} \end{equation} All higher variations with respect to the gauge source vanish as well. In the $O(N)$ vector model, the second variation instead gives \begin{align} \left.\frac{\delta^2S_{\ON}}{\delta A_\mu^a(x)\,\delta A_\nu^b(y)}\right|_{A=0} &=\delta^{\mu\nu}\delta^{(3)}(x-y)\,Q^{ab}(x),\nonumber\\ Q^{ab}&=(t^a\phi)_i(t^b\phi)_i=-\frac12\phi^T\{t^a,t^b\}\phi. \label{eq:jjj-scalar-contact-vertex} \end{align} The scalar bilinear is symmetric in flavor indices, whereas the current is antisymmetric, so \begin{equation} \bigl\langle Q^{ab}(x)J_\rho^c(z)\bigr\rangle_c=0,\qquad \operatorname{Tr}\!\left(\{t^a,t^b\}t^c\right)=0. \label{eq:jjj-scalar-contact-vanishing} \end{equation} The third gauge-source variation also vanishes because the $O(N)$ action is at most quadratic in $A$. The possible additional three-current contact contributions therefore vanish, and separate-insertion diagrams suffice to determine the $\langle JJJ\rangle$ data without explicitly introducing background fields. For $\TJJ$ and $\TTT$, mixed and metric source variations instead generate nonzero contact contributions, which the background-field formalism organizes systematically.\par \subsection{Contact terms in the momentum-space subgraph expansion}
+\label{sec:contact-momentum}
+
+Momentum-space correlators are Fourier transforms of the full position-space distributions. These distributions
+include the contact terms of section~\ref{sec:source-actions}.
+The contact terms must therefore be included in the subgraph
+expansion, even though they vanish at distinct insertion points.
+
+To determine their momentum dependence, assign incoming momenta
+$(q,p,-p-q)$ to $(x,y,z)$, with
+$|q|\ll|p|$. When two insertion points coincide, their momenta enter the
+same local vertex. Momentum conservation then fixes the momentum carried
+by the two-point function connecting this vertex to the remaining insertion.
+There are following types of contact terms:
+\begin{enumerate}
+\item \emph{Contact between insertions carrying soft and hard momenta.}
+The condition $x=y$ or $x=z$ leaves a two-point function evaluated at
+$p+q$ or $p$, respectively. 
+The two-point function can therefore be Taylor expanded
+in the components of $q$. This contact contributes terms analytic in $q$
+to the subgraph expansion.
+
+\item \emph{Contact between the two insertions carrying hard momenta.}
+When $y=z$, the momenta $p$ and $-p-q$ enter the same local vertex.
+Their sum is $-q$, so the remaining two-point function is evaluated at
+$q$. This function can be nonanalytic at $q=0$ and thus contribute
+nonanalytic terms to the subgraph expansion.
+
+\item \emph{Contact at three coincident insertion points.}
+A contact supported at $x=y=z$ is a finite sum of derivatives of
+$\delta^{(3)}(x-y)\delta^{(3)}(y-z)$.
+After the overall momentum-conserving delta function is removed, its
+Fourier transform is a polynomial in the external momenta, which are analytic in $q$.
+\end{enumerate}
+
+\subsubsection{Momentum-space correlators}
+\label{sec:source-momentum-identities}
+
+We now Fourier transform the correlators of
+section~\ref{sec:source-actions} before expanding in the soft momentum.
+Our convention is $\mathcal O(k)=\int\dd^3x\,e^{-ik\cdot x}\mathcal O(x)$.
+In this subsection, a prime removes the overall factor
+$(2\pi)^3\delta^{(3)}(q+p+r)$, and $r=-p-q$.
+For a two-point function, the prime removes the analogous delta function
+of its two momenta.
+%The collapse of a contact fixes these momenta.
+For example,
+\begin{equation}
+\begin{aligned}
+&\int\dd^3x\,\dd^3y\,\dd^3z\,
+ e^{-i(q\cdot x+p\cdot y+r\cdot z)}\delta^{(3)}(x-y)
+ \langle J^{a\rho}(y)J^{b\sigma}(z)\rangle_c
+\\
+&\quad=\int\dd^3y\,\dd^3z\,
+ e^{-i((q+p)\cdot y+r\cdot z)}
+ \langle J^{a\rho}(y)J^{b\sigma}(z)\rangle_c
+\\
+&\quad=(2\pi)^3\delta^{(3)}(q+p+r)
+ \langle J^{a\rho}(-r)J^{b\sigma}(r)\rangle_c' .
+\end{aligned}
+\label{eq:fourier-contact-collapse}
+\end{equation}
+%The first equality uses $x=y$; the second uses translation invariance.
+The contacts at $x=z$ and $y=z$ similarly leave two-point functions
+with momenta $(p,-p)$ and $(q,-q)$, respectively.
+
+\paragraph{The $O(N)$ vector model: $\TJJ$.}
+Fourier transforming eq.~\eqref{eq:scalar-tjj-source-expansion} gives
+\begin{equation}
+\begin{aligned}
+&\langle T^{\mu\nu}(q)J^{a\rho}(p)J^{b\sigma}(r)\rangle_{c,\mathrm{source}}'
+=\langle T^{\mu\nu}(q)J^{a\rho}(p)J^{b\sigma}(r)\rangle_c'
+\\
+&\quad+\delta^{\mu\nu}\langle J^{a\rho}(-r)J^{b\sigma}(r)\rangle_c'
+-\delta^{\mu\rho}\langle J^{a\nu}(-r)J^{b\sigma}(r)\rangle_c'
+-\delta^{\nu\rho}\langle J^{a\mu}(-r)J^{b\sigma}(r)\rangle_c'
+\\
+&\quad+\delta^{\mu\nu}\langle J^{a\rho}(p)J^{b\sigma}(-p)\rangle_c'
+-\delta^{\mu\sigma}\langle J^{a\rho}(p)J^{b\nu}(-p)\rangle_c'
+-\delta^{\nu\sigma}\langle J^{a\rho}(p)J^{b\mu}(-p)\rangle_c'
+\\
+&\quad-\delta^{\rho\sigma}\langle T^{\mu\nu}(q)Q^{ab}(-q)\rangle_c'.
+\end{aligned}
+\label{eq:on-tjj-momentum-source}
+\end{equation}
+Here $Q^{ab}$ is the scalar bilinear in
+eq.~\eqref{eq:jjj-scalar-contact-vertex}; $Q^{ab}(-q)$ is its Fourier
+transform as a local composite operator.
+Since the stress tensor is a flavor singlet, its two-point function with $Q^{ab}$ receives a contribution only from the component proportional to $\phi_i\phi_i$:
+\begin{equation}
+\langle T^{\mu\nu}(q)Q^{ab}(-q)\rangle_c'
+=\frac{\tau^{ab}}{N}
+ \langle T^{\mu\nu}(q)(\phi_i\phi_i)(-q)\rangle_c'.
+\label{eq:on-tjj-singlet-contact}
+\end{equation}
+\paragraph{The GNY model: $\TJJ$.}
+Fourier transforming eq.~\eqref{eq:fermion-tjj-source-expansion} gives
+\begin{equation}
+\begin{aligned}
+&\langle T^{\mu\nu}(q)J^{a\rho}(p)J^{b\sigma}(r)\rangle_{c,\mathrm{source}}'
+=\langle T^{\mu\nu}(q)J^{a\rho}(p)J^{b\sigma}(r)\rangle_c'
+\\
+&\quad+\delta^{\mu\nu}\langle J^{a\rho}(-r)J^{b\sigma}(r)\rangle_c'
+-\tfrac12\delta^{\mu\rho}\langle J^{a\nu}(-r)J^{b\sigma}(r)\rangle_c'
+-\tfrac12\delta^{\nu\rho}\langle J^{a\mu}(-r)J^{b\sigma}(r)\rangle_c'
+\\
+&\quad+\delta^{\mu\nu}\langle J^{a\rho}(p)J^{b\sigma}(-p)\rangle_c'
+-\tfrac12\delta^{\mu\sigma}\langle J^{a\rho}(p)J^{b\nu}(-p)\rangle_c'
+-\tfrac12\delta^{\nu\sigma}\langle J^{a\rho}(p)J^{b\mu}(-p)\rangle_c'.
+\end{aligned}
+\label{eq:gny-tjj-momentum-source}
+\end{equation}
+%The contact factors of $1/2$ follow from the inverse vielbein variation in eq.~\eqref{eq:fermion-vielbein-variation}.
+The action is linear in the gauge source, so there is no counterpart
+of the last line of eq.~\eqref{eq:on-tjj-momentum-source}.
+
+\paragraph{The $O(N)$ vector model: $\TTT$.}
+The metric contacts require the Fourier transform of the full vertex
+in eq.~\eqref{eq:metric-contact-vertex}.
+For either model $M\in\{\ON,\GN\}$, its momentum space representation is
+\begin{equation}
+\mathcal V_{M;\mu\nu,\rho\sigma}(k_1,k_2)
+=\int\dd^3x\,\dd^3y\,
+ e^{-i(k_1\cdot x+k_2\cdot y)}
+ \mathcal V_{M;\mu\nu,\rho\sigma}(x,y).
+\label{eq:metric-contact-fourier}
+\end{equation}
+%This insertion carries total momentum $k_1+k_2$.
+%Its vertex coefficients can also depend on $k_1$ and $k_2$ separately, since the metric variation contains derivatives of contact delta functions.
+%Both momenta must therefore be specified when Fourier transforming eq.~\eqref{eq:scalar-ttt-source-expansion}.
+For the scalar model this gives
+\begin{equation}
+\begin{aligned}
+&\langle T^{\mu\nu}(q)T^{\rho\sigma}(p)T^{\alpha\beta}(r)\rangle_{c,\mathrm{source}}'
+=\langle T^{\mu\nu}(q)T^{\rho\sigma}(p)T^{\alpha\beta}(r)\rangle_c'
+\\
+&\quad-4\langle T^{\mu\nu}(q)
+ \mathcal V_{\ON;\rho\sigma,\alpha\beta}(p,r)\rangle_c'
+\\
+&\quad-4\langle T^{\rho\sigma}(p)
+ \mathcal V_{\ON;\mu\nu,\alpha\beta}(q,r)\rangle_c'
+\\
+&\quad-4\langle T^{\alpha\beta}(r)
+ \mathcal V_{\ON;\mu\nu,\rho\sigma}(q,p)\rangle_c'.
+\end{aligned}
+\label{eq:on-ttt-momentum-source}
+\end{equation}
+\paragraph{The GNY model: $\TTT$.}
+For the fermion model, the equation takes the same form
+\begin{equation}
+\begin{aligned}
+&\langle T^{\mu\nu}(q)T^{\rho\sigma}(p)T^{\alpha\beta}(r)\rangle_{c,\mathrm{source}}'
+=\langle T^{\mu\nu}(q)T^{\rho\sigma}(p)T^{\alpha\beta}(r)\rangle_c'
+\\
+&\quad-4\langle T^{\mu\nu}(q)
+ \mathcal V_{\GN;\rho\sigma,\alpha\beta}(p,r)\rangle_c'
+\\
+&\quad-4\langle T^{\rho\sigma}(p)
+ \mathcal V_{\GN;\mu\nu,\alpha\beta}(q,r)\rangle_c'
+\\
+&\quad-4\langle T^{\alpha\beta}(r)
+ \mathcal V_{\GN;\mu\nu,\rho\sigma}(q,p)\rangle_c'.
+\end{aligned}
+\label{eq:gny-ttt-momentum-source}
+\end{equation}
+%These identities use the full second metric variation and precede the large-$N$ truncation and the expansion in $q$.
+Explicit momentum-space expressions for its contraction with arbitrary
+symmetric traceless source polarizations are given in
+eqs.~\eqref{eq:on-explicit-metric-vertex} and~\eqref{eq:gny-explicit-metric-vertex}.
+%These expressions implement the traceless projection used in the diagrams.
+%the unprojected vertex is specified by eq.~\eqref{eq:metric-contact-vertex}.
+Their diagrammatic contributions are explained alongside
+figures~\ref{fig:tjj}--\ref{fig:gny-ttt-contacts} in
+sections~\ref{sec:tjj} and~\ref{sec:ttt}.
+%The renormalized sums in those sections also include operator and source counterterms.
+
+\subsection{Analytic regularization and source renormalization}\label{sec:regulator}
+
+We use the measure $\intk$ and remove the overall momentum delta function.
+The auxiliary propagators are regulated as
+\begin{equation}
+ G^{\ON}_{\sigma,\Delta}(k)=-\frac{16\mu^{2\Delta}}{N(k^2)^{-1/2+\Delta}},
+ \qquad G^{\GN}_{\sigma,\Delta}(k)=\frac{16\mu^{2\Delta}}{N(k^2)^{1/2+\Delta}}.
+ \label{eq:regulated-propagators}
+\end{equation}
+We set $\mu=1$ in displayed Laurent coefficients, so $\log p^2$ means
+$\log(p^2/\mu^2)$.
+%All regulator factors are kept until the Laurent expansion: an $O(\Delta)$ factor multiplying a pole changes the finite part.
+The Ward identities fix the renormalization factors \cite{DiabEtAl}
+\begin{align}
+ Z_T^{\ON}&=1+\frac8{15\pi^2N}\left(\frac1\Delta-4\right)+O(N^{-2}),\\
+ Z_T^{\GN}&=1+\frac8{15\pi^2N}\left(\frac1\Delta+4\right)+O(N^{-2}),
+ \qquad Z_J=1+O(N^{-2}).\label{eq:z-factors}
+\end{align}
+%These regulator-dependent factors preserve a conserved stress tensor of zero anomalous dimension.
+Vertices generated by second variations with respect to the metric require additional local renormalization in appendix~\ref{app:counterterms}.
+%By a renormalized correlator we mean the finite connected correlator obtained after including these operator and source counterterms and removing the analytic regulator $\Delta$. It includes the contact terms generated by source differentiation in the prescribed subtraction scheme.
+
+\subsection{Hard and soft momentum regions}\label{sec:regions}
+
+We take momenta $(q,p,-p-q)$ with $|q|\ll|p|$. Hard regions have loop
+momenta of order $|p|$; soft regions contain momenta of order $|q|$.
+Their sum gives the regulated asymptotic expansion. The subgraph
+construction and its relation to conformal matching are described in
+section~\ref{sec:subgraphs}.
+We write $D_i^{\mathrm{soft},(j)}$ for degree $j$ under
+$q\mapsto\lambda q$ at fixed $p$, with logarithms counted with their
+accompanying power. External placements must be expanded before taking
+$q\to0$. In particular, exchanging hard legs also shifts $p\mapsto-p-q$,
+which can feed lower-degree terms into the cubic coefficient.
+For the correlators, the superscripts $\mathrm{hard},(0)$ and
+$\mathrm{soft},(3)$ select the degree-zero hard term and the degree-three
+nonanalytic soft term, respectively.
+These degrees refer to the momentum expansion, independently of the
+order in $1/N$.
+
+\section{\texorpdfstring{$\langle TJJ\rangle$}{TJJ} in the \texorpdfstring{$O(N)$}{O(N)} vector and GNY models}\label{sec:tjj}
+
+\input{subgraph-method}
+
+\subsection{Conformal structures, collider bounds, and conductivity}\label{sec:tjj-general}
+
+Our position-space normalizations are
+\begin{align}
+ \langle J_\mu^a(x)J_\nu^b(0)\rangle
+ &=\tau^{ab}C_J\frac{I_{\mu\nu}(x)}{|x|^4},
+ \qquad I_{\mu\nu}(x)=\delta_{\mu\nu}-2\frac{x_\mu x_\nu}{x^2},\\
+ \langle T_{\mu\nu}(x)T_{\rho\sigma}(0)\rangle
+ &=C_T\frac{\mathcal I_{\mu\nu,\rho\sigma}(x)}{|x|^6},\\
+ \mathcal I_{\mu\nu,\rho\sigma}
+ &=\frac12(I_{\mu\rho}I_{\nu\sigma}+I_{\mu\sigma}I_{\nu\rho})
+ -\frac13\delta_{\mu\nu}\delta_{\rho\sigma}.
+ \label{eq:two-points}
+\end{align}
+The free reference values are
+\begin{equation}
+ C_J^{\mathrm s}=\frac1{16\pi^2},\qquad C_T^{\mathrm s}=\frac3{32\pi^2}.
+ \label{eq:free-c}
+\end{equation}
+We normalize the free-scalar and free-fermion $\TJJ$ reference correlators to have the same flavor factor $\tau^{ab}$ and the same current two-point coefficient $C_J=C_J^{\mathrm s}$.
+At separated points,
+\begin{equation}
+ \TJJ=\nsJ\TJJ_{\mathrm s}+\nfJ\TJJ_{\mathrm f},
+ \qquad \nsJ+\nfJ=\frac{C_J}{C_J^{\mathrm s}}.
+ \label{eq:tjj-decomposition}
+\end{equation}
+The shape $\gamma$ is related to $\nsJ$ and $\nfJ$ by eq.~\eqref{eq:shape-def}. Our
+convention gives $\gamma_{\mathrm s}=-1/12$ and
+$\gamma_{\mathrm f}=+1/12$.
+
+For a current-created state of energy $E$ and spatial polarization
+$\boldsymbol\epsilon$, the energy flux along $\boldsymbol n\in S^1$ is
+\begin{equation}
+ \frac{\langle\mathcal E(\boldsymbol n)\rangle_{\epsilon\cdot J}}{E/(2\pi)}
+ =1+a_2\left(\frac{|\boldsymbol\epsilon\cdot\boldsymbol n|^2}
+ {|\boldsymbol\epsilon|^2}-\frac12\right),\qquad a_2=-24\gamma.
+ \label{eq:j-flux}
+\end{equation}
+Positivity for all polarizations gives the parity-even collider bounds
+\cite{HofmanMaldacena,LiMeltzerPoland}
+\begin{equation}
+ -2\leq a_2\leq2,\qquad -\frac1{12}\leq\gamma\leq\frac1{12},
+ \qquad \nsJ,\nfJ\geq0.\label{eq:j-bounds}
+\end{equation}
+
+For a fixed detector direction the two orthogonal current polarizations
+diagonalize the energy-flux matrix. After removing its positive overall
+normalization, the eigenvalues are $1\pm12\gamma$. A negative eigenvalue
+would permit a polarized state with negative measured null energy.
+Equation~\eqref{eq:j-bounds} is therefore a constraint on a physical
+measurement. The independent
+bootstrap and causality arguments in
+refs.~\cite{HofmanEtAlProof,HartmanKunduTajdini} show why this constraint
+applies beyond free and holographic examples. In a parity-violating
+theory the extra structure supplies off-diagonal matrix elements, and
+positivity constrains it jointly with $\gamma$
+\cite{ChowdhuryParityCollider}.
+
+The same data determine the stress contribution to the current OPE.
+For a fixed Abelian generator, suppressing its flavor factor, the
+high-frequency conductivity at $\Omega\gg T_{\rm th}$ has the form
+\begin{equation}
+\begin{aligned}
+ \sigma(\ii\Omega)&=\sigma_\infty+
+ \sum_{\mathcal O}b_{\mathcal O}
+ \frac{\langle\mathcal O\rangle_{T_{\rm th}}}{\Omega^{\Delta_{\mathcal O}}}
+ +\mathcal B_J\frac{P}{\Omega^3}+\cdots,\\
+ \sigma_\infty&=\frac{\pi^2C_J}{2},\qquad
+ \mathcal B_J=72\,\gamma\,\frac{C_J}{C_T}.
+\end{aligned}
+\label{eq:conductivity}
+\end{equation}
+Here $P$ denotes the equilibrium pressure of the full CFT at temperature
+$T_{\rm th}$. In a homogeneous, isotropic thermal state,
+$\langle T_{xx}\rangle_{T_{\rm th}}=\langle T_{yy}\rangle_{T_{\rm th}}=P$,
+and the energy density satisfies $\varepsilon_{\mathrm{th}}=2P$ in three spacetime
+dimensions. %Both $P$ and $C_T$ refer to the full theory, while the current flavor factor has been removed from $C_J$ and $\sigma$.
+The expression for $\mathcal B_J$ follows from the stress-tensor term in
+the current OPE \cite{KatzEtAl}, translated to the two-point
+normalizations stated above.
+The sum runs over scalar operators with nonzero thermal one-point
+functions; their contributions are separate from the displayed
+stress-tensor term.
+%Thermal scalar expectation values may contribute at lower powers, as for the critical $\ON$ vector model \cite{KatzEtAl}. 
+The parameter $\gamma$
+controls this definite part of the high-frequency response.  The relation between $\gamma$, momentum-space $\TJJ$, and quantum
+critical transport was made explicit in ref.~\cite{ChowdhuryTransport}.
+
+\subsection{The critical \texorpdfstring{$O(N)$}{O(N)} vector model}\label{sec:tjj-on}
+
+The flat-space auxiliary-field action for the $O(N)$ model is
+\begin{equation}
+ S_{\ON}=\int\dd^3x\left[\frac12(\partial_\mu\phi_i)^2
+ +\frac12\sigma\phi_i\phi_i+\frac{N}{4g}\sigma^2\right].
+\end{equation}
+At large $N$, $\Delta_\sigma=2+O(1/N)$, so $\sigma^2$ is irrelevant
+at criticality. The leading large-$N$ propagators and interaction vertex are
+\begin{equation}
+\begin{array}{c@{\quad=\quad}l}
+\begin{tikzpicture}[baseline=-0.5ex,line width=0.8pt]
+  \draw (0,0) -- (2.2,0);
+  \node[left] at (0,0) {$\phi_i$};
+  \node[right] at (2.2,0) {$\phi_j$};
+  \node[above] at (1.1,0) {$p$};
+\end{tikzpicture}
+& \displaystyle\frac{\delta_{ij}}{p^2}\,,
+\\[16pt]
+\begin{tikzpicture}[baseline=-0.5ex,line width=0.8pt]
+  \draw[dashed] (0,0) -- (2.2,0);
+  \node[left] at (0,0) {$\sigma$};
+  \node[right] at (2.2,0) {$\sigma$};
+  \node[above] at (1.1,0) {$p$};
+\end{tikzpicture}
+& \displaystyle-\frac{16|p|}{N}\,,
+\\[20pt]
+\begin{tikzpicture}[baseline=-0.5ex,line width=0.8pt]
+  \draw[dashed] (0,0) -- (1.1,0);
+  \draw (2.2,0.65) -- (1.1,0) -- (2.2,-0.65);
+  \fill (1.1,0) circle (1.8pt);
+  \node[left] at (0,0) {$\sigma$};
+  \node[right] at (2.2,0.65) {$\phi_i$};
+  \node[right] at (2.2,-0.65) {$\phi_j$};
+\end{tikzpicture}
+& -\delta_{ij}\,.
+\end{array}
+\label{eq:on-rules}
+\end{equation}
+Solid lines denote scalar fields, and dashed lines denote the auxiliary field.
+The current and traceless stress insertion are
+\begin{align}
+ J_\mu^a&=\phi_i(t^a)_{ij}\partial_\mu\phi_j,\\
+ T_{\mu\nu}&=\partial_\mu\phi_i\partial_\nu\phi_i
+ -\frac13\delta_{\mu\nu}(\partial_\rho\phi_i)^2
+ -\frac18\left(\partial_\mu\partial_\nu
+ -\frac13\delta_{\mu\nu}\partial^2\right)(\phi_i\phi_i).
+ \label{eq:scalar-operators}
+\end{align}
+%The unprojected metric stress tensor fixes the contacts; we use its traceless projection in displayed momentum tensors.
+
+Fourier transforming these operators gives
+\begin{equation}
+\begin{aligned}
+J_\mu^a(p)
+&=\frac{\mathrm{i}}{2}\int\frac{\dd^3k}{(2\pi)^3}
+(2k+p)_\mu\phi_i(-k)(t^a)_{ij}\phi_j(k+p)\,,
+\\
+T_{\mu\nu}(p)
+&=\frac12\int\frac{\dd^3k}{(2\pi)^3}
+\Bigl[k_\mu(k+p)_\nu+k_\nu(k+p)_\mu
+\\
+&\qquad-\frac23\delta_{\mu\nu}\,k\cdot(k+p)
++\frac14\bigl(p_\mu p_\nu-\frac13\delta_{\mu\nu}p^2\bigr)\Bigr]
+\phi_i(-k)\phi_i(k+p)\,.
+\end{aligned}
+\label{eq:scalar-fourier-insertions}
+\end{equation}
+The corresponding two-leg insertion rules are
+\begin{equation}
+\begin{array}{@{}c@{\enspace=\enspace}l@{}}
+\begin{tikzpicture}[baseline=-0.5ex,line width=0.8pt]
+  \tikzset{momentum/.style={
+    postaction={decorate},
+    decoration={markings,mark=at position 0.55 with {
+      \arrow{Stealth[length=2.4mm,width=1.7mm]}
+    }}
+  }}
+  \draw[momentum] (1.1,0.65) -- node[midway,above] {$k$} (0,0);
+  \draw[momentum] (0,0) -- node[midway,below=4pt] {$k+p$} (1.1,-0.65);
+  \fill (0,0) circle (2pt);
+  \node[left=5pt] at (0,0) {$J_\mu^a(p)$};
+  \node[right] at (1.1,0.65) {$\phi_i$};
+  \node[right] at (1.1,-0.65) {$\phi_j$};
+\end{tikzpicture}
+&\mathrm{i}\,(2k+p)_\mu\,(t^a)_{ij}\,,
+\\[16pt]
+\begin{tikzpicture}[baseline=-0.5ex,line width=0.8pt]
+  \tikzset{momentum/.style={
+    postaction={decorate},
+    decoration={markings,mark=at position 0.55 with {
+      \arrow{Stealth[length=2.4mm,width=1.7mm]}
+    }}
+  }}
+  \draw[momentum] (1.1,0.65) -- node[midway,above] {$k$} (0,0);
+  \draw[momentum] (0,0) -- node[midway,below=4pt] {$k+p$} (1.1,-0.65);
+  \fill (0,0) circle (2pt);
+  \node[left=5pt] at (0,0) {$T_{\mu\nu}(p)$};
+  \node[right] at (1.1,0.65) {$\phi_i$};
+  \node[right] at (1.1,-0.65) {$\phi_j$};
+\end{tikzpicture}
+&\begin{aligned}
+&\Bigl[k_\mu(k+p)_\nu+k_\nu(k+p)_\mu\\
+&\quad-\frac23\delta_{\mu\nu}\,k\cdot(k+p)\\
+&\quad+\frac14\bigl(p_\mu p_\nu-\frac13\delta_{\mu\nu}p^2\bigr)\Bigr]\delta_{ij}\,.
+\end{aligned}
+\end{array}
+\label{eq:scalar-diagrammatic-insertions}
+\end{equation}
+The arrows label momentum flow through the insertion.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\textwidth]{tjj-diagrams.pdf}
+\caption{Separate-insertion diagrams for $\TJJ$ in the critical $O(N)$ vector model through order $1/N$. Solid and dashed lines denote fundamental and auxiliary propagators.
+Crossed external placements are included in the full result.
+These diagrams supply the separate-insertion term in
+eq.~\eqref{eq:on-tjj-momentum-source}.}\label{fig:tjj}
+\end{figure}
+
+The separate-insertion term on the right of
+eq.~\eqref{eq:on-tjj-momentum-source} gives $D_0,\ldots,D_{11}$ in
+figure~\ref{fig:tjj}, with their external assignments.
+Their individual contributions are listed in appendix~\ref{app:tjj-results}.
+The remaining terms are contact contributions, whose two-point kernels
+are shown in figure~\ref{fig:tjj-contacts}.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{tjj-contacts.pdf}\par\vspace{4pt}
+% One-auxiliary-line-reducible partners of the mixed kernels C_3,C_4,C_5.
+% Include immediately below tjj-contacts.pdf inside the same figure.
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[line width=.75pt,font=\normalsize,
+ scalar flow/.style={postaction={decorate},decoration={markings,
+ mark=at position .5 with {\arrow{Stealth[length=1.8mm,width=1.8mm]}}}},
+ scalar double flow/.style={postaction={decorate},decoration={markings,
+ mark=at position .25 with {\arrow{Stealth[length=1.8mm,width=1.8mm]}},
+ mark=at position .75 with {\arrow{Stealth[length=1.8mm,width=1.8mm]}}}},
+ auxiliary/.style={dashed,line width=.75pt}]
+% C_6: corrected mixed bubble joined to a free O bubble.
+\begin{scope}
+ \coordinate (T) at (0,0); \coordinate (s) at (1.5,0);
+ \draw[scalar flow] (T) .. controls (0,.87) and (1.5,.87) .. (s);
+ \draw[scalar flow] (s) .. controls (1.5,-.87) and (0,-.87) .. (T);
+ \draw[auxiliary] (.234375,.489375) .. controls (.38,.12) and (1.12,.12) .. (1.265625,.489375);
+ \fill (.234375,.489375) circle (1.6pt); \fill (1.265625,.489375) circle (1.6pt);
+ \coordinate (u) at (2.35,0); \coordinate (O) at (3.65,0);
+ \draw[auxiliary] (s) -- (u);
+ \draw[scalar flow] (u) .. controls (2.35,.67) and (3.65,.67) .. (O);
+ \draw[scalar flow] (O) .. controls (3.65,-.67) and (2.35,-.67) .. (u);
+ \foreach \v in {T,s,u,O}{\fill (\v) circle (1.8pt);}
+ \node[left] at (T) {$T(q)$};
+ \node[right=3pt] at (O) {$(\phi_i\phi_i)(-q)$};
+ \node at (1.83,-1.05) {$C_6$};
+\end{scope}
+% C_7: exchange-corrected mixed bubble and its free-bubble completion.
+\begin{scope}[shift={(7.4,0)}]
+ \coordinate (T) at (0,0); \coordinate (s) at (1.5,0);
+ \draw[scalar double flow] (T) .. controls (0,.87) and (1.5,.87) .. (s);
+ \draw[scalar double flow] (s) .. controls (1.5,-.87) and (0,-.87) .. (T);
+ \draw[auxiliary] (.75,.6525) -- (.75,-.6525);
+ \fill (.75,.6525) circle (1.6pt); \fill (.75,-.6525) circle (1.6pt);
+ \coordinate (u) at (2.35,0); \coordinate (O) at (3.65,0);
+ \draw[auxiliary] (s) -- (u);
+ \draw[scalar flow] (u) .. controls (2.35,.67) and (3.65,.67) .. (O);
+ \draw[scalar flow] (O) .. controls (3.65,-.67) and (2.35,-.67) .. (u);
+ \foreach \v in {T,s,u,O}{\fill (\v) circle (1.8pt);}
+ \node[left] at (T) {$T(q)$};
+ \node[right=3pt] at (O) {$(\phi_i\phi_i)(-q)$};
+ \node at (1.83,-1.05) {$C_7$};
+\end{scope}
+% C_8: C_5 already has two matter loops; its completion has a third.
+\begin{scope}[shift={(14.8,0)}]
+ \coordinate (T) at (0,0);
+ \coordinate (a) at (.55,.55); \coordinate (b) at (.55,-.55);
+ \coordinate (c) at (1.4,.55); \coordinate (d) at (1.4,-.55);
+ \coordinate (s) at (1.95,0);
+ \draw[scalar flow] (a) -- (T); \draw[scalar flow] (T) -- (b);
+ \draw[scalar flow] (b) -- (a);
+ \draw[auxiliary] (a) -- (c); \draw[auxiliary] (b) -- (d);
+ \draw[scalar flow] (s) -- (c); \draw[scalar flow] (c) -- (d);
+ \draw[scalar flow] (d) -- (s);
+ \coordinate (u) at (2.7,0); \coordinate (O) at (3.9,0);
+ \draw[auxiliary] (s) -- (u);
+ \draw[scalar flow] (u) .. controls (2.7,.67) and (3.9,.67) .. (O);
+ \draw[scalar flow] (O) .. controls (3.9,-.67) and (2.7,-.67) .. (u);
+ \foreach \v in {T,a,b,c,d,s,u,O}{\fill (\v) circle (1.8pt);}
+ \node[left] at (T) {$T(q)$};
+ \node[right=3pt] at (O) {$(\phi_i\phi_i)(-q)$};
+ \node at (1.95,-1.05) {$C_8$};
+\end{scope}
+\end{tikzpicture}%
+}
+\caption{Two-point kernels entering the $\TJJ$ contact contributions in the critical $O(N)$ vector model.
+The upper row contains the current kernels $C_0,C_1,C_2$, which supply
+the second and third lines of eq.~\eqref{eq:on-tjj-momentum-source}.
+The middle and lower rows contain mixed kernels of the stress tensor
+and the bilinear $\phi_i\phi_i$, entering its last line through
+eq.~\eqref{eq:on-tjj-singlet-contact}.
+The added kernels $C_6,C_7,C_8$ connect the corresponding matter block
+in $C_3,C_4,C_5$ through one additional auxiliary-field propagator to a
+free bilinear bubble. In particular, $C_8$ contains three matter loops.
+The kernels $C_1,C_3,C_6$ include both self-energy placements; one is drawn.
+The mixed kernels obey $C_{i+3}=-C_i$ for $i=3,4,5$, so their nonlocal terms cancel;
+see eq.~\eqref{eq:on-tjj-mixed-contact-pairs}.}
+\label{fig:tjj-contacts}
+\end{figure}
+
+The second and third lines of eq.~\eqref{eq:on-tjj-momentum-source}
+attach the current kernels $C_0,C_1,C_2$ in the upper row of
+figure~\ref{fig:tjj-contacts} at momenta $p+q$ and $p$.
+Their Kronecker tensors are the two mixed metric--gauge vertices.
+The last line instead attaches the mixed stress-tensor--scalar kernels
+$C_3,\ldots,C_8$ in the middle and lower rows to the second gauge variation.
+%Equation~\eqref{eq:on-tjj-singlet-contact} supplies the singlet projection, so each attachment has the factor $-\tau^{ab}\delta^{\rho\sigma}/N$, with indices as in eq.~\eqref{eq:on-tjj-momentum-source}.
+%The diagrams $C_6,C_7,C_8$ connect the corresponding corrected matter block in $C_3,C_4,C_5$ to a free bilinear bubble through one auxiliary-field propagator.
+%They remain connected, although cutting that propagator separates the two external insertions.
+In $C_6,C_7,C_8$, the subdiagrams containing the
+stress-tensor insertion is the same as in $C_3,C_4,C_5$,
+respectively.
+Each such subdiagram connects to a free bilinear
+bubble through one auxiliary-field propagator.
+At the order displayed, the diagrams obey
+$C_6=-C_3$, $C_7=-C_4$, and $C_8=-C_5$.
+%The full mixed correlator in eq.~\eqref{eq:on-tjj-singlet-contact} therefore has no nonlocal contribution at this order, as shown explicitly in eq.~\eqref{eq:on-tjj-mixed-contact-cancellation}.
+%Local subgraph contacts are retained until these diagrams are assembled.
+
+The reference tensors $\HJ$, $\SJ$, and $\FJ$ are defined in
+appendix~\ref{app:tjj-basis}, eqs.~\eqref{eq:tjj-hard-structure}--\eqref{eq:tjj-structures}.
+The selected terms of the free reference correlators are
+\begin{equation}
+\begin{aligned}
+ \TJJ_{\mathrm s}^{\mathrm{hard},(0)}
+ &=\TJJ_{\mathrm f}^{\mathrm{hard},(0)}
+ =\frac{\tau^{ab}|p|}{32}\HJ,\\
+ \bigl(\TJJ_{\mathrm s}^{\mathrm{soft},(3)},
+       \TJJ_{\mathrm f}^{\mathrm{soft},(3)}\bigr)
+ &=\frac{\tau^{ab}|q|^3}{128|p|^2}\bigl(\SJ,\FJ\bigr).
+\end{aligned}
+\label{eq:tjj-free-region-coefficients}
+\end{equation}
+Thus $\HJ$ is shared by the two normalized references, while $\SJ$ and
+$\FJ$ distinguish their cubic nonanalytic soft terms.
+
+The leading hard-region contribution sums $D_0,\ldots,D_8$ in
+figure~\ref{fig:tjj}; $D_9,D_{10},D_{11}$ vanish at order $q^0$.
+Its mixed contacts attach the current kernels $C_0,C_1,C_2$ in
+figure~\ref{fig:tjj-contacts} to both metric--gauge vertices.
+These attachments use the symmetric identity tensor $I$ in
+eq.~\eqref{eq:symmetric-identity} and the traceless projection
+$\mathcal P_J$ in appendix~\ref{app:tjj-basis}.
+The kernels below are evaluated at $p$, since $p+q=p$ at this order.
+The last line before the equality is the mixed vertex from the
+stress-tensor counterterm.
+With the regulator removed after summation, the leading hard-region contribution is
+\begin{equation}
+\begin{aligned}
+ &\sum_{i=0}^{8}D_i^{(0)}+(Z_T^{\ON}-1)D_0^{(0)}
+ \\
+ &\quad-2\mathcal P_J\!\left[
+ \sum_{i=0}^{2}\left(I_{\rho\sigma,\mu\lambda}C_{i,\lambda\nu}
+ +I_{\rho\sigma,\nu\lambda}C_{i,\mu\lambda}\right)\right]
+ \\
+ &\quad-2(Z_T^{\ON}-1)\mathcal P_J\!\left[
+ I_{\rho\sigma,\mu\lambda}C_{0,\lambda\nu}
+ +I_{\rho\sigma,\nu\lambda}C_{0,\mu\lambda}\right]
+ \\
+ &=\frac{\tau^{ab}|p|}{32}\left(1-\frac{64}{9\pi^2N}\right)\HJ
+ +O(N^{-2}).
+\end{aligned}
+\label{eq:on-tjj-hard}
+\end{equation}
+The cubic nonanalytic soft-region contribution instead includes $D_9,D_{10},D_{11}$.
+Its current contacts are analytic near $q=0$.
+The mixed contacts $C_3,\ldots,C_8$ depend only on $q$;
+their terms proportional to $|q|$ cancel in pairs and do not contribute
+to the cubic coefficient.
+After the lower nonanalytic powers cancel, we obtain
+\begin{equation}
+\begin{aligned}
+ &\sum_{i=0}^{11}D_i^{\mathrm{soft},(3)}
+ +(Z_T^{\ON}-1)D_0^{\mathrm{soft},(3)}
+ \\
+ &=\frac{\tau^{ab}|q|^3}{128|p|^2}
+ \left[\left(1+\frac1N\left(\frac{16}{9\pi^2}-1\right)\right)\SJ
+ +\frac1N\left(1-\frac{80}{9\pi^2}\right)\FJ\right]
+ +O(N^{-2}).
+\end{aligned}
+\label{eq:on-tjj-soft}
+\end{equation}
+These equations give the $q^0$ hard-region coefficient and the cubic
+nonanalytic soft-region coefficient of the renormalized connected
+$\TJJ$ correlator, including the contact terms generated by source
+differentiation.
+%Their momentum remainders start at $O(|q|)$ and $O(|q|^4/|p|^3)$, respectively.
+%The large-$N$ remainders refer to the displayed momentum coefficients.
+%Matching gives eq.~\eqref{eq:on-j}. The hard term fixes the sum and tests the current normalization independently of the tensor shape.
+
+\subsection{The GNY model}\label{sec:tjj-gn}
+
+The action for the GNY model is given by
+\begin{equation}
+ S_{\GN}=\int\dd^3x\left[\frac12\bar\psi_i\gamma^\mu\partial_\mu\psi_i
+ +\frac12\sigma\bar\psi_i\psi_i+\frac{N}{2g}\sigma^2\right],
+\end{equation}
+where the $\sigma^2$ coefficient is tuned to criticality.
+At large $N$, the scaling dimension of $\sigma$ is $\Delta_\sigma=1+O(1/N)$.
+The Feynman rules are
+\begin{equation}
+\begin{array}{c@{\quad=\quad}l}
+\begin{tikzpicture}[baseline=-0.5ex,line width=0.8pt]
+  \draw (0,0) -- (2.2,0);
+  \node[left] at (0,0) {$\psi_i$};
+  \node[right] at (2.2,0) {$\bar\psi_j$};
+  \node[above] at (1.1,0) {$p$};
+\end{tikzpicture}
+& \displaystyle-\frac{\mathrm{i}\,\gamma^\mu p_\mu}{p^2}\,\delta_{ij}\,,
+\\[16pt]
+\begin{tikzpicture}[baseline=-0.5ex,line width=0.8pt]
+  \draw[dashed] (0,0) -- (2.2,0);
+  \node[left] at (0,0) {$\sigma$};
+  \node[right] at (2.2,0) {$\sigma$};
+  \node[above] at (1.1,0) {$p$};
+\end{tikzpicture}
+& \displaystyle\frac{16}{N|p|}\,,
+\\[20pt]
+\begin{tikzpicture}[baseline=-0.5ex,line width=0.8pt]
+  \draw[dashed] (0,0) -- (1.1,0);
+  \draw (2.2,0.65) -- (1.1,0) -- (2.2,-0.65);
+  \fill (1.1,0) circle (1.8pt);
+  \node[left] at (0,0) {$\sigma$};
+  \node[right] at (2.2,0.65) {$\bar\psi_i$};
+  \node[right] at (2.2,-0.65) {$\psi_j$};
+\end{tikzpicture}
+& -\delta_{ij}\,\mathbf1\,.
+\end{array}
+\label{eq:gn-rules}
+\end{equation}
+Solid lines denote fermion fields, and dashed lines denote the auxiliary field.
+We take $\{\gamma_\mu,\gamma_\nu\}=2\delta_{\mu\nu}\mathbf1$ and
+$\Tr\mathbf1=2$. A closed Majorana loop carries $-1/2$. The operators are
+\begin{align}
+ J_\mu^a&=\frac12\bar\psi_i\gamma_\mu(t^a)_{ij}\psi_j,\\
+ T_{\mu\nu}&=\frac18\bar\psi_i
+ \left(\gamma_\mu\overleftrightarrow\partial_\nu
+ +\gamma_\nu\overleftrightarrow\partial_\mu
+ -\frac23\delta_{\mu\nu}\gamma^\rho\overleftrightarrow\partial_\rho\right)\psi_i,
+\end{align}
+where $\bar\psi\overleftrightarrow\partial_\mu\psi
+=\bar\psi\partial_\mu\psi-(\partial_\mu\bar\psi)\psi$.
+
+Fourier transforming these operators gives
+\begin{equation}
+\begin{aligned}
+J_\mu^a(p)
+&=\frac12\int\frac{\dd^3k}{(2\pi)^3}
+\bar\psi_i(-k)\gamma_\mu(t^a)_{ij}\psi_j(k+p)\,,
+\\
+T_{\mu\nu}(p)
+&=\frac{\mathrm{i}}8\int\frac{\dd^3k}{(2\pi)^3}
+\bar\psi_i(-k)\Bigl[\gamma_\mu(2k+p)_\nu+\gamma_\nu(2k+p)_\mu
+\\
+&\qquad-\frac23\delta_{\mu\nu}\gamma^\rho(2k+p)_\rho\Bigr]\psi_i(k+p)\,.
+\end{aligned}
+\label{eq:fermion-fourier-insertions}
+\end{equation}
+The corresponding two-leg insertion rules are
+\begin{equation}
+\begin{array}{@{}c@{\enspace=\enspace}l@{}}
+\begin{tikzpicture}[baseline=-0.5ex,line width=0.8pt]
+  \tikzset{momentum/.style={
+    postaction={decorate},
+    decoration={markings,mark=at position 0.55 with {
+      \arrow{Stealth[length=2.4mm,width=1.7mm]}
+    }}
+  }}
+  \draw[momentum] (1.1,0.65) -- node[midway,above] {$k$} (0,0);
+  \draw[momentum] (0,0) -- node[midway,below=4pt] {$k+p$} (1.1,-0.65);
+  \fill (0,0) circle (2pt);
+  \node[left=5pt] at (0,0) {$J_\mu^a(p)$};
+  \node[right] at (1.1,0.65) {$\bar\psi_i$};
+  \node[right] at (1.1,-0.65) {$\psi_j$};
+\end{tikzpicture}
+&\gamma_\mu\,(t^a)_{ij}\,,
+\\[16pt]
+\begin{tikzpicture}[baseline=-0.5ex,line width=0.8pt]
+  \tikzset{momentum/.style={
+    postaction={decorate},
+    decoration={markings,mark=at position 0.55 with {
+      \arrow{Stealth[length=2.4mm,width=1.7mm]}
+    }}
+  }}
+  \draw[momentum] (1.1,0.65) -- node[midway,above] {$k$} (0,0);
+  \draw[momentum] (0,0) -- node[midway,below=4pt] {$k+p$} (1.1,-0.65);
+  \fill (0,0) circle (2pt);
+  \node[left=5pt] at (0,0) {$T_{\mu\nu}(p)$};
+  \node[right] at (1.1,0.65) {$\bar\psi_i$};
+  \node[right] at (1.1,-0.65) {$\psi_j$};
+\end{tikzpicture}
+&\begin{aligned}
+&\frac{\mathrm{i}}4\Bigl[\gamma_\mu(2k+p)_\nu+\gamma_\nu(2k+p)_\mu\\
+&\qquad-\frac23\delta_{\mu\nu}\gamma^\rho(2k+p)_\rho\Bigr]\delta_{ij}\,.
+\end{aligned}
+\end{array}
+\label{eq:fermion-diagrammatic-insertions}
+\end{equation}
+The arrows label momentum flow through the insertion.
+
+\begin{figure}[tbp]
+\centering
+\GNYThreePointFigure{J^a(p)}{J^b(-p-q)}{0}
+\caption{Separate-insertion diagrams for $\TJJ$ in the GNY model through order $1/N$.
+Solid lines with arrows denote fermion propagators; dashed lines denote the
+auxiliary-field propagator. Arrows specify the orientation used for fermion
+contractions. The labels match appendix~\ref{app:gny-tjj-results}, whose
+coefficients include the contraction and symmetry factors.
+The diagrams $D_9,D_{10},D_{11}$ vanish and are omitted.
+The displayed diagrams supply the separate-insertion term in
+eq.~\eqref{eq:gny-tjj-momentum-source}.}
+\label{fig:gny-tjj}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}c@{\hspace{.4cm}}c@{\hspace{.4cm}}c@{}}
+\GNYContactPanel{0}{J^a(p)}{J^b(-p)}{0}&
+\GNYContactPanel{1}{J^a(p)}{J^b(-p)}{0}&
+\GNYContactPanel{2}{J^a(p)}{J^b(-p)}{0}
+\end{tabular}%
+}
+\caption{Current two-point kernels entering the $\TJJ$ contact contributions in the GNY model.
+The kernel $C_1$ includes self-energy insertions on either fermion line;
+one placement is drawn. These kernels attach to the mixed metric--gauge
+vertex in eq.~\eqref{eq:fermion-mixed-contact}.
+The two attachments use momenta $p$ and $p+q$, respectively.
+These attachments supply the second and third lines of
+eq.~\eqref{eq:gny-tjj-momentum-source}.
+Their values are given in eq.~\eqref{eq:gny-contact-current-diagrams}.}
+\label{fig:gny-tjj-contacts}
+\end{figure}
+
+The separate-insertion term in eq.~\eqref{eq:gny-tjj-momentum-source}
+gives $D_0,\ldots,D_8$ in figure~\ref{fig:gny-tjj}.
+The other two lines attach the current kernels $C_0,C_1,C_2$ in
+figure~\ref{fig:gny-tjj-contacts} at momenta $p+q$ and $p$.
+Their factors of $1/2$ arise from the inverse vielbein variation in
+eq.~\eqref{eq:fermion-vielbein-variation}.
+The action is linear in the gauge source, so there is no contact between
+the two current insertions.
+
+The diagrams in appendix~\ref{app:gny-tjj-results} determine both tensor
+coefficients. Their hard sum includes the current kernels $C_0,C_1,C_2$
+in eq.~\eqref{eq:gny-contact-current-diagrams}.
+The mixed metric--gauge vertex gives half the corresponding attachment factor in the critical $O(N)$ vector model.
+Its counterterm gives the last line before the equality below, as in
+eq.~\eqref{eq:gny-tjj-mixed-counterterm}.
+With all kernels evaluated at $p$, the leading hard-region contribution is
+\begin{equation}
+\begin{aligned}
+ &\sum_{i=0}^{8}D_i^{(0)}+(Z_T^{\GN}-1)D_0^{(0)}
+ \\
+ &\quad-\mathcal P_J\!\left[
+ \sum_{i=0}^{2}\left(I_{\rho\sigma,\mu\lambda}C_{i,\lambda\nu}
+ +I_{\rho\sigma,\nu\lambda}C_{i,\mu\lambda}\right)\right]
+ \\
+ &\quad-(Z_T^{\GN}-1)\mathcal P_J\!\left[
+ I_{\rho\sigma,\mu\lambda}C_{0,\lambda\nu}
+ +I_{\rho\sigma,\nu\lambda}C_{0,\mu\lambda}\right]
+ \\
+ &=\frac{\tau^{ab}|p|}{32}\left(1-\frac{64}{9\pi^2N}\right)\HJ
+ +O(N^{-2}).
+\end{aligned}
+\label{eq:gn-tjj-hard}
+\end{equation}
+Here $D_9,D_{10},D_{11}$ vanish.
+The remaining diagrams give the cubic nonanalytic soft-region contribution
+\begin{equation}
+\begin{aligned}
+ &\sum_{i=0}^{8}D_i^{\mathrm{soft},(3)}
+ +(Z_T^{\GN}-1)D_0^{\mathrm{soft},(3)}
+ \\
+ &=\frac{\tau^{ab}|q|^3}{128|p|^2}
+ \left[\frac1N\left(1-\frac{56}{9\pi^2}\right)\SJ
+ +\left(1-\frac1N\left(1+\frac8{9\pi^2}\right)\right)\FJ\right]
+ +O(N^{-2}),
+\end{aligned}
+\label{eq:gn-tjj-soft}
+\end{equation}
+where the $1/\Delta$ pole and logarithms cancel.
+%The lower nonanalytic powers vanish; analytic polynomials are excluded as specified in appendix~\ref{app:diagrams}.
+The contact diagrams are analytic near $q=0$, so they do not enter the
+cubic nonanalytic coefficient.
+%The hard and soft momentum remainders start at $O(|q|)$ and $O(|q|^4/|p|^3)$, respectively.
+We thus obtain eq.~\eqref{eq:gn-j}, and eq.~\eqref{eq:shape-def} gives
+$\gamma_{\GN}$ in eq.~\eqref{eq:shape-gn}.
+
+\section{\texorpdfstring{$\langle TTT\rangle$}{TTT} in the \texorpdfstring{$O(N)$}{O(N)} vector and GNY models}\label{sec:ttt}
+
+We use the subgraph expansion of section~\ref{sec:subgraphs} with three
+metric insertions.
+Replacing the two current insertions with stress-tensor insertions only changes the tensor structures. The contributions from the hard and
+soft momentum regions are evaluated by the same procedure and
+matched to the corresponding conformal structures.
+
+\subsection{Conformal structures, collider bounds, and shear response}\label{sec:ttt-general}
+
+For a parity-invariant three-dimensional CFT,
+\begin{equation}
+ \TTT=\nsT\TTT_{\mathrm s}+\nfT\TTT_{\mathrm f},\qquad
+ \nsT+\nfT=\frac{C_T}{C_T^{\mathrm s}}.
+ \label{eq:ttt-decomposition}
+\end{equation}
+The references are one real conformally coupled scalar and one
+two-component Majorana fermion, whose $C_T$ values coincide in $d=3$.
+The shape $t_4$ takes values $+4$ and $-4$ in these two theories.
+For a state created by a spatial symmetric traceless polarization
+$\epsilon_{ij}T_{ij}$,
+\begin{equation}
+ \frac{\langle\mathcal E(\boldsymbol n)\rangle_{\epsilon\cdot T}}{E/(2\pi)}
+ =1+t_4\left(\frac{|\epsilon_{ij}n_in_j|^2}
+ {\epsilon_{ij}^*\epsilon_{ij}}-\frac14\right).
+\end{equation}
+Energy positivity gives
+\begin{equation}
+ -4\leq t_4\leq4,\qquad \nsT,\nfT\geq0.
+ \label{eq:t-bounds}
+\end{equation}
+The two stress polarizations have normalized flux eigenvalues
+$1\pm t_4/4$. The endpoints have a polarization with zero energy in the
+chosen detector direction, as realized by the free scalar and fermion
+theories. The positive opposite-structure weights generated at the first
+subleading order lift this zero and move both models inward at large
+$N$. The collider condition supplies a nontrivial sign check on the
+calculation, without determining the magnitude of the correction.
+It constrains the coefficient of the stress contribution to the shear
+OPE and hence its sum-rule weight.
+The analogous positivity problem with parity-odd stress structures is
+discussed in ref.~\cite{ChowdhuryParityCollider}.
+The bootstrap convention is $\gamma_{TTT}=-t_4/48$
+\cite{DommesEtAl}; this is distinct from the $\TJJ$ parameter $\gamma$.
+
+The shear response probes the stress OPE. At zero spatial momentum,
+\begin{equation}
+ \eta(\omega)=-\frac1\omega\operatorname{Im}G^R_{xy,xy}(\omega,0),
+ \qquad G^R_{xy,xy}(t,\boldsymbol x)
+ =-\ii\theta(t)\langle[T_{xy}(t,\boldsymbol x),T_{xy}(0)]\rangle.
+ \label{eq:kubo}
+\end{equation}
+For this $-\ii$ retarded convention, the positive-frequency spectral density is
+\begin{equation}
+ \rho_\eta(\omega)=-\operatorname{Im}G^R_{xy,xy}(\omega,0),\qquad
+ \omega>0.
+\end{equation}
+It gives $\eta(\omega)=\rho_\eta(\omega)/\omega$.
+For the thermal shear response, we adopt the pressure-contact convention of ref.~\cite{ChowdhuryDavidPrakash}, with $G^E_{xy,xy}(0,0)=P$.\footnote{Relative to the raw covariant-metric second derivative of $W$ in section~\ref{sec:background}, this prescription adds the real local pressure contact $2P$ to the Euclidean shear kernel. The spectral density and dissipative viscosity are unchanged.} The high-frequency expansion then reads \begin{equation}\begin{aligned} G^E_{xy,xy}(\Omega,0)&=\mathcal C_T|\Omega|^3+\sum_{\mathcal O}\widetilde b_{\mathcal O}\langle\mathcal O\rangle_{T_{\rm th}}|\Omega|^{3-\Delta_{\mathcal O}}+\mathcal B_\eta(t_4)P+\cdots,\\ \mathcal C_T&=\frac{\pi^2C_T}{48},\qquad \mathcal B_\eta(t_4)=\frac14-\frac{t_4}{16}. \end{aligned}\label{eq:shear-ope}\end{equation} Here $P$ is the pressure defined below eq.~\eqref{eq:conductivity}. The sum in eq.~\eqref{eq:shear-ope} contains scalar operators only; the pressure term arises from the stress tensor in the $TT$ OPE and is fixed by $\TTT$.\par The same three-point data determine the stress-tensor contribution to the shear spectral sum rule. In the pressure-contact convention specified above, its weight is $P-\mathcal B_\eta(t_4)P=(3/4+t_4/16)P$ \cite{ChowdhuryDavidPrakash}. Scalar operators with nonzero thermal expectation values and dimensions $\Delta_{\mathcal O}\leq3$ require the corresponding OPE contributions and ultraviolet subtractions. Thus our results determine the stress contribution to high-frequency shear response and integrated spectral weight; the full thermal response also requires thermal one-point functions and dynamical information \cite{ChowdhuryDavidPrakash,LucasSierensWitczak}.
+
+\subsection{The critical \texorpdfstring{$O(N)$}{O(N)} vector model}\label{sec:ttt-on}
+
+The separate-point term in eq.~\eqref{eq:on-ttt-momentum-source}
+gives $D_0,\ldots,D_{12}$ in figure~\ref{fig:ttt}.
+%This term includes the additional cyclic assignments of $D_7,D_8$.
+Each stress tensor is a flavor singlet, so the free triangle is of order
+$N$ and the first correction of order $N^0$.
+The contact terms are represented in figure~\ref{fig:ttt-contacts}.
+The regulated calculation also requires the local source correction in
+appendix~\ref{app:counterterms}.
+\begin{figure}[tbp]
+\centering\includegraphics[width=\textwidth]{ttt-diagrams.pdf}
+\caption{Separate-insertion diagrams for $\TTT$ in the critical $O(N)$ vector model through order $N^0$, organized with the soft stress tensor carrying $q$. The full result includes cyclic external
+assignments. These diagrams supply the separate-insertion term in
+eq.~\eqref{eq:on-ttt-momentum-source}.}\label{fig:ttt}
+\end{figure}
+
+The tensors $L_i$ and combinations $\HT,\ST,\FT$ are defined in
+appendix~\ref{app:ttt-basis}. The selected terms of the free reference
+correlators are
+\begin{equation}
+\begin{aligned}
+ \TTT_{\mathrm s}^{\mathrm{hard},(0)}
+ &=\TTT_{\mathrm f}^{\mathrm{hard},(0)}
+ =\frac{|p|^3}{512}\HT,\\
+ \bigl(\TTT_{\mathrm s}^{\mathrm{soft},(3)},
+       \TTT_{\mathrm f}^{\mathrm{soft},(3)}\bigr)
+ &=\frac{|q|^3}{2048}\bigl(\ST,\FT\bigr).
+\end{aligned}
+\label{eq:ttt-free-region-coefficients}
+\end{equation}
+The common hard tensor $\HT$ fixes the sum of structure weights, while
+$\ST$ and $\FT$ distinguish the scalar and fermion cubic soft terms.
+The interacting hard-region contribution requires all separate-point diagrams
+and all three metric-source pairs.
+For each pair, $C_0$ and $C_1,\ldots,C_8$ are the contacts in
+figure~\ref{fig:ttt-contacts}, with the normalization of
+appendix~\ref{app:on-ttt-contacts}.
+The sum $\sum_{\mathrm{pairs}}$ includes the pairs $(p,-p-q)$,
+$(q,-p-q)$, and $(q,p)$, with their stress-tensor indices permuted as well.
+These permutations act on the full kernels before the $q^0$ coefficient
+is extracted.
+The symbol $\delta\TTT_{\mathrm{source}}^{(0)}$ denotes that coefficient
+in the sum of the three corresponding versions of the source counterterm
+in eq.~\eqref{eq:scalar-source-correction}.
+The additional assignments of $D_7,D_8$ are written separately as
+$(D_7+D_8)_{\mathrm{cyc}}$
+%$D_9,D_{10},D_{11}$ include all external assignments.
+Adding these assignments, the contact terms, and the counterterms gives
+\begin{equation}
+\begin{aligned}
+ &\sum_{i=0}^{12}D_i^{(0)}
+ +(D_7+D_8)_{\mathrm{cyc}}^{(0)}
+ +3(Z_T^{\ON}-1)D_0^{(0)}
+ \\
+ &\quad-4\sum_{\mathrm{pairs}}\left[
+ C_0+\sum_{i=1}^{8}C_i+2(Z_T^{\ON}-1)C_0\right]^{(0)}
+ +\delta\TTT_{\mathrm{source}}^{(0)}
+ \\
+ &=\frac{N|p|^3}{512}\left(1-\frac{40}{9\pi^2N}\right)\HT+O(N^{-1}).
+\end{aligned}
+\label{eq:on-ttt-hard}
+\end{equation}
+The cubic nonanalytic soft sum uses only the contact pair $(p,-p-q)$.
+The other two pairs are analytic near $q=0$ and therefore do not enter
+this coefficient.
+Using eq.~\eqref{eq:scalar-source-correction} for the source counterterm gives
+\begin{equation}
+\begin{aligned}
+ &\sum_{i=0}^{12}D_i^{\mathrm{soft},(3)}
+ +(D_7+D_8)_{\mathrm{cyc}}^{\mathrm{soft},(3)}
+ +3(Z_T^{\ON}-1)D_0^{\mathrm{soft},(3)}
+ \\
+ &\quad-4\left[C_0+\sum_{i=1}^{8}C_i
+ +2(Z_T^{\ON}-1)C_0\right]^{\mathrm{soft},(3)}
+ +\delta\TTT_{\mathrm{source}}^{\mathrm{soft},(3)}
+ \\
+ &=\frac{|q|^3}{2048}\left[\left(N+\frac{686}{3}-\frac{20360}{9\pi^2}\right)\ST+\left(\frac{20320}{9\pi^2}-\frac{686}{3}\right)\FT\right]+O(N^{-1}),
+\end{aligned}
+\label{eq:on-ttt-soft}
+\end{equation}
+%The contact bracket includes the free diagram and the two-point renormalization factor; each source pair has the factor $-4$.
+%The regulator is removed only after all terms are combined.
+where the lower nonanalytic powers cancel.
+%The hard momentum remainder starts at $O(N|q||p|^2)$.
+Matching the cubic coefficients gives eq.~\eqref{eq:on-t}.
+%The fermion coefficient is $\nfT=0.09405017914+O(N^{-1})$.
+The individual contributions are listed in appendix~\ref{app:ttt-results}.
+%Its hard-region results include all external assignments and reproduce eq.~\eqref{eq:on-ttt-hard} after the regulator poles and logarithms cancel.
+%The finite sum agrees with the Ward identity fixed by $C_T$.
+%The additional cyclic contributions to the cubic soft coefficient are given as a combined sum.
+
+The diagrams in figure~\ref{fig:ttt-contacts} give the first contact
+term in eq.~\eqref{eq:on-ttt-momentum-source}, with the second metric
+variation given explicitly in eq.~\eqref{eq:on-explicit-metric-vertex}.
+The other two contact terms follow by permuting the momenta and
+stress-tensor indices together. 
+%Each of the three assignments has the factor $-4$.
+
+\begin{figure}[t]
+\centering
+\begingroup
+\tikzset{
+  ttt contact/.style={line width=0.75pt,scale=0.78,transform shape},
+  tc scalar/.style={postaction={decorate},
+    decoration={markings,mark=at position #1 with {
+      \arrow{Stealth[length=2mm,width=2mm]}
+    }}},
+  tc scalar/.default=0.55,
+  tc sigma/.style={dashed,line width=0.75pt},
+  tc source/.style={rectangle,fill=black,inner sep=2pt}
+}
+\newcommand{\TTContactLabels}{%
+  \fill (L) circle (1.8pt);
+  \node[left=3pt] at (L) {$T(q)$};
+  \node[tc source] at (R) {};
+  \node[right=4pt] at (R) {$\mathcal V_{\ON}$};
+}
+\newcommand{\TTContactBubble}[1][0.55]{%
+  \coordinate (L) at (0,0);
+  \coordinate (R) at (2.4,0);
+  \draw[tc scalar=#1] (L) arc[start angle=180,end angle=0,x radius=1.2,y radius=0.85];
+  \draw[tc scalar=#1] (R) arc[start angle=0,end angle=-180,x radius=1.2,y radius=0.85];
+  \TTContactLabels
+}
+\newcommand{\TTContactBridge}{%
+  \coordinate (L) at (0,0);
+  \coordinate (a) at (1.2,0);
+  \coordinate (b) at (1.8,0);
+  \coordinate (R) at (3,0);
+  \draw[tc sigma] (a) -- (b);
+  \draw[tc scalar] (b) arc[start angle=180,end angle=0,x radius=0.6,y radius=0.55];
+  \draw[tc scalar] (R) arc[start angle=0,end angle=-180,x radius=0.6,y radius=0.55];
+  \foreach \w in {a,b} {\fill (\w) circle (1.6pt);}
+  \TTContactLabels
+}
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[ttt contact]
+% Leading two-scalar contact.
+\begin{scope}[shift={(0,0)}]
+  \TTContactBubble
+  \node at (1.2,-1.4) {$C_0$};
+\end{scope}
+% Self-energy insertion; the lower-edge placement is also included.
+\begin{scope}[shift={(6.2,0)}]
+  \TTContactBubble
+  \coordinate (u) at (0.6,{0.85*sqrt(3)/2});
+  \coordinate (v) at (1.8,{0.85*sqrt(3)/2});
+  \draw[tc sigma] (u) to[bend right=65] (v);
+  \foreach \w in {u,v} {\fill (\w) circle (1.6pt);}
+  \node at (1.2,-1.4) {$C_1$};
+\end{scope}
+% Exchange between the scalar lines.
+\begin{scope}[shift={(12.4,0)}]
+  \TTContactBubble[0.75]
+  \coordinate (u) at (1.2,0.85);
+  \coordinate (v) at (1.2,-0.85);
+  \draw[tc sigma] (u) -- (v);
+  \foreach \w in {u,v} {\fill (\w) circle (1.6pt);}
+  \node at (1.2,-1.4) {$C_2$};
+\end{scope}
+% Two scalar triangles joined by two sigma propagators.
+\begin{scope}[shift={(0,-3.5)}]
+  \coordinate (L) at (0,0);
+  \coordinate (R) at (3,0);
+  \coordinate (u) at (0.8,0.7);
+  \coordinate (v) at (0.8,-0.7);
+  \coordinate (s) at (2.2,0.7);
+  \coordinate (t) at (2.2,-0.7);
+  \draw[tc scalar] (L) -- (u);
+  \draw[tc scalar] (u) -- (v);
+  \draw[tc scalar] (v) -- (L);
+  \draw[tc scalar] (R) -- (t);
+  \draw[tc scalar] (t) -- (s);
+  \draw[tc scalar] (s) -- (R);
+  \draw[tc sigma] (u) -- (s);
+  \draw[tc sigma] (v) -- (t);
+  \foreach \w in {u,v,s,t} {\fill (\w) circle (1.6pt);}
+  \TTContactLabels
+  \node at (1.5,-1.4) {$C_3$};
+\end{scope}
+% Single bridge with a self-energy-corrected stress endpoint.
+\begin{scope}[shift={(6.2,-3.5)}]
+  \TTContactBridge
+  \draw[tc scalar] (L) arc[start angle=180,end angle=0,x radius=0.6,y radius=0.55];
+  \draw[tc scalar] (a) arc[start angle=0,end angle=-180,x radius=0.6,y radius=0.55];
+  \coordinate (u) at (0.3,{0.55*sqrt(3)/2});
+  \coordinate (v) at (0.9,{0.55*sqrt(3)/2});
+  \draw[tc sigma] (u) to[bend right=65] (v);
+  \foreach \w in {u,v} {\fill (\w) circle (1.6pt);}
+  \node at (1.5,-1.4) {$C_4$};
+\end{scope}
+% Single bridge with an exchange-corrected stress endpoint.
+\begin{scope}[shift={(12.4,-3.5)}]
+  \TTContactBridge
+  \draw[tc scalar=0.75] (L) arc[start angle=180,end angle=0,x radius=0.6,y radius=0.55];
+  \draw[tc scalar=0.75] (a) arc[start angle=0,end angle=-180,x radius=0.6,y radius=0.55];
+  \coordinate (u) at (0.6,0.55);
+  \coordinate (v) at (0.6,-0.55);
+  \draw[tc sigma] (u) -- (v);
+  \foreach \w in {u,v} {\fill (\w) circle (1.6pt);}
+  \node at (1.5,-1.4) {$C_5$};
+\end{scope}
+% Single bridge with the two-triangle stress endpoint.
+\begin{scope}[shift={(0,-7)}]
+  \coordinate (L) at (-0.3,0);
+  \coordinate (u) at (0.3,0.65);
+  \coordinate (v) at (0.3,-0.65);
+  \coordinate (s) at (1.1,0.65);
+  \coordinate (t) at (1.1,-0.65);
+  \coordinate (a) at (1.7,0);
+  \coordinate (b) at (2.2,0);
+  \coordinate (R) at (3.4,0);
+  \draw[tc scalar] (L) -- (u);
+  \draw[tc scalar] (u) -- (v);
+  \draw[tc scalar] (v) -- (L);
+  \draw[tc scalar] (a) -- (t);
+  \draw[tc scalar] (t) -- (s);
+  \draw[tc scalar] (s) -- (a);
+  \draw[tc sigma] (u) -- (s);
+  \draw[tc sigma] (v) -- (t);
+  \draw[tc sigma] (a) -- (b);
+  \draw[tc scalar] (b) arc[start angle=180,end angle=0,x radius=0.6,y radius=0.55];
+  \draw[tc scalar] (R) arc[start angle=0,end angle=-180,x radius=0.6,y radius=0.55];
+  \foreach \w in {u,v,s,t,a,b} {\fill (\w) circle (1.6pt);}
+  \TTContactLabels
+  \node at (1.5,-1.4) {$C_6$};
+\end{scope}
+% The sigma-phi-phi source vertex on a single scalar loop.
+\begin{scope}[shift={(6.2,-7)}]
+  \TTContactBubble[0.75]
+  \coordinate (u) at (1.2,0.85);
+  \draw[tc sigma] (u) to[bend right=45] (R);
+  \fill (u) circle (1.6pt);
+  \node at (1.2,-1.4) {$C_7$};
+\end{scope}
+% The sigma-phi-phi source vertex with a second scalar loop.
+\begin{scope}[shift={(12.4,-7)}]
+  \coordinate (L) at (0,0);
+  \coordinate (u) at (0.8,0.65);
+  \coordinate (v) at (0.8,-0.65);
+  \coordinate (R) at (2.5,0.65);
+  \coordinate (t) at (2.5,-0.65);
+  \draw[tc scalar] (L) -- (u);
+  \draw[tc scalar] (u) -- (v);
+  \draw[tc scalar] (v) -- (L);
+  \draw[tc sigma] (u) -- (R);
+  \draw[tc sigma] (v) -- (t);
+  \draw[tc scalar] (R) arc[start angle=90,end angle=-90,x radius=0.5,y radius=0.65];
+  \draw[tc scalar] (t) arc[start angle=-90,end angle=-270,x radius=0.5,y radius=0.65];
+  \foreach \w in {u,v,t} {\fill (\w) circle (1.6pt);}
+  \fill (L) circle (1.8pt);
+  \node[left=3pt] at (L) {$T(q)$};
+  \node[tc source] at (R) {};
+  \node[right=8pt,yshift=2pt] at (R) {$\mathcal V_{\ON}$};
+  \node at (1.5,-1.4) {$C_8$};
+\end{scope}
+\end{tikzpicture}%
+}
+\endgroup
+\caption{Metric-contact diagrams contributing to $\TTT$ in the critical $O(N)$ vector model. The vertex $\mathcal V_{\ON}$ is the
+second metric derivative of the action; each source pair has a factor
+$-4$. The leading contribution is of order $N$ and the interacting
+correction is of order $N^0$.
+The displayed assignment supplies the first contact line of
+eq.~\eqref{eq:on-ttt-momentum-source}; the other two lines follow by
+permuting the source momenta and indices.}\label{fig:ttt-contacts}
+\end{figure}
+
+\subsection{The GNY model}\label{sec:ttt-gn}
+
+\begin{figure}[tbp]
+\centering
+\GNYThreePointFigure{T(p)}{T(-p-q)}{1}
+\caption{Separate-point diagrams for $\TTT$ in the GNY model through order $N^0$.
+Solid lines with arrows denote fermion propagators; dashed lines denote the
+auxiliary-field propagator. The labels match appendix~\ref{app:gny-ttt-results}.
+The full sum includes the two additional cyclic assignments of $D_7,D_8$.
+The diagram $D_{12}$ has three fermion triangles connected by three
+auxiliary-field propagators.
+These diagrams supply the separate-insertion term in
+eq.~\eqref{eq:gny-ttt-momentum-source}.}
+\label{fig:gny-ttt}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering
+\resizebox{.65\textwidth}{!}{%
+\begin{tabular}{@{}c@{\hspace{1cm}}c@{}}
+\GNYContactPanel{0}{T(q)}{\mathcal V_{\GN}}{1}&
+\GNYContactPanel{1}{T(q)}{\mathcal V_{\GN}}{1}\\[3pt]
+\GNYContactPanel{2}{T(q)}{\mathcal V_{\GN}}{1}&
+\GNYContactPanel{3}{T(q)}{\mathcal V_{\GN}}{1}
+\end{tabular}%
+}
+\caption{Metric-contact diagrams for $\TTT$ in the GNY model through order $N^0$.
+%The square denotes the contributing fermion bilinear part of $\mathcal V_{\GN}$, with source momenta $p$ and $-p-q$.
+%Unlike figure~\ref{fig:ttt-contacts}, only nonzero topologies are shown: the $C_4$--$C_6$ counterparts vanish by parity, while the $C_7,C_8$ counterparts are $O(\Delta)$. See appendix~\ref{app:gny-full-contacts} for the full vertex and omitted contributions.
+%The kernel $C_1$ includes both self-energy placements; one is drawn.
+Other source pairs follow by cyclic permutation, with a factor $-4$
+per pair; counterterms are added separately.}
+\label{fig:gny-ttt-contacts}
+\end{figure}
+
+The fermion theory uses the propagators and insertions of
+section~\ref{sec:tjj-gn}.
+The separate-point term in eq.~\eqref{eq:gny-ttt-momentum-source}
+gives $D_0,\ldots,D_8,D_{12}$ in figure~\ref{fig:gny-ttt}.
+Their values are listed in appendix~\ref{app:gny-ttt-results}.
+They include the additional cyclic assignments of $D_7,D_8$.
+The metric contact contributions are given by the kernels $C_0,C_1,C_2,C_3$
+shown in figure~\ref{fig:gny-ttt-contacts} and evaluated in
+appendix~\ref{app:gny-full-contacts}.
+%We suppress their model superscripts in the sums below.
+When the second metric-variation vertex carries momenta $(p,-p-q)$, these kernels give
+the first contact term in eq.~\eqref{eq:gny-ttt-momentum-source}.
+The other two contact terms follow by permuting the momenta and
+stress-tensor indices together.
+%Each of the three contributions carries a factor of $-4$.
+
+%The square represents the full second metric variation, whose momentum-space expression is given in eq.~\eqref{eq:gny-explicit-metric-vertex}.
+%Appendix~\ref{app:gny-full-contacts} shows how this variation reduces to the fermion bilinear vertex that contributes to the correlator.
+
+%The kernel $C_1$ includes self-energy insertions on either fermion line, $C_2$ contains an auxiliary-field exchange, and $C_3$ consists of two fermion triangles joined by two auxiliary-field propagators.
+%Together with $C_0$, these kernels have the same four diagram topologies as those in figure~\ref{fig:ttt-contacts}, but their vertices and values differ between the two models.
+
+The hard-region contribution includes all three metric-source pairs, with the same
+permutation and expansion convention as in section~\ref{sec:ttt-on}.
+Its source counterterm is obtained in eq.~\eqref{eq:fermion-source-correction}.
+The full hard sum is
+\begin{equation}
+\begin{aligned}
+ &\sum_{i=0}^{8}D_i^{(0)}+D_{12}^{(0)}
+ +(D_7+D_8)_{\mathrm{cyc}}^{(0)}
+ +3(Z_T^{\GN}-1)D_0^{(0)}
+ \\
+ &\quad-4\sum_{\mathrm{pairs}}\left[
+ C_0+C_1+C_2+C_3+2(Z_T^{\GN}-1)C_0\right]^{(0)}
+ +\delta\TTT_{\mathrm{source}}^{(0)}
+ \\
+ &=\frac{N|p|^3}{512}\left(1+\frac8{9\pi^2N}\right)\HT+O(N^{-1}).
+\end{aligned}
+\label{eq:gn-ttt-hard}
+\end{equation}
+The cubic nonanalytic soft coefficient is
+\begin{equation}
+\begin{aligned}
+ &\sum_{i=0}^{8}D_i^{\mathrm{soft},(3)}+D_{12}^{\mathrm{soft},(3)}
+ +(D_7+D_8)_{\mathrm{cyc}}^{\mathrm{soft},(3)}
+ +3(Z_T^{\GN}-1)D_0^{\mathrm{soft},(3)}
+ \\
+ &\quad-4\left[C_0+C_1+C_2+C_3
+ +2(Z_T^{\GN}-1)C_0\right]^{\mathrm{soft},(3)}
+ +\delta\TTT_{\mathrm{source}}^{\mathrm{soft},(3)}
+ \\
+ &=\frac{|q|^3}{2048}\left[\left(\frac{20344}{9\pi^2}-\frac{686}{3}\right)\ST+\left(N+\frac{686}{3}-\frac{20336}{9\pi^2}\right)\FT\right]+O(N^{-1}).
+\end{aligned}
+\label{eq:gn-ttt-soft}
+\end{equation}
+All regulator poles and logarithms cancel.
+The lower nonanalytic powers also vanish.
+%The hard and soft momentum remainders start at $O(N|q||p|^2)$ and $O(N|q|^4/|p|)$, respectively.
+%The coefficient of the free-scalar $\TTT$ structure is $\nsT=0.3642400022+O(N^{-1})$. The sum is $N+8/(9\pi^2)$ at this order.
+The resulting $t_4$ is given in eq.~\eqref{eq:shape-gn}.
+
+\section{Squashed-sphere computation of the three-point data}\label{sec:sphere}
+\input{squashed-sphere}
+
+\section{Discussion}\label{sec:discussion}
+
+We have determined the first subleading large $N$ contributions to the
+two parity-even structures of $\TJJ$ and $\TTT$ in the critical $O(N)$
+vector and GNY models. The subgraph expansion isolates the momentum
+coefficients needed for conformal matching, including the source
+contacts. The resulting sums reproduce $C_J$ and $C_T$, and the shape
+corrections move $\gamma$ and $t_4$ inward from their free-field collider
+endpoints. The squashed-sphere method provides an efficient independent determination of both the normalizations and shapes, in agreement with the diagrammatic results. The small-$N$ extrapolations give
+encouraging agreement with the Ising and $O(2)$ bootstrap data. These
+results supply three-point information relevant to quantum critical
+conductivity and shear response beyond the central charges alone.
+
+A natural next step is to compute the corresponding $1/N$ corrections
+in conformal gauge theories, in particular the QED$_3$, QED$_3$-GNY, and scalar QED$_3$. The two-point analyses in
+refs.~\cite{HuhStrackSachdevCurrents,HuhStrackCentralCharges,GiombiTarnopolskyKlebanov,GuoLi} provide a starting point.
+These gauge theories are important candidate descriptions of deconfined
+quantum critical points and Dirac spin liquids
+\cite{WangDQCP,HermeleSpinLiquid}. Their global flavor and topological
+currents give several distinct $\TJJ$ observables. Together with $\TTT$
+and thermal one-point functions, these would determine stress-mediated
+high-frequency charge or spin response and shear response in strongly
+coupled condensed matter systems. Matching the stress tensor and the
+appropriate currents across dual descriptions would also test
+three-dimensional dualities at the level of three-point data
+\cite{SeibergDualityWeb,WangDQCP}.
+
+Recent developments have made the role of gauge fluctuations in thermal transport particularly concrete. Guo \textit{et al.} \cite{GuoThermalHall} computed the leading matter and next-to-leading gauge contributions to the thermal Hall response, including a Dirac Chern--Simons description of a transition involving semion topological order. Maity \textit{et al.} \cite{MaityThermalHall} extended this analysis to the finite-temperature thermal Hall response of an abelian chiral spin liquid. These calculations concern finite-temperature energy-current response, rather than a complete determination of the vacuum $\TTT$ structures. The two types of data are complementary: vacuum OPE coefficients constrain short-distance thermal response, whereas the full transport coefficients also require thermal dynamics and, for thermal Hall transport, magnetization contributions.\par The approach can also be extended to gauge theories with Chern--Simons
+couplings. The planar correlators of these theories already give
+nontrivial tests of three-dimensional bosonization
+\cite{AharonyBosonization}. Subleading corrections would probe the
+duality beyond the planar limit. In that setting one must include the
+parity-odd structures and their mixing in the energy-flux matrix:
+the allowed parity-even and parity-odd coefficients satisfy joint
+collider constraints \cite{ChowdhuryParityCollider}. Keeping the
+background gauge and gravitational contact terms under control is
+also necessary when comparing duality maps \cite{ClossetContactTerms}.
+
+The bootstrap comparison suggests that useful three-point estimates
+can survive extrapolation to small $N$. For the $O(2)$ vector model, the
+predicted pair of collider parameters lies within the joint allowed region
+obtained with the weaker spectral assumptions of ref.~\cite{DommesEtAl}.
+Under the stronger assumptions used in table~\ref{tab:bootstrap},
+$\gamma$ remains within its quoted interval, whereas $t_4$ lies slightly
+below its lower bound; both predictions differ from the interval midpoints
+by only a few percent. The Ising comparison is less precise.
+This motivates analogous comparisons for candidate DQCP theories and
+QED$_3$ with $N_f=4$ two-component Dirac fermions. Gauge-theory
+bootstrap studies have made progress in identifying compatible regions
+of conformal data \cite{LiDQCPBootstrap,LiPolandGauge,AlbayrakQEDBootstrap}, and the
+$SO(5)$ bootstrap has provided evidence for a deconfined tricritical
+scenario \cite{ChesterSuDQCP}, with further evidence for multicriticality
+from the bootstrap cone analysis of ref.~\cite{LiShenDQCP}. Large $N$ predictions for the current
+and stress-tensor OPE coefficients could provide valuable input and
+consistency tests for bootstrap systems with spinning external
+operators. The truncation errors should remain explicit when using
+such predictions as assumptions: small-$N$ agreement for the present
+models is encouraging evidence, rather than a general error estimate.
+
+Finally, the relative economy of the squashed-sphere calculation has a
+simple structural explanation. Once conformal symmetry restricts each
+correlator to two parity-even coefficients, one needs only a
+normalization and one independent projection of the tensor structure.
+The sphere derivatives furnish precisely these projections, following
+the background-field framework of Parmentier and Bobev
+\cite{ParmentierBobev}.
+%Homogeneity permits a harmonic decomposition, and the singlet fluctuation determinant packages many separate Wick contractions and their source contacts into one spectral object.
+The shorter computation reorganizes the perturbation theory and could provide an efficient route to $\TJJ$ and $\TTT$ in other large $N$
+CFTs whenever the corresponding source-dependent fluctuation kernels
+can be constructed. For gauge theories the determinant must include
+coupled fluctuations, gauge fixing, ghosts, and zero modes, while the
+chosen background profiles must still distinguish the independent
+conformal structures. The diagrammatic method remains useful for
+arbitrary tensor projections and for relating the sphere integrals to
+momentum-space correlators.
+
+\acknowledgments   
+This research was supported by the Startup Funding
+4007022314 of the Southeast University, the Southeast University Global Engagement of
+Excellence Fund No. 3360682401E, and the National Natural Science Foundation of China
+funding No. 12375061.
+We acknowledge the assistance of ChatGPT Codex in the computations and the preparation of the manuscript draft.
+
+\appendix
+\input{appendices}
+\bibliographystyle{JHEP} \bibliography{references}
+\end{document}

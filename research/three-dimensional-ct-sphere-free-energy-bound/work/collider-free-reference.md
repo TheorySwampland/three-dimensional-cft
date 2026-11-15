@@ -1,6 +1,6 @@
 # Collider-weighted free reference
 
-Status: targeted exploration, 2026-11-01. The proposed stronger comparison survives the leading Gross–Neveu test. The critical scalar vector test initially required a stress three-point coefficient not located in the primary literature; the subsequent [inclusive-cut calculation](collider-vector-cut.md) evaluates that coefficient and proves a positive leading stronger gap. No admissible violation or universal proof is obtained. The new derivations below await independent review.
+Status: targeted exploration, updated 2026-11-15. The proposed stronger comparison survives the leading Gross–Neveu test. The critical scalar vector test initially required a stress three-point coefficient not located in the primary literature; the subsequent [inclusive-cut calculation](collider-vector-cut.md) evaluates that coefficient and proves a positive leading stronger gap. A newly posted primary calculation agrees with that coefficient and sharpens the Gross–Neveu result, as recorded in [the source continuation](collider-source-continuation.md). No admissible violation or universal proof is obtained. The new derivations below await independent review.
 
 ## Comparison
 
@@ -82,6 +82,8 @@ F_{\rm GN}-F_{\rm ref}
 
 Thus the leading nontrivial large-rank result is positive regardless of the unknown scalar share in \(TTT\). It supports the stronger comparison in this asymptotic regime. No finite-rank remainder enclosure or explicit rank threshold is claimed.
 
+The scalar share is now available from [Guo–Li, arXiv:2611.07394v1](https://arxiv.org/abs/2611.07394v1): \(n_s=20344/(9\pi^2)-686/3+O(N^{-1})\). In the same normalization this improves the stronger gap to \(0.0219999437356792\ldots+O(N^{-1})\); the [continuation](collider-source-continuation.md) gives the substitution and a complementary-endpoint identity.
+
 ## Critical scalar test
 
 For critical \(O(N)\), the known constant-order gap is
@@ -114,7 +116,7 @@ Consequently its constant term is nonnegative exactly when
 
 Equivalently, if \(t_4=4-a/N+O(N^{-2})\), the threshold is \(a\leq2.3662515475892466\ldots\), because \(a=8b\). A controlled calculation of this single local coefficient would therefore provide a decisive leading-order test of the stronger comparison without requiring a new sphere calculation.
 
-No primary calculation of \(b\) was located in the targeted search. The leading slightly-broken higher-spin result fixes the free scalar endpoint but does not determine this subleading tensor-structure split. The 2025-updated [Henriksson data review, Section 2.5.2](https://arxiv.org/html/2201.09520) explicitly records the absence of perturbative results for these \(TTT\) parameters; it is used here only to identify the unresolved calculation, not as new evidence for the proposed inequality.
+No primary calculation of \(b\) was located at the original checkpoint. The leading slightly-broken higher-spin result fixes the free scalar endpoint but does not determine this subleading tensor-structure split. The 2025-updated [Henriksson data review, Section 2.5.2](https://arxiv.org/html/2201.09520) recorded that historical gap. The newer Guo–Li source, submitted 2026-11-05 and read on resumption, gives exactly the coefficient below; the earlier absence-of-literature statement is no longer current.
 
 The subsequent fixed-order inclusive calculation gives
 
