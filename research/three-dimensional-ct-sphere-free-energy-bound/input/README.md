@@ -2,7 +2,7 @@
 
 | 输入 | 来源 | 权威性 |
 | --- | --- | --- |
-| [Physics Atlas #107](107-three-dimensional-ct-sphere-free-energy-bound.md) | [theoretical-physics--problem-atlas--chimingchang](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/problems/107-three-dimensional-ct-sphere-free-energy-bound.md)，提交 `c239c9d` | 本次研究目标的依据 |
+| [Physics Atlas #107](107-three-dimensional-ct-sphere-free-energy-bound.md) | [theoretical-physics--problem-atlas--chimingchang](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/problems/107-three-dimensional-ct-sphere-free-energy-bound.md)，提交 `c239c9d` | 本次研究目标的依据 |
 | [*Conformal bounds in three dimensions from entanglement entropy*](arxiv-2307.05164v2/source/ConformalBoundsThreeDimensions-h.tex) | [arXiv:2307.05164v2](https://arxiv.org/abs/2307.05164v2) | 参考；题面所引文献 |
 | [*Sphere Partition Functions and the Zamolodchikov Metric*](arxiv-1405.7271v2/source/) | [arXiv:1405.7271v2](https://arxiv.org/abs/1405.7271v2) | 参考；题面所引文献 |
 | [*Entanglement entropy and conformal bounds for $d=5$ CFTs*](arxiv-2604.01436v1/source/main.tex) | [arXiv:2604.01436v1](https://arxiv.org/abs/2604.01436v1) | 参考；题面所引文献 |
