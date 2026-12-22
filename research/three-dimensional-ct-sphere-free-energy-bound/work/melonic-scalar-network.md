@@ -4,7 +4,7 @@ Status, 2026-11-15: a new scalar comparison proves a positive leading sphere-to-
 
 ## Local candidate and normalization
 
-[Chang–Colin-Ellerin–Peng–Rangamani, arXiv:2112.09157v2](https://arxiv.org/html/2112.09157v2), gives a scalar disordered-vector model with $N$ real fields and $M$ quadratic channels. Its [author source](../input/arxiv-2112.09157v2/source/3dvector-arxiv-v2.tex) is retained in the unit. For a fixed real coupling sample define
+[Chang–Colin-Ellerin–Peng–Rangamani, arXiv:2112.09157v2](https://arxiv.org/html/2112.09157v2), gives a scalar disordered-vector model with $N$ real fields and $M$ quadratic channels. Its [author source](../input/arxiv-2112.09157v2/README.md) is retained in the unit. For a fixed real coupling sample define
 
 \[
 Q_a(\phi)=g_{aij}\phi_i\phi_j,

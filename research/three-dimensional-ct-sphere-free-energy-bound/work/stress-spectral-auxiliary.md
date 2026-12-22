@@ -357,7 +357,7 @@ The remaining issue is specific. In this calculation \(s\) both changes the scal
 \operatorname{Tr}(\ell A)=2\partial_s\mathcal F_1(0,g),
 \]
 
-one must either introduce a distinct common ultraviolet regulator and verify that differentiating the spectral family reproduces (20), or derive the finite trace-residue term that relates the two orders of continuation. Matching the flat renormalized kernel and the leading stress response, although both achieved here, does not alone prove this derivative-level identity. The [new sphere calculation](../input/arxiv-2611.07394v1/source/squashed-sphere.tex) likewise retains finite spectral residues rather than differentiating already-continued summands.
+one must either introduce a distinct common ultraviolet regulator and verify that differentiating the spectral family reproduces (20), or derive the finite trace-residue term that relates the two orders of continuation. Matching the flat renormalized kernel and the leading stress response, although both achieved here, does not alone prove this derivative-level identity. The [new sphere calculation](../input/arxiv-2611.07394v1/README.md) likewise retains finite spectral residues rather than differentiating already-continued summands.
 
 There is a useful exact rearrangement for this next calculation. Before taking a regulator limit, differentiation of (1) cancels the difficult \(\dot H_s'\) vertex:
 

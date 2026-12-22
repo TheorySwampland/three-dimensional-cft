@@ -49,7 +49,7 @@ F'(1)=0,\qquad F''(1)=-\frac{\pi^4}{3}C_T.
 \tag{4}
 \]
 
-This follows from the supplied [squashed-sphere source](../input/arxiv-2606.30716v1/source/CFTonM3.tex), section 2.1, converting its Hopf parameter by \(q=(1+\alpha)^{-1}\). The vanishing first derivative makes the Hessian invariant under this parameter conversion.
+This follows from the supplied [squashed-sphere source](../input/arxiv-2606.30716v1/README.md), section 2.1, converting its Hopf parameter by \(q=(1+\alpha)^{-1}\). The vanishing first derivative makes the Hessian invariant under this parameter conversion.
 
 Define
 

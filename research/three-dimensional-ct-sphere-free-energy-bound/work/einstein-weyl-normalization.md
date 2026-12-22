@@ -4,7 +4,7 @@ Status: exploration, 2026-11-15. A Weyl-squared interaction provides a concrete 
 
 ## Fixed sphere value
 
-An exactly marginal deformation is an attractive counterexample mechanism because the real sphere free energy is constant along a smooth conformal manifold with the fixed full normalization. The sphere one-point function of the marginal primary vanishes, so its integrated first variation vanishes at every point. This statement, including the absence of a finite real counterterm in odd dimensions, is established in the supplied [Gerchkovitz–Gomis–Komargodski source](../input/arxiv-1405.7271v2/source/main.tex), section 1. It does not force the separated-point stress two-point coefficient to be constant without additional input.
+An exactly marginal deformation is an attractive counterexample mechanism because the real sphere free energy is constant along a smooth conformal manifold with the fixed full normalization. The sphere one-point function of the marginal primary vanishes, so its integrated first variation vanishes at every point. This statement, including the absence of a finite real counterterm in odd dimensions, is established in the supplied [Gerchkovitz–Gomis–Komargodski source](../input/arxiv-1405.7271v2/README.md), section 1. It does not force the separated-point stress two-point coefficient to be constant without additional input.
 
 The bulk family below tests the simpler idea of varying a local graviton coefficient at fixed round action. A parameter in a gravitational action is not, by itself, a constructed exactly marginal operator of a boundary CFT.
 

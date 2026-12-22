@@ -4,7 +4,7 @@ Status, 2026-11-15: the flavor-disordered cubic Gross–Neveu–Yukawa saddle su
 
 ## Result and physical scope
 
-The model of [Prakash, arXiv:2207.13983v2](https://arxiv.org/html/2207.13983v2), has $M$ real scalars $\sigma^a$ and $N$ two-component Dirac fermions $\psi_i$, coupled by spacetime-independent quenched random Yukawa coefficients. Its [version-locked author source](../input/arxiv-2207.13983v2/source/main.tex) is retained in the unit. The interaction is
+The model of [Prakash, arXiv:2207.13983v2](https://arxiv.org/html/2207.13983v2), has $M$ real scalars $\sigma^a$ and $N$ two-component Dirac fermions $\psi_i$, coupled by spacetime-independent quenched random Yukawa coefficients. Its [version-locked author source](../input/arxiv-2207.13983v2/README.md) is retained in the unit. The interaction is
 
 \[
 S_{\rm int}=\int d^3x\,g_{ai}{}^j\sigma^a\bar\psi^i\psi_j,
@@ -66,7 +66,7 @@ Here $\sin(2\pi u)\leq2\pi u$, $\sin(4\pi u)\leq1$, and the last three positive 
 
 ## Sphere functional
 
-Let $B(\Delta)$ and $D(\Delta)$ be the generalized-free sphere functions for one real scalar and one Dirac fermion. The conformal determinant formula of [Fraser-Taliente–Wheater, arXiv:2412.10499v1](https://arxiv.org/html/2412.10499v1), equations (20) and (59), specializes to the following derivatives in three dimensions. Its [author source](../input/arxiv-2412.10499v1/source/00-MelonicFExtremisation.tex) is also retained.
+Let $B(\Delta)$ and $D(\Delta)$ be the generalized-free sphere functions for one real scalar and one Dirac fermion. The conformal determinant formula of [Fraser-Taliente–Wheater, arXiv:2412.10499v1](https://arxiv.org/html/2412.10499v1), equations (20) and (59), specializes to the following derivatives in three dimensions. Its [author source](../input/arxiv-2412.10499v1/README.md) is also retained.
 
 \[
 B'(z)=\frac\pi6

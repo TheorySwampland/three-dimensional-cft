@@ -26,7 +26,7 @@ C_T=\frac{3}{2\pi^2}\tau_{RR},\qquad
 
 Both \(F\) and the localized \(\tau_{RR}\) are sums of individual chiral contributions in an ungauged Wess–Zumino model. Superpotential interactions enter through the allowed physical R charges. No gauge matrix integral or complex measure is present.
 
-The supplied [2307.05164v2 source](../input/arxiv-2307.05164v2/source/ConformalBoundsThreeDimensions-h.tex) already contains specific Wess–Zumino checks and commented-out numerical checks of the one-chiral charge interval. The contribution here is an analytic inequality over that interval. No claim of literature novelty is made.
+The supplied [2307.05164v2 source](../input/arxiv-2307.05164v2/README.md) already contains specific Wess–Zumino checks and commented-out numerical checks of the one-chiral charge interval. The contribution here is an analytic inequality over that interval. No claim of literature novelty is made.
 
 ## One-chiral reduction
 

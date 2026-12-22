@@ -235,7 +235,7 @@ This failure is useful: large-$N$ scalar saturation does not justify assuming a 
 
 ## Metric deformation obstruction
 
-The supplied [Parmentier–Bobev source](../input/arxiv-2606.30716v1/source/CFTonM3.tex), section 2.1.3, determines the negative quadratic metric response from $C_T$. Along any fixed deformation direction this has the form
+The supplied [Parmentier–Bobev source](../input/arxiv-2606.30716v1/README.md), section 2.1.3, determines the negative quadratic metric response from $C_T$. Along any fixed deformation direction this has the form
 
 \[
 F(\epsilon)=F(0)-A C_T\epsilon^2+O(\epsilon^3),\qquad A>0.

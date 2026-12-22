@@ -2,7 +2,7 @@
 
 Status, 2026-11-15: the scalar stress-residue identity extends from cubic interactions to arbitrary scalar melon valency. This gives a leading-order sphere bound for quartic and quintic scalar melon networks without assuming positive effective interaction weights. A stronger allocation bound applies when the weights are positive. These are conditional conformal-saddle results; they neither establish a local finite-rank CFT nor repair the known unstable quartic bosonic saddle. The new derivation awaits independent review.
 
-The starting point is the general leading melonic 2PI action in [Fraser-Taliente–Wheater, arXiv:2412.10499v1, Section 5.2](https://arxiv.org/html/2412.10499v1). Its [retained source](../input/arxiv-2412.10499v1/source/03-FtildeCalculation.tex) writes the complete melon as a monomial in the dressed propagators and derives the corresponding marginality constraint. The stress normalization is the scalar seed already matched to the published coefficient in [the scalar-network note](melonic-scalar-network.md); no new stress normalization is chosen here.
+The starting point is the general leading melonic 2PI action in [Fraser-Taliente–Wheater, arXiv:2412.10499v1, Section 5.2](https://arxiv.org/html/2412.10499v1). Its [retained source](../input/arxiv-2412.10499v1/README.md) writes the complete melon as a monomial in the dressed propagators and derives the corresponding marginality constraint. The stress normalization is the scalar seed already matched to the published coefficient in [the scalar-network note](melonic-scalar-network.md); no new stress normalization is chosen here.
 
 ## Assumption
 

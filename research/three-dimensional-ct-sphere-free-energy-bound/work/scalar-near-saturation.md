@@ -17,7 +17,7 @@ For any theory whose stress coefficient is quoted as \(c=C_T/C_{T,s}\), the desi
 
 ## Ising precision
 
-[Hu–Zhu–He, arXiv:2401.17362v1](https://arxiv.org/html/2401.17362v1) report the fuzzy-sphere estimate \(F_{\mathrm{Ising}}=0.0612(5)\). Using the supplied [2026 reference](../input/arxiv-2604.01436v1/source/main.tex), equation labelled `eq:CTO1`, \(C_T/C_{T,s}\simeq0.947\), gives
+[Hu–Zhu–He, arXiv:2401.17362v1](https://arxiv.org/html/2401.17362v1) report the fuzzy-sphere estimate \(F_{\mathrm{Ising}}=0.0612(5)\). Using the supplied [2026 reference](../input/arxiv-2604.01436v1/README.md), equation labelled `eq:CTO1`, \(C_T/C_{T,s}\simeq0.947\), gives
 
 \[
 F_{\mathrm{required}}\simeq0.0604253,

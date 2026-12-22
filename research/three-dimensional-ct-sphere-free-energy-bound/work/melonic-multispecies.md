@@ -53,7 +53,7 @@ Disconnected active components add. Decoupled free scalars preserve the result w
 
 ## Positive vertex allocation
 
-Let $B(\eta)$ and $D(x)$ be the one-real-scalar and one-Dirac sphere determinant functions from [Fraser-Taliente–Wheater, arXiv:2412.10499v1](https://arxiv.org/html/2412.10499v1), retained in the [unit's source](../input/arxiv-2412.10499v1/source/00-MelonicFExtremisation.tex). Set
+Let $B(\eta)$ and $D(x)$ be the one-real-scalar and one-Dirac sphere determinant functions from [Fraser-Taliente–Wheater, arXiv:2412.10499v1](https://arxiv.org/html/2412.10499v1), retained in the [unit's source](../input/arxiv-2412.10499v1/README.md). Set
 
 \[
 b_a=-B'(\eta_a)>0,\qquad d_i=-D'(x_i)>0.

@@ -4,7 +4,7 @@ Status, 2026-11-15: the newly available Guo–Li calculation agrees exactly with
 
 ## Source and convention
 
-[Guo–Li, arXiv:2611.07394v1](https://arxiv.org/abs/2611.07394v1), submitted 2026-11-05, uses one real scalar and one two-component Majorana fermion as the stress three-point reference structures. Both have $C_{T,s}=3/(32\pi^2)$, exactly the convention of [the free-reference note](collider-free-reference.md). Its version-locked [author source](../input/arxiv-2611.07394v1/source/main.tex), subsection `Summary of results`, gives
+[Guo–Li, arXiv:2611.07394v1](https://arxiv.org/abs/2611.07394v1), submitted 2026-11-05, uses one real scalar and one two-component Majorana fermion as the stress three-point reference structures. Both have $C_{T,s}=3/(32\pi^2)$, exactly the convention of [the free-reference note](collider-free-reference.md). Its version-locked [author source](../input/arxiv-2611.07394v1/README.md), subsection `Summary of results`, gives
 
 \[
 b_{\rm B}=\frac{20320}{9\pi^2}-\frac{686}{3},\qquad

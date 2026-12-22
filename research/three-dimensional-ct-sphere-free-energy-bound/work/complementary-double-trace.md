@@ -11,7 +11,7 @@ Start with $N_b$ real free conformal scalars and $N_f$ free Majorana fermions. B
 \tag{1}
 \]
 
-This interaction is generally parity breaking. [Hikida–Wada, arXiv:1701.03563v2](https://arxiv.org/abs/1701.03563v2), sections 3.2–3.3, gives the corresponding large-rank resummation for complex scalar and fermion vectors, together with its two-auxiliary-field representation. At infinite coupling it reaches the critical scalar and Gross–Neveu endpoints. The [downloaded source](../input/arxiv-1701.03563v2/source/SUSYHS_dravt_ver2.tex) also discusses a distinct fermionic-bilinear deformation, which is not included here.
+This interaction is generally parity breaking. [Hikida–Wada, arXiv:1701.03563v2](https://arxiv.org/abs/1701.03563v2), sections 3.2–3.3, gives the corresponding large-rank resummation for complex scalar and fermion vectors, together with its two-auxiliary-field representation. At infinite coupling it reaches the critical scalar and Gross–Neveu endpoints. The [downloaded source](../input/arxiv-1701.03563v2/README.md) also discusses a distinct fermionic-bilinear deformation, which is not included here.
 
 The assumptions for the calculation are:
 
@@ -74,7 +74,7 @@ The complementary kernels are inverse shadow kernels on the conformally flat bac
 
 This identity uses the normalized, Ward-completed $\langle TOO\rangle$ distribution. Shadow-transforming both scalar legs gives the unique scalar–scalar–stress structure for the complementary dimension; its coefficient is fixed by the stress Ward identity. Differentiating $K_bK_b^{-1}=1$ supplies the sign. Purely separated-point shadow formulas would not suffice to fix source contacts; the common conformal prescription in the assumptions is required.
 
-There is a direct check in the new [Guo–Li sphere source](../input/arxiv-2611.07394v1/source/squashed-sphere.tex), in its harmonic-projection section. Before the common volume factor, the first relative scalar and fermion bubble eigenvalue variations are
+There is a direct check in the new [Guo–Li sphere source](../input/arxiv-2611.07394v1/README.md), in its harmonic-projection section. Before the common volume factor, the first relative scalar and fermion bubble eigenvalue variations are
 
 \[
 r_b(n,m)=\frac{(n+1)^2}{2n(n+2)}
